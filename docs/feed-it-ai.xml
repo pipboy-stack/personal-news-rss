@@ -4,160 +4,237 @@
 <link>https://example.invalid/</link>
 <description>個人用ニュースフィード</description>
 <language>ja</language>
-<lastBuildDate>Sun, 29 Nov 2026 17:26:57 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 03:43:54 +0000</lastBuildDate>
 <item>
-<title>Claudeで間取り図から3D内見をつくる方法、実際の実力は</title>
-<link>https://news.google.com/rss/articles/CBMigAFBVV95cUxON3I1OW1uMWgzOW14UWlmbGhuUzFwVExqUTFyd0Y0R05PVEhkZTJVcVFGMEZ6bkQ5T3NrZ3N2QTRtNUtXdzlrVzBDZDNpbzhWWmJ0NU5jVVNtaVdqNmhiNE84dlB1NGxCVTNPc3BkYm81TjB0dHA2MkJZbkdyTVZtMA?oc=5</link>
-<guid isPermaLink="false">e831c815b285d3ae57c2166712f75109a9bbb8ad455720ac8e119c42665092f2</guid>
-<pubDate>Sun, 29 Nov 2026 17:10:07 +0000</pubDate>
+<title>「ZOZOTOWN」開発環境に不正アクセス、本番からコピーした過去データ漏えい 最大約594万人分の注文情報など</title>
+<link>https://www.itmedia.co.jp/news/article/2611/30/2000003547/</link>
+<guid isPermaLink="false">ace878e2293658b6815af1cd7288b6b254ae55af5aa18b470128f38b730e2d1e</guid>
+<pubDate>Mon, 30 Nov 2026 03:22:02 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claudeで間取り図から3D内見をつくる方法、実際の実力は Pasquale Pillitteri</p><p><b>ソース:</b> Pasquale Pillitteri</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>開発環境のデータベースにコピーしていた過去の時点の本番環境のデータ漏えいした可能性がある。さらに、開発環境の管理用ページからクラウド上の本番環境を経由し、ZOZOの自社サーバ上のデータベースの一部にも不正アクセスされた。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>Gemini 4 NeonとOpus 5.5の脱獄、Xで拡散したプロンプトに証拠はない</title>
-<link>https://news.google.com/rss/articles/CBMilgFBVV95cUxQaUhKMFdMLUxfNTJZdDgyWkNfNHRxakhuOVZLS201UDgzVlR6NExCRmdFdmlwNkoyQ1FPNVE3cXRBNXBoZ1A0UXZqR3owTkdmWTNtTmlTaEtBMGJrS0p1LWVZdjdRdDlleWlCRkVvSjctZG1XZngzSVBPZ3ptcE9GNmgtM1NSWndLV2NLeURPQXN2VVNybEE?oc=5</link>
-<guid isPermaLink="false">189820784ce237b3afd24f5070e73c6ba8ea772dfcae87b29da1a6aff0ca088d</guid>
-<pubDate>Sun, 29 Nov 2026 17:06:05 +0000</pubDate>
+<title>マイナアプリに脆弱性 不正リンクからフィッシングサイトに誘導される恐れ 最新版に更新を</title>
+<link>https://www.itmedia.co.jp/news/article/2611/30/2000003554/</link>
+<guid isPermaLink="false">3b7ab984039982b58f67379e4a440bf58a59d6fb3c7d55385af5b28da95454c7</guid>
+<pubDate>Mon, 30 Nov 2026 03:21:16 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini 4 NeonとOpus 5.5の脱獄、Xで拡散したプロンプトに証拠はない Pasquale Pillitteri</p><p><b>ソース:</b> Pasquale Pillitteri</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>ユーザーが不正なリンクをクリックすることで、任意のサイトへアクセスさせられる恐れがある。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>サイモン・ウィリソン氏、自身のコードの98%はAIが執筆と発言——競争優位の源泉はマーケティングへ移行</title>
-<link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UZkNrbzd4MmxtYkZxZ2d1cHVxcUJjN0NjRXBCNS1iUmctd3pPLVdlam5pQkxJTkozakx3Mk9ZZUZUTWNPVW9vM2VnVUFpZHFvdXZQTTI3eE9jUQ?oc=5</link>
-<guid isPermaLink="false">a0c814919996f20bbb9aef62e1d4f593e1ceecabaeaf482658921a337f9992dd</guid>
-<pubDate>Sun, 29 Nov 2026 15:08:00 +0000</pubDate>
+<title>【海外会計トピックス】バイナンスハッキングからの教訓、ChatGPT悪用詐欺が見破られる、その他</title>
+<link>https://news.google.com/rss/articles/CBMieEFVX3lxTE83NUJ0ZURYS0VnZUNZbHhnNEtOaGF1dVZuc21HdVJWSUtqa1pmcjB0Y0NPTFRyY256amZ4c0NBbnBPR0hCOUFGVlY1T3Awb2d4eVQyNUtnYTIxN1JWemduXzZSOVZzVk13Qk5TX3BVc0dxY2tIem45Qg?oc=5</link>
+<guid isPermaLink="false">169dc65e9a11763fcaaebd340ecc88dbb57742b806f08f3359861c78581a9d73</guid>
+<pubDate>Mon, 30 Nov 2026 03:20:12 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>サイモン・ウィリソン氏、自身のコードの98%はAIが執筆と発言——競争優位の源泉はマーケティングへ移行 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【海外会計トピックス】バイナンスハッキングからの教訓、ChatGPT悪用詐欺が見破られる、その他 税務研究会</p><p><b>ソース:</b> 税務研究会</p>]]></description>
 </item><item>
-<title>ChatGPTやGeminiでは何が足りないか プラグやNECの商品企画AIの実力</title>
-<link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX2NPR19fYWUzdW5FZmpTWUxCZngzWGhtNnpLSEZtaVQwZEdodFFTMG9velNWU0lIUnIxalkwUzRrcFBlLWU3VEhxU0dIcEhmVWRNdHl5UVVMa0tiZmMwU1JKT3BvcEFsLUxrRHhreG04STg3MEhXR2VOUXFJVUxfOXdWU005Qm81d2dr?oc=5</link>
-<guid isPermaLink="false">5642d83a94e9d5007b7c28233a1b07d3cd601bc391cbebf7a3ca31a85e22e0a7</guid>
-<pubDate>Sun, 29 Nov 2026 15:00:00 +0000</pubDate>
+<title>Claudeが特定のタスクを拒否・妨害しているとの指摘、Anthropicは「過剰な慎重さ」が原因で妨害しているわけではないと説明</title>
+<link>https://news.google.com/rss/articles/CBMifkFVX3lxTE4wNWNVQnZOVkpRRy1wZVc4NkxkSEJPd3lCZVdwNzJMZWsteks2S0FNOFJDUWxJVnpHeTJwMjE3aUsyWmhKcDdtTmlNczFOdTQtYkt5SnpVY0NVdWZSUmV3UnpQRjdTOFBsTFliV2xMcEl6OEh5WEpSa282a0tjdw?oc=5</link>
+<guid isPermaLink="false">b88d3d1ad7a117a3f0d27c607f4b4c114672d2519747c9763a6699a9a7eae538</guid>
+<pubDate>Mon, 30 Nov 2026 03:19:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>ChatGPTやGeminiでは何が足りないか プラグやNECの商品企画AIの実力 日経クロストレンド</p><p><b>ソース:</b> 日経クロストレンド</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claudeが特定のタスクを拒否・妨害しているとの指摘、Anthropicは「過剰な慎重さ」が原因で妨害しているわけではないと説明 GIGAZINE</p><p><b>ソース:</b> GIGAZINE</p>]]></description>
 </item><item>
-<title>Gemini NotebookのAPIが個人向けに公開、PDFは追加できても削除や質問はまだできない</title>
-<link>https://news.google.com/rss/articles/CBMiQkFVX3lxTE5vRDd4S0g3QVFhbGhneHNjNWViallxQlJ2TGdrNFVKeEM1M29vVTNoM0syOVVxRDFjMERXYXVRaTBfUQ?oc=5</link>
-<guid isPermaLink="false">e2219fab1133daccc6bf31c86b496627573d5249c4697cf7fe569ed2be5b3ee7</guid>
-<pubDate>Sun, 29 Nov 2026 14:22:07 +0000</pubDate>
+<title>Google Antigravity、AIモデルの役割分担を選択可能に - Claudeで設計、Geminiで実装も</title>
+<link>https://news.google.com/rss/articles/CBMic0FVX3lxTFBVSlp4bjJTdW9qZEwteFFCalktRDVFZ1V0Q2kySFZOTm1TT3YxYTQwT2hXTHBxUW42SHRMZmJxU3I1Qm5MQjVMTDhKeDN4XzRtVFduTDN2eS03ZzZxZUFDVWtrMktTSzMwNEZ3VEVQQmxISmvSAXhBVV95cUxOalB3QUtQTmVHMjc5eU5PdkptaHNZenFnaThWZTFUQXhIUVBnQU95UHpuQ1ZCdkJDRnlJS1BIaW9mSlhxWVBEbGdVYzFvaVpGN0lCWjhCaVFaSUhNMXB6eDBnd3JsaGdXaU83cVRMTmZMWFdxUHBjOFc?oc=5</link>
+<guid isPermaLink="false">9d3e3c9cbce31ad57afdee94c37fe774aadae70391909b764d518b24a3c5af6e</guid>
+<pubDate>Mon, 30 Nov 2026 03:18:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini NotebookのAPIが個人向けに公開、PDFは追加できても削除や質問はまだできない shiritomo</p><p><b>ソース:</b> shiritomo</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Google Antigravity、AIモデルの役割分担を選択可能に - Claudeで設計、Geminiで実装も ｄメニューニュース</p><p><b>ソース:</b> ｄメニューニュース</p>]]></description>
 </item><item>
-<title>「鳥肌が立ちました」――ChatGPTを”チャッピー”と呼ぶ文化が、流行語大賞に駆け上がった</title>
-<link>https://news.google.com/rss/articles/CBMiQkFVX3lxTE9RaW9DQW1HMGM3elI2SUg2MzdwUllzcEdHS1hMRXN3TTBNVmhhR0tweTlUUzR6SXNhMEVjS2ZwdENVdw?oc=5</link>
-<guid isPermaLink="false">a6b71ea32fb79a0d672c835a57807e7835224c3dd3142e7d4c1dbe37fdd5f137</guid>
-<pubDate>Sun, 29 Nov 2026 14:22:02 +0000</pubDate>
+<title>【実飲レビュー】AI疲れには抹茶が良い！？生成AI利用者の半数以上が疲労を実感！“ととのう”休憩に「辻利 抹茶ミルク」を飲んでみた</title>
+<link>https://news.google.com/rss/articles/CBMibkFVX3lxTE40Z05UX3RhT3dhbzJVSjFQQlpmaGlla3NKSEtaQVhDeElUb2luOUp0UEpyZjlvblRRU2Q5RnZCeENLUkNqTFdCckI5a0Vla2t4R0l5M25rU0ZzSFlWTDUtVElXMExyLUFRVWwtTXdB?oc=5</link>
+<guid isPermaLink="false">45e016c6c85b0745e64afe22bd098097586fc04a4d75dd4c7b3a18923c1d0a45</guid>
+<pubDate>Mon, 30 Nov 2026 03:17:40 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>「鳥肌が立ちました」――ChatGPTを”チャッピー”と呼ぶ文化が、流行語大賞に駆け上がった shiritomo</p><p><b>ソース:</b> shiritomo</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【実飲レビュー】AI疲れには抹茶が良い！？生成AI利用者の半数以上が疲労を実感！“ととのう”休憩に「辻利 抹茶ミルク」を飲んでみた au Webポータル</p><p><b>ソース:</b> au Webポータル</p>]]></description>
 </item><item>
-<title>Appleの秘密はどこまで及ぶのか｜OpenAIの反訴が問う、工場と人の境界</title>
-<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE1NTW1pcWk4a0FQZTk2WVN1UE1KTmJSMUhWMFgxOVE3MUlIQjJ2V0Y3WTczN3pWTlVXNGtxampaTHJEelI3TEE5Mi1VM0h5UFY1SGFPdGM0SW0zMmZYMXNWeVJ6ZzRhaG5GbXNv?oc=5</link>
-<guid isPermaLink="false">1e53d6ac673cca802d9c018cd62a1f534194c27c9bdf5b52e81ea894b227e6a8</guid>
-<pubDate>Sun, 29 Nov 2026 13:08:28 +0000</pubDate>
+<title>BtoB製品選びで生成AIが検索広告を上回る＝メディックス調査</title>
+<link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xWUZvNG5rRlFVTF9xN29CdE15X2hFR2d6RHlXMkVURHliYWprTTE0ZXI1WFd3TXg0ek5Ta3ZyZnc2cUtjVi16cnlEdktPTmlINVdiZ3Nsb0dNZkg2MF9oblZrONIBaEFVX3lxTFBwRWRvWEwyRE1kaUlWM3dzZGYyemZTRHRVckxjU21SMkJUZHd4WE1tSkJnUWJSLTl2YkxUMzF2LXpEbjlwYmRTYTVEQk9Ta1NxV1NBQTlpRW5MdzkwSGN2OUc5d1pSQXZH?oc=5</link>
+<guid isPermaLink="false">66c11988d5c13ea4d17b0f3a34e20d31d83c5737b8796e86775d7bec0fa8f90c</guid>
+<pubDate>Mon, 30 Nov 2026 03:08:08 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Appleの秘密はどこまで及ぶのか｜OpenAIの反訴が問う、工場と人の境界 innovaTopia</p><p><b>ソース:</b> innovaTopia</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>BtoB製品選びで生成AIが検索広告を上回る＝メディックス調査 財経新聞</p><p><b>ソース:</b> 財経新聞</p>]]></description>
 </item><item>
-<title>OpenAI May Not Make the “Likely Survivor List,” per Steve Jurvetson. That’s a Big Problem for Oracle</title>
-<link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGRtQmhuLU1RWHlIZVVfQ1NIM1R1ckRBLUFuTE96X1hvVnhSMlZjOTBvZk96cEhlbUkyQnprU3g2NjNKaDJMVnVydHE5WXBKLVFFYWNBMzlacjVPZHpVRUFGQkxwMTNqb1NCd0IzdUxxU3ZXMzZzcWYtVEd2UXhpYnVfSTlYTXA0eWhjLVZ3RC13dHhWRk4zSkhjN2dpM1hXcDMxRXEyc3ByemFBYmFlMkY3b2lGVGkxbTNsUmw4ckxxZ2s?oc=5</link>
-<guid isPermaLink="false">049c224a19850db90d0a95aee1c08bbffdacef488c05ced44a7fe3b2387e449f</guid>
-<pubDate>Sun, 29 Nov 2026 12:51:34 +0000</pubDate>
+<title>「ダークパターン」年間被害は推計3兆円規模 ネット上の意に反した誘導に気をつけて</title>
+<link>https://www.itmedia.co.jp/news/article/2611/30/2000003553/</link>
+<guid isPermaLink="false">102de38f7bc65e4291c348f490ac10f9d1284510bd6fb00264a9d00a2364f54b</guid>
+<pubDate>Mon, 30 Nov 2026 03:05:41 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI May Not Make the “Likely Survivor List,” per Steve Jurvetson. That’s a Big Problem for Oracle TIKR.com</p><p><b>ソース:</b> TIKR.com</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>大規模な個人情報漏洩（ろうえい）事案も相次ぐ昨今、ネット上のサービス利用には慎重さが求められる。悪意あるダークパターンの手口と、騙（だま）されない対策を専門家に聞いた。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>Google、Gemini性能向上は「再帰的自己改善」 DeepMind CEOが説明</title>
-<link>https://news.google.com/rss/articles/CBMivAFBVV95cUxOdkVOT0VSX3BnNnVjOVZnWXhjVW5KM1hOVlRxWFlPR3lua0NTdEFOd09xY0tRT3pPTGcwTUxKYXRHVWx5ajAteVB0RTg0VUY1bUpmUjUxR1lBbG9zTUtGZmpGMXpUOEhpRnpWRFpZYTRaTVpWeTdmb0xIb1NhWjBZYTIzdFY0VzdiSzVYbzlraHR5aERfNEhUTWhRMVB3My0wLVN1a1pLRERFRmRTaloxSFFUNHpGNzVXYlk0bw?oc=5</link>
-<guid isPermaLink="false">69fd2d88acea2eaea512e8c16e05f89fd51fbba7769220336a22c4f37c98debd</guid>
-<pubDate>Sun, 29 Nov 2026 12:04:14 +0000</pubDate>
+<title>最大69日かかるWindows Helloの4桁PIN総当たり攻撃、40時間以内に短縮 ドイツの研究チームが実演、57分で解除</title>
+<link>https://www.itmedia.co.jp/news/article/2611/30/2000003459/</link>
+<guid isPermaLink="false">326ee64a7f3e3a8284eb5641c223bcee233540a2828d90241b45a200a0fd60ad</guid>
+<pubDate>Mon, 30 Nov 2026 03:00:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Google、Gemini性能向上は「再帰的自己改善」 DeepMind CEOが説明 디지털투데이</p><p><b>ソース:</b> 디지털투데이</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>ドイツのベルリン工科大学に所属する研究者らが国際会議「ACM CCS ’26」で発表した論文「Hello Again: Exploiting Replay Protected Monotonic Counters to Brute-Force Windows Hello PINs」は、Windows 11の主要認証「Windows Hello」と暗号化機能「BitLocker」のPIN保護を突破するハードウェア攻撃を示した研究報告だ。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>Gemma 4のファインチューニング、Googleのガイドは7GBのVRAMから</title>
-<link>https://news.google.com/rss/articles/CBMijAFBVV95cUxOVXl5YVJ2YUtKdUxLVmh6MV9LNnFzQVByRnpnWFBSWXVZTVp1NU1Pb0lXMjR5bzlfcmw0VWhMREtQVG56RExjUVdCVlJoNjNZX3dxeERrY2xRMmlKYmFKZzhWRWg3U0ZuR1ptdTZ1LXlUdTk1ajJDM25NVVp6bFJJWHpfX1ZyNWdVN1ZpNQ?oc=5</link>
-<guid isPermaLink="false">b94bc6815e7d15032b41c10ab26323748b7298382ee2929ee72d1b5e134d0593</guid>
-<pubDate>Sun, 29 Nov 2026 11:26:21 +0000</pubDate>
+<title>パスワードを変えても侵入者が居座れる……AppleやAdobeなどの14サービス、“攻撃の締め出し”に課題か 米大ら調査</title>
+<link>https://www.itmedia.co.jp/news/article/2611/30/2000003482/</link>
+<guid isPermaLink="false">ff2d2a9c0ce83a696cadd7c6011fa03e55b89405bc878d70504423fdb3e70795</guid>
+<pubDate>Mon, 30 Nov 2026 03:00:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemma 4のファインチューニング、Googleのガイドは7GBのVRAMから Pasquale Pillitteri</p><p><b>ソース:</b> Pasquale Pillitteri</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>米コーネル工科大学などに所属する研究者らが国際会議「ACM CCS ’26」で発表した論文「Evaluating Ongoing Access Attacks on the Web」は、被害者がパスワードを変更しても、一度侵入した攻撃者を締めだせない「継続的アクセス攻撃」（Ongoing Access Attacks）を調査した研究報告だ。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>ビットコイン対イーサリアム：12月の最有望暗号資産でChatGPT、Gemini、Perplexityの見解が分裂</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1RRU5mODc3blRTdXp1SWlhQmNoWlozUWplWm5fOWItTVpwNENmcmhUQ1NxV2tKQjZ4ajFURVhlNjc5bmRjZHdIa3QyVkg0b2pfcXhLbkVCNHY2VFduOEhYaVc1RDh0d2VzWXpveUt6VUhQTnl6?oc=5</link>
-<guid isPermaLink="false">3378b8c21ddc5a3fa8c66bb15274da18912aa6b35a6003b0480d949338e2f43a</guid>
-<pubDate>Sun, 29 Nov 2026 11:05:00 +0000</pubDate>
+<title>「RATATAN」の累計販売本数が20万本を突破。「INDIE Live Expo 2026.12.1」への出展とセール，大型アップデートの情報も公開に</title>
+<link>https://www.4gamer.net/games/724/G072426/20261127052/</link>
+<guid isPermaLink="false">2aba63c8dd8ee8facdfb5c77308acacf70e2f0005365c0153669a2f376d3339e</guid>
+<pubDate>Mon, 30 Nov 2026 03:00:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>ビットコイン対イーサリアム：12月の最有望暗号資産でChatGPT、Gemini、Perplexityの見解が分裂 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>GameSourceEntertainmentは本日（2026年11月30日），リズムローグライクアクション「RATATAN」の累計販売本数が20万本を突破したと発表した。また，「INDIELiveExpo2026.12.1」への出展や，それに合わせたセールの実施，12月中に配信予定の大型アップデート（Ver.1.3.0）情報も公開された。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
 </item><item>
-<title>Cardano創業者ホスキンソン氏、Anthropic「Claude」のモデル重み公開を主張</title>
-<link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUUd5ZERmOUZqaGNtd3N1ekFHbHczM25rUEoxQ01SMm8yeWlyZXZRLUZkZWRkdng5Q0V3MHhRWVd4UHUwMWZEQ1YxSXJvRjhaZmNEZlc1aHVleFNXQ19mZE5qRzBLelJvdkVnQ0RjWWhWbWw1cU1kUENyWVBkSmJBc2g4dHhKVVVWUGlLQ0QwejZzbkZ2QnB5M2IwYm1GM2M3UEFzVS1WUXA4bkJwTlRNLUdEcTNCVy1P?oc=5</link>
-<guid isPermaLink="false">34c8212ec174f595f1079928b4e92081781f13a841b92754fedd10e070322b76</guid>
-<pubDate>Sun, 29 Nov 2026 11:00:18 +0000</pubDate>
+<title>x402株式会社、ClaudeやMuseの会話からx402に対応したデータを購入できる「AgentPay402</title>
+<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE1sT2UwRGlweWxqYlZKdmxyZUE5a2xjUmxyRzJ6YzR0a0JkakdZRTlKMXZ6cS1EODN4MUtTWDlEMEowWDljeW1Ca20yS1RsMHlyeGhWSmZ0TGw2RGRNZUx2OFNrSEdlSTg0OWc5YWRPckNfU2JJcERMY3haUQ?oc=5</link>
+<guid isPermaLink="false">1e14bf1b8ee3569c8863e2ca51085425ccbd874ae6148a422ecaa0821dadd39b</guid>
+<pubDate>Mon, 30 Nov 2026 02:45:24 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Cardano創業者ホスキンソン氏、Anthropic「Claude」のモデル重み公開を主張 디지털투데이</p><p><b>ソース:</b> 디지털투데이</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>x402株式会社、ClaudeやMuseの会話からx402に対応したデータを購入できる「AgentPay402 ニコニコニュース</p><p><b>ソース:</b> ニコニコニュース</p>]]></description>
 </item><item>
-<title>グーグル、ロンドンの「Vibe Café」でGeminiによるコーディングを推進——限界も露呈</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE12bGkybm9HZW4ydW5fX2xVRjU3VnFzTkRzRmJOM2hXcEdEOW5TcTBycFc5N1RoM3NKWTR2QWpjbTZNUFpJSUFWdDM4R3M1ZmNZTnJkU0xnaXhEY3k0eEplUnZiaVhnYkFxR2ZZYklacWI1X3Rp?oc=5</link>
-<guid isPermaLink="false">5108fa5c27f6e4cc70e25cda3f7767dac0776b1c4348251fd42625f6d028b3f5</guid>
-<pubDate>Sun, 29 Nov 2026 10:55:00 +0000</pubDate>
+<title>AIがインターネットの安全性を支える暗号技術を突破したとのうわさが研究者の間で広がる、著名な暗号学者らが検証組織を結成</title>
+<link>https://news.google.com/rss/articles/CBMibkFVX3lxTE9zOWJpLVVqMnRyZXkwMmtKWjU2R3ExY3VSQ0VVM05pTk0ydEFldkpBY19RZEc4b3h1cGd2ZzZKWFQ3RDdranhJRjUyb3Q3Z1pza0tibTFpb2dmWk9LTENtam1qYkEwRDBqdEtiaFFR?oc=5</link>
+<guid isPermaLink="false">875eb1fa093844851863f6628df7da9a348e92751043b65f70eac52fe8e26b32</guid>
+<pubDate>Mon, 30 Nov 2026 02:35:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグル、ロンドンの「Vibe Café」でGeminiによるコーディングを推進——限界も露呈 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>AIがインターネットの安全性を支える暗号技術を突破したとのうわさが研究者の間で広がる、著名な暗号学者らが検証組織を結成 au Webポータル</p><p><b>ソース:</b> au Webポータル</p>]]></description>
 </item><item>
-<title>Claude新版、長破折号の使用量が99%急減 AIが自ら「AI臭さ」を脱ぎ始める</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTFA5ZmFLbFhOR09WdG9XVTZteWpqOGRrdXR2bEpyZjBtX05IbEh6V1l6UFpUSU9QUTgwWU5uWWc0VTBuZHEwN1c3TE1DWGRCcXAxNUlXcU9JcjVPX0xZNENQRWVXSHJGLW16azJQeGM5R05yWjRX?oc=5</link>
-<guid isPermaLink="false">19fb7cf569ad5f26305a0994de236c1851816fa81b841f9b2c1fef38d62039a5</guid>
-<pubDate>Sun, 29 Nov 2026 10:35:00 +0000</pubDate>
+<title>本部を通さず店舗が作った販促物、担当者の72.8％が店頭掲示を把握 生成AI利用後の確認負担も調査</title>
+<link>https://news.google.com/rss/articles/CBMiV0FVX3lxTFBwNFE0eDRkODR0RnV3SVM0NUdNNmVPanRkLTVHbG11RkVIOVg1cGxldlJldXBXSTB4VTZ0eXFUZ25aeHdHWFRGVGVTR2RfeUpfQnZ2b0tQWQ?oc=5</link>
+<guid isPermaLink="false">c1e3072c777eb3644628ed0a481698653ead2a8325a258541f501a7ba1a2f3cd</guid>
+<pubDate>Mon, 30 Nov 2026 02:34:49 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claude新版、長破折号の使用量が99%急減 AIが自ら「AI臭さ」を脱ぎ始める BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>本部を通さず店舗が作った販促物、担当者の72.8％が店頭掲示を把握 生成AI利用後の確認負担も調査 コマースピック</p><p><b>ソース:</b> コマースピック</p>]]></description>
 </item><item>
-<title>AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明</title>
-<link>https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEZm85cFhFd2NpeWg0VGxIMi1xT2pIdGF3c0pqNXJKekpJaGpTdk9Da0pHQzRBbEJzbHpnZFphc29CMnRLZGpUMWxxaGNKbE5kakZhM2g4WmplSTQ?oc=5</link>
-<guid isPermaLink="false">2639360e2775e7d7a54891c47a5cb3c88b58773510eb3c67384f1d596d75b587</guid>
-<pubDate>Sun, 29 Nov 2026 10:30:00 +0000</pubDate>
+<title>NHK文化センター、受講者約121万人分の個人情報漏えい 不正アクセスでサイト停止</title>
+<link>https://www.itmedia.co.jp/news/article/2611/30/2000003549/</link>
+<guid isPermaLink="false">f26cc83447baca13768c427f034624e212dd9c1b361d03c0c12d4f331d20c7f3</guid>
+<pubDate>Mon, 30 Nov 2026 02:17:30 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明 GIGAZINE</p><p><b>ソース:</b> GIGAZINE</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>NHK文化センターは11月29日、同社のWebサイトが不正アクセスを受け、受講者など約121万人分の氏名や住所などが漏えいしたと発表した。現在、Webサイトは公開停止している。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>【創薬や研究現場にAIを取り入れようとしている担当者必見！】OpenAIが公開した新しい検証基盤で見えた、AIの「得意な作業」と「苦手な判断」</title>
-<link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE84UFBIVW9GaE1WaF9GNXZrZWdrWHBfVzQ2OXBKdXZKcXp1NWxVN0RBZHhNUGJmM1RFV3BlNXV1ckx2TFMta0Q3VUJzUm4?oc=5</link>
-<guid isPermaLink="false">5db25d62aed8b15a40b720015b86f487ac6e8d8950020eb45aa7fdebc131b31f</guid>
-<pubDate>Sun, 29 Nov 2026 10:22:58 +0000</pubDate>
+<title>【ビジネスパーソンの情報収集調査2026】業務の情報収集、AIはどこまで使われている？約2人に1人が生成AIを利用し、約6割がAIの引用元サイトまで確認</title>
+<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE05TjFLTDVERjV6cnJYSUIzdElrMlVVQllWOEluMjdwVWIxblh6R3g1OElfVGxuTmk3Q25MY1hkNnpsYTBYMEM4V1U5SmcxYUlCT2pQMDFPaXQ4bzdScVUyRU85R0Z2eFlydEZr?oc=5</link>
+<guid isPermaLink="false">25aea18c22c40ccd7390f42e2b4935b8a12ab824d907a768e2b3702f91143291</guid>
+<pubDate>Mon, 30 Nov 2026 02:16:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【創薬や研究現場にAIを取り入れようとしている担当者必見！】OpenAIが公開した新しい検証基盤で見えた、AIの「得意な作業」と「苦手な判断」 DXマガジン</p><p><b>ソース:</b> DXマガジン</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【ビジネスパーソンの情報収集調査2026】業務の情報収集、AIはどこまで使われている？約2人に1人が生成AIを利用し、約6割がAIの引用元サイトまで確認 時事ドットコム</p><p><b>ソース:</b> 時事ドットコム</p>]]></description>
 </item><item>
-<title>【大量の資料分析やプログラミングをAIに任せたい人必見！】分厚いPDFも複数ファイルもまとめて処理できる「Gemini 4 Neon」登場</title>
-<link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE10ektBMENzU0dXYTF3cXlyMTEtZm9WUFhUVzBUbDN0UVRLUy0zTWoyX0hjVG9rRi0xWERva0hxS3FLVkpUeEU1RWxjUkQ?oc=5</link>
-<guid isPermaLink="false">13a5d918dc9286adfdcf4fdc32ba2adf77fd4874c543d46c57525f40cd1342e8</guid>
-<pubDate>Sun, 29 Nov 2026 10:01:37 +0000</pubDate>
+<title>【本日みつけたお買い得品】XPS 13の16GBモデルが14万9,980円！8GBモデルより安い</title>
+<link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2160338.html</link>
+<guid isPermaLink="false">820bf90d6b457116097a1531941d524265232444b9525ad6231743c810308c0f</guid>
+<pubDate>Mon, 30 Nov 2026 02:14:12 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【大量の資料分析やプログラミングをAIに任せたい人必見！】分厚いPDFも複数ファイルもまとめて処理できる「Gemini 4 Neon」登場 DXマガジン</p><p><b>ソース:</b> DXマガジン</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Amazonにおいて、デル・テクノロジーズの13.4型モバイルノート「XPS 13(DX13260)」のメモリ16GBモデルがブラックフライデーセールの対象となっており、参考価格から3万8,000円引きの14万9,980円で購入できる。Microsoft 365 Personal(24カ月)が付属したモデルも、16万9,980円で販売中だ。</p><p><b>ソース:</b> PC Watch</p>]]></description>
 </item><item>
-<title>AIが「未知の酵素」を発見。950体のClaudeが挑んだ21時間</title>
-<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HaDUwVjRFZVoxUG0tWHJRRDZhWDJyMlV0aFJwczhsOXRfdU1LSC1hQWVERVNTMHJpT3ltbHpRUTg1THpyR2szNTlydjh2UjE5cGJvOU9mc0tpMEdUdTlMeDhndUZMTTQ?oc=5</link>
-<guid isPermaLink="false">a6ac4670eab98c53a1843ba18a0f26d4101ad605baad9ddbde795b0e794ffd85</guid>
-<pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+<title>NH農協銀行、法人バンキングに生成AIエージェント導入</title>
+<link>https://news.google.com/rss/articles/CBMivgFBVV95cUxPaG80M2hpWm5ScnVFYkpoM0QxbkdGSUIyV19YS2NYN0ZLZ1c5RkVPY3dJa0NLVkdMWnRSY0RxTjJBek5yVC00U3U4bnZMenByS3Z1YU0yTTRWTGIwUFJrYktYbm9pNmQtdWF0OW5YZ3pVTWp6d1Z6SHk5cmxzUVdNa3lLbzVoYThYV29xN3U2amF1UUszYmZvMXdUYmpfU3RpOGVwQVVPRnVYTURuNW1xdURsbEVyRXdzQ3BWZkln?oc=5</link>
+<guid isPermaLink="false">2b7cf680c7766ddd6c64e2e605463cc0b2db817ef9184176a601580a1398db32</guid>
+<pubDate>Mon, 30 Nov 2026 02:12:14 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>AIが「未知の酵素」を発見。950体のClaudeが挑んだ21時間 TABI LABO</p><p><b>ソース:</b> TABI LABO</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>NH農協銀行、法人バンキングに生成AIエージェント導入 디지털투데이</p><p><b>ソース:</b> 디지털투데이</p>]]></description>
 </item><item>
-<title>「iPodの父」が明かす、OpenAIがJony Iveとハードウェアを共同開発する内幕：Appleがプライバシーを死守しデータを渡さないため！</title>
-<link>https://news.google.com/rss/articles/CBMiekFVX3lxTFBkNmU3YXRvUzFuWnROUTJCMF9DOHFuWXhncDZ2Q1dTbzJtNGFGQXBjRkgzMXZZZXRRdmozSl9CazBFSWtTMFExbU1tMG9OUjVWNHU2WUxaX0pCM2RfQjF0UTVKbjBVeHNES1BoWGdDS2Nyd29hV2hnN1N3?oc=5</link>
-<guid isPermaLink="false">b6c9f8bb309ee900aef926dff94d0ab9123fdad59dd1c521dabededd5f55b912</guid>
-<pubDate>Sun, 29 Nov 2026 09:59:30 +0000</pubDate>
+<title>2027年、AIは3年分の進化を遂げる――元OpenAI研究者が示した根拠</title>
+<link>https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQZFdKUEtvSmlJSW1aOWtmMG9OSkwyUHNXQjExMDFjWmFqUWFldjc4RWh1WlZBeXNpTFg0alNsV1dRTWRrSXRSUnJEWVZ5elhybUU0ek56MzF0NzNFYWFtUWsxeGF3VDdK?oc=5</link>
+<guid isPermaLink="false">e461a7f505f1ddb1c3ba9f925e1562f812feb9db4e948c66961565cf72711db8</guid>
+<pubDate>Mon, 30 Nov 2026 02:07:08 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>「iPodの父」が明かす、OpenAIがJony Iveとハードウェアを共同開発する内幕：Appleがプライバシーを死守しデータを渡さないため！ Mashdigi</p><p><b>ソース:</b> Mashdigi</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>2027年、AIは3年分の進化を遂げる――元OpenAI研究者が示した根拠 株式会社エクサウィザーズ</p><p><b>ソース:</b> 株式会社エクサウィザーズ</p>]]></description>
 </item><item>
-<title>【生成AI「Claude」に2つの新モデルが登場！】同じ頭脳なのに名前が違う「Fable」と「Mythos」、私たちが使えるのはどっち？</title>
-<link>https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uTTZmRjlSeGtBTktTNkRycllJYkhuUXJwSmVzWDhGRjV4a2Y1Z1dqLUFFRXlNa3VyTzRNVzJ2NjF4d1FrcnU2ckJrdzc?oc=5</link>
-<guid isPermaLink="false">50451c4542dc8f0f8c4674a139820702ab448a96b2610e1dae634c24cc539b68</guid>
-<pubDate>Sun, 29 Nov 2026 09:42:53 +0000</pubDate>
+<title>OpenAI、採用で主体性重視 AIコーディング普及で選考軸に変化</title>
+<link>https://news.google.com/rss/articles/CBMivAFBVV95cUxQZC1fem43OEY0dG5PX0d3bjd0SnVzTnZEZVpNZUF2WXBUMlRSRU1SWjZvR1pIZ1lsOXhKWlhSZ0xudWE2UkEtZVdsaTk2SktjYlM2UVVnNDBVS1ZaZV85VWVEdzZOTVJJeUIzTy1xcmZYQjlYQmZSSnE3S05xLUw1SWNVelFvdkQ5Y1d6MXc1VVR1WE9vbFk2TGk1b0tJUmxaRDdmc0Ywb1k1MnE1VUFBTGd2S2FKU21sOFZ2NQ?oc=5</link>
+<guid isPermaLink="false">944ecdbe037b0789cbda3e9ebbba77b5d042789b1112c332f8ff311763f78fc8</guid>
+<pubDate>Mon, 30 Nov 2026 02:04:19 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【生成AI「Claude」に2つの新モデルが登場！】同じ頭脳なのに名前が違う「Fable」と「Mythos」、私たちが使えるのはどっち？ DXマガジン</p><p><b>ソース:</b> DXマガジン</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、採用で主体性重視 AIコーディング普及で選考軸に変化 디지털투데이</p><p><b>ソース:</b> 디지털투데이</p>]]></description>
 </item><item>
-<title>アンソロピックの研究者カルパシー氏、Claude Codeで31の連邦データセットを解き放ち、アメリカの文明風マップを構築</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE91OV9lcTBwZnRHam9Gd1pKN3FCbkNHWTlBSHhEblVBSEotbWpadVAzWnJDWmVFWTRVZGFud21pY0hRTnVhWjJZbkFLdmMwM3pUQ0k0eWlBT3VHbHVoT1htbXBTNEZsRUo1Tko1WjZVQUUtYmVW?oc=5</link>
-<guid isPermaLink="false">85b07f15d316f0afe5fc843005d30e7823c41d07618b990d5557cd3946db4bcc</guid>
-<pubDate>Sun, 29 Nov 2026 09:05:00 +0000</pubDate>
+<title>生成AIの工程表作成ツールが、NETISに登録。Arent、「GENBA Dock 工程管理（PROCOLLA）」で公共工事への活用拡大へ</title>
+<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DWGstamV1TnIwb1JSTWl0cVp1akRNZWc0dWFaeFFfZEpTbV9rUl9QVkZjX01ENUlNT3hnVk93aktJN0xPYXBESWNGbXJDQjhXcHlB?oc=5</link>
+<guid isPermaLink="false">8b7448975d943bb68720fe24e7fae5bd84beb7b934fc8863256b12288a1a47c8</guid>
+<pubDate>Mon, 30 Nov 2026 02:03:55 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>アンソロピックの研究者カルパシー氏、Claude Codeで31の連邦データセットを解き放ち、アメリカの文明風マップを構築 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>生成AIの工程表作成ツールが、NETISに登録。Arent、「GENBA Dock 工程管理（PROCOLLA）」で公共工事への活用拡大へ デジコン</p><p><b>ソース:</b> デジコン</p>]]></description>
 </item><item>
-<title>ChatGPTに写真を渡したら、シェアしたくなるGIFができた</title>
-<link>https://news.google.com/rss/articles/CBMibkFVX3lxTFBHeDUtYmwwektEQjItWjRIaVE2ZmQtcldhemZUQXd3dU13c0M3UjFzTEl1V0M1c1VrRThtTWx6dHF4ZGFrcXFVQXVHazJ2X0xjQjV3R2t3TXZvaDN0cktBQ21XaVprdHNNaDh3Nkh3?oc=5</link>
-<guid isPermaLink="false">a3c8126ff73849a1bbf2041910c857581747e36b1539a2fa41e7663576e021f4</guid>
-<pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+<title>ChatGPTのデビューから4周年！公開1500日に迫る世界的な革命のゆくえは？AIバブルはいつ？（神田敏晶） - エキスパート</title>
+<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSkFqMGt0UHpnekZUVDF1NG5Sbm9wNm1PQ0h1T3JNTEhnVWI0VlpqTExvbjE1Vkh4TnRyQmk0SGRQeDlBeGxMbmxfbDRNaENPRzVzZmEwbHAtSVZ4VVNRMFFxZHN6aVF1YU5zY1ZmMGc1cHRqQmxMNjJyYlJvcUhOT05ieXB5elZK?oc=5</link>
+<guid isPermaLink="false">dff94ac3d3b0035602563d3d9c8a1452a1b7cc0268ff15d1dc7aebf2cc293f7b</guid>
+<pubDate>Mon, 30 Nov 2026 02:01:31 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>ChatGPTに写真を渡したら、シェアしたくなるGIFができた ライフハッカー</p><p><b>ソース:</b> ライフハッカー</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>ChatGPTのデビューから4周年！公開1500日に迫る世界的な革命のゆくえは？AIバブルはいつ？（神田敏晶） - エキスパート Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
+</item><item>
+<title>さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表 システムへの組み込み用途を想定</title>
+<link>https://www.itmedia.co.jp/news/article/2611/30/2000003548/</link>
+<guid isPermaLink="false">b54edd2b689058db756e8cbb3632955a77c5e20370b78bfb99ad3f9f1fbc4b7f</guid>
+<pubDate>Mon, 30 Nov 2026 02:00:49 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>さくらインターネットは11月25日と26日の2日間、大規模イベント「SAKURA DEKIRU Conference 2026」を都内で開催。2日目の基調講演で、新サービスとして月額固定料金でAIを提供する「シンプルAI」を発表しました。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
+</item><item>
+<title>freee、Claudeのプラグインディレクトリに掲載開始</title>
+<link>https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBNelhQTUNYRDZ0WnRDaGFfZnJpT3UxUGlEMV9raXc1bjV1QXBITkcwQVF0NTF5YjV4YTFXX3pfQURQTFE?oc=5</link>
+<guid isPermaLink="false">4543a71c3be112ca5900184f269dc0deff6f9320c7741be5a0350b59e572c611</guid>
+<pubDate>Mon, 30 Nov 2026 02:00:17 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>freee、Claudeのプラグインディレクトリに掲載開始 Digital PR Platform</p><p><b>ソース:</b> Digital PR Platform</p>]]></description>
+</item><item>
+<title>生成AIがBtoB製品の比較ツールに マーケターの36％が「難しくなった」と回答／メディックス調べ (1/2)</title>
+<link>https://news.google.com/rss/articles/CBMiT0FVX3lxTFBQMDhjakVDbTNWYUlWV2pPNlFlY0lBaGp5N3N6S2hPQmh1N1gxNk92eVM4QTFJeDlhRGJPOG5wcXVYR2tzOXdVX0w3X3FtSDg?oc=5</link>
+<guid isPermaLink="false">b14e7ec5c993baff3541500c1c3fd328e81b3092126cdb9faf7851bcb8946114</guid>
+<pubDate>Mon, 30 Nov 2026 02:00:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>生成AIがBtoB製品の比較ツールに マーケターの36％が「難しくなった」と回答／メディックス調べ (1/2) MarkeZine</p><p><b>ソース:</b> MarkeZine</p>]]></description>
+</item><item>
+<title>Claude Opus 5 対 OrcaCyber：完了したタスクあたりのコスト</title>
+<link>https://news.google.com/rss/articles/CBMieEFVX3lxTE1ablNLbEdnRkNuaWlMd2dpaklhLW5weC1EbEkyNS1ZZlVFTjk5SV9mLWwtbEEwa1NzZ0xOWU5RMUMtU0NMNFhJMWc3M1I4a1F2Sm5aNFg1YWlZNU1mS28yclZhUlJhOVltN0xULTJBYnJuX1ZqRVRiUw?oc=5</link>
+<guid isPermaLink="false">bcdb4ce08ec4328a23d608fae9125f244563a0643ba8d93c71547c0c775dabba</guid>
+<pubDate>Mon, 30 Nov 2026 01:54:42 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claude Opus 5 対 OrcaCyber：完了したタスクあたりのコスト OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+</item><item>
+<title>Google検索が財布や文書、AIとの会話まで把握、個人情報を活用した検索機能を拡充</title>
+<link>https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5eld0d2U3cld2aVhUZW5Bd1VoY3hGSk1Gd2ZLc3lZMW9ZT01MZGlwWEk3bmZtU3hxYnllRG4zbVpoZk5FMEJ3eEoxaDVVZ3lUelhzUE1zRFNvclN2SVJnOA?oc=5</link>
+<guid isPermaLink="false">ff1af13b90037cacfdfc065745ff0ca9bdfa8cbe18d9368cbfcccef96d6556c2</guid>
+<pubDate>Mon, 30 Nov 2026 01:53:58 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Google検索が財布や文書、AIとの会話まで把握、個人情報を活用した検索機能を拡充 Infoseek</p><p><b>ソース:</b> Infoseek</p>]]></description>
+</item><item>
+<title>Signalは、GeminiとSiri AIがメッセージの内容を読み取ることをブロックします。</title>
+<link>https://news.google.com/rss/articles/CBMigwFBVV95cUxObG1ORVdQZjlNUW9Jc3JIUmhERTNPUDh0aldYYkcyQkRxODZzOUZhcnFZNzBNWW1TR1NWLUVQWThvMlFnMDJlUWUxM3l0YXIza1M2MEdITlVwYkFpT28zay0tQWFFN0FoVk9Rc2RxNi1QbDRaelJqQkRPZUtZLXVLdm1nOA?oc=5</link>
+<guid isPermaLink="false">0d5ee9fb89b9f34e28b9c000634946a366831189f1d7c1d09e07d59d6c88ee4c</guid>
+<pubDate>Mon, 30 Nov 2026 01:53:50 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Signalは、GeminiとSiri AIがメッセージの内容を読み取ることをブロックします。 Vietnam.vn</p><p><b>ソース:</b> Vietnam.vn</p>]]></description>
+</item><item>
+<title>新品のAndroid端末にマルウェア混入、月間検出数が1年足らずで2倍超に</title>
+<link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE54MFktQlJsSzdQcnNkZWdWNDk0dzNIR2ZaMFZQZzgxemgzYWxOeUw5RDJqZ2JZcGlIZlJQSG9odXpRcU8xRTlxM082WEdUejNQa29UZ18yM2JNOW9ZdEdIYjZEUGZmck9o?oc=5</link>
+<guid isPermaLink="false">25a96f5d45747e0e69f2ca47e492963b6c8ea80764900a4b7fcdedcda13c4ea0</guid>
+<pubDate>Mon, 30 Nov 2026 01:48:56 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>新品のAndroid端末にマルウェア混入、月間検出数が1年足らずで2倍超に マイナビニュース</p><p><b>ソース:</b> マイナビニュース</p>]]></description>
+</item><item>
+<title>RayNeo、11月27日よりブラックフライデー開催！ChatGPT対応の「RayNeo iO」や最大307インチ相当の大画面を楽しめる「RayNeo GT Max」などが特別価格に</title>
+<link>https://news.google.com/rss/articles/CBMiywJBVV95cUxOMjNpbHh1OUlNOVc5SzVSZE9xeEJrS1VmdlN0WlNKalB3NUlUdzlSakZRcm9OWTBaZzFQc3lIRkNIZmJrbDRXVlA2MTh4LXRWTl8wdmZwbDNzU3pjdUs3SDZid2RtVThZblpCd3N6Mk1XTnJvMlNsd3FaQ1c2RVlYYXFHWnFOMnZ2ajJSXy02bmI3dTItVzFrRmgwakI4ZnZBMU92NjJueTdjZDV4Vi12RzdkTE5wal9ETDRCMmtITWZ3ZGVybFlYUjdPUmV1Z29Razlqd21Nb3NJWWhjUUhPTEFxOVRZOHFFcVNVYldfRW1NbmROWF9YOTVYT2MtZ1doa1dOeTVITjhBYmlhaW5kNlljZHJQLUhRNjdjd21CZURTaVIyWERjMElUbzRSZHBsVDhqejRxcjBZdWJMbVE1OXJiNExWRS1DTDg0?oc=5</link>
+<guid isPermaLink="false">4b257222295d7789017eb0043305cdca388e374896ec4742bff45fe01470175e</guid>
+<pubDate>Mon, 30 Nov 2026 01:32:04 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>RayNeo、11月27日よりブラックフライデー開催！ChatGPT対応の「RayNeo iO」や最大307インチ相当の大画面を楽しめる「RayNeo GT Max」などが特別価格に ラブすぽ</p><p><b>ソース:</b> ラブすぽ</p>]]></description>
+</item><item>
+<title>47都道府県の教委、「学校向けの生成AIの指針」公式サイト確認できたのは9団体 =Uravation調べ</title>
+<link>https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKMHd3ZVFRbmxhUUNYNTU2SExiVnNMbTUxWW5VVG9NaXdhbTY1ckJOMFZNQWlUZUJVSDFNQnBEYVNqY1QwM0NqTzJYSlozUHM3SGJaNQ?oc=5</link>
+<guid isPermaLink="false">2915d8e64713b9ba02ea4e122c2907782672e648a3b6c2b070d12ee95288cd41</guid>
+<pubDate>Mon, 30 Nov 2026 01:31:05 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>47都道府県の教委、「学校向けの生成AIの指針」公式サイト確認できたのは9団体 =Uravation調べ ICT教育ニュース</p><p><b>ソース:</b> ICT教育ニュース</p>]]></description>
+</item><item>
+<title>【DX推進・官民連携】生成AIでアプリを実装！ソフトバンクと挑む実践ワークショップ！</title>
+<link>https://news.google.com/rss/articles/CBMi0gJBVV95cUxQUjd2M1MxZllzY2w0bDRkamxsVjNpN2NZLWxGNVV3SXNpSmhaMW02RUZGV2YzbjNGNkVsTFJoYXRITXJyaDFBOEt5MzJPUEMxdW9uZWNQbXBORWlIblBXcGJ0eXdOT09PYm9RaDRYckttaC0zYW1qUGxlWk9HZVR1Q2t2OWczV2RQLWpzYk1PRWJSNXVraW81Zm50UlFRS1JEeDFhN1J5anVmV2UtWHFfNHJqMUNESV80RGdza19QbVRtN1JJRE9lRkFHOEE4Q1lxOHBzNkF3aUNOOWN4c3ZFd2NHd0w3RjJCVWhiczMxdGhTUzQ0VEYwY19BcnVMS0ZwZ2ZQNy1qOHQzSUFDN0EzSUZISDhvX2RSQjBxWTdqNDUtY0t4VFpMS0hWanhSQnhtWTJ5R2dRdXk4Zzc0bUFDajFSWmpuZV9ZWTRVZTFpUHZJZw?oc=5</link>
+<guid isPermaLink="false">d1e27d4f624467e14bceda209ef4712dfabc45557da489711b9853c0cdaf2b15</guid>
+<pubDate>Mon, 30 Nov 2026 01:13:40 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【DX推進・官民連携】生成AIでアプリを実装！ソフトバンクと挑む実践ワークショップ！ 市立船橋高等学校</p><p><b>ソース:</b> 市立船橋高等学校</p>]]></description>
+</item><item>
+<title>生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） | ナレッジ・コラム</title>
+<link>https://news.google.com/rss/articles/CBMiakFVX3lxTFBEZDFycFU4MW44LUlQeC1zNlFRRnlucGdYQXZheW5Pdk1NSi01cV9hcEFRblp4cUJzTEJLNTFWdTNPUkdWM3NVbGZUR1I0aTR3STJBNVNHekk4X1ZLR3IyZGp2QVppSzRjTmc?oc=5</link>
+<guid isPermaLink="false">d7996faae5d53f367b8426613aa1ae12ebbc231deac6eeb8e017e740330c6c48</guid>
+<pubDate>Mon, 30 Nov 2026 01:07:16 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） | ナレッジ・コラム MRI 三菱総合研究所</p><p><b>ソース:</b> MRI 三菱総合研究所</p>]]></description>
 </item>
 </channel></rss>
