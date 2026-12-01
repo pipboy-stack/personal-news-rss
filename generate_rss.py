@@ -3,7 +3,7 @@ import json, html, hashlib, re
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime
-from urllib.parse import quote_plus
+from urllib.parse import quote_plus, urljoin, urlparse
 from urllib.request import Request, urlopen
 import feedparser
 from bs4 import BeautifulSoup
@@ -34,6 +34,25 @@ def google_url(q):
     loc=CFG["google_news_locale"]
     return f"https://news.google.com/rss/search?q={quote_plus(q)}&hl={loc['hl']}&gl={loc['gl']}&ceid={quote_plus(loc['ceid'])}"
 
+# 虫・昆虫に関する記事を、通常ニュースと外部RSSの両方から除外。
+# 「虫歯」「虫眼鏡」「バグ（ソフトウェア）」は対象外。
+INSECT_WORDS = (
+    "昆虫", "害虫", "虫刺され", "虫除け", "虫よけ", "虫取り", "虫捕り",
+    "ゴキブリ", "ハエ", "蚊", "ボウフラ", "ダニ", "ノミ", "シラミ",
+    "カメムシ", "セミ", "トンボ", "バッタ", "コオロギ", "カマキリ",
+    "クワガタ", "カブトムシ", "アリ", "シロアリ", "ハチ", "スズメバチ",
+    "ミツバチ", "ムカデ", "ゲジゲジ", "毛虫", "芋虫", "イモムシ",
+    "幼虫", "さなぎ", "チョウ", "蜘蛛", "クモ",
+    "寄生虫", "南京虫", "トコジラミ", "マダニ", "アブ", "ブヨ"
+)
+
+def insect_news(text):
+    # 一文字の「蚊」「蛾」などは誤検出しやすいため文脈で判断する。
+    words = tuple(w for w in INSECT_WORDS if len(w) > 1)
+    if any(w in text for w in words):
+        return True
+    return bool(re.search(r"(?<![\w])(?:蚊|蛾)(?![\w])", text))
+
 def excluded(text):
     low=text.lower()
     if any(k.lower() in low for k in CFG["allow_even_if_excluded"]): return False
@@ -63,36 +82,42 @@ def normalize_title(title, source):
     return title
 
 
+# Common feed/provider logos are not article thumbnails.
+def usable_image(url):
+    if not isinstance(url,str) or not url.startswith(("https://","http://")): return False
+    u=url.lower(); host=urlparse(u).hostname or ""; path=urlparse(u).path
+    if host in ("news.google.com","www.google.com") and ("logo" in u or "icon" in u): return False
+    if any(w in path for w in ("google_news_logo", "google-news-logo", "google_news_icon", "google-news-icon", "favicon", "site-logo", "site_logo", "default-thumbnail", "placeholder")): return False
+    return True
+
 def extract_image(entry):
-    # RSS/Atom media fields
-    for attr in ("media_thumbnail", "media_content"):
-        values = getattr(entry, attr, None) or []
-        if isinstance(values, dict):
-            values = [values]
-        for v in values:
-            if isinstance(v, dict):
-                url = v.get("url")
-                if url and url.startswith(("http://", "https://")):
-                    return url
-
-    # enclosure
-    for enc in getattr(entry, "enclosures", []) or []:
-        if isinstance(enc, dict):
-            url = enc.get("href") or enc.get("url")
-            typ = (enc.get("type") or "").lower()
-            if url and (typ.startswith("image/") or re.search(r"\.(?:jpe?g|png|webp)(?:\?|$)", url, re.I)):
-                return url
-
-    # image embedded in summary/description HTML
-    raw = getattr(entry, "summary", "") or getattr(entry, "description", "") or ""
-    if raw:
-        soup = BeautifulSoup(raw, "html.parser")
-        img = soup.find("img")
-        if img:
-            url = img.get("src") or img.get("data-src")
-            if url and url.startswith(("http://", "https://")):
-                return url
+    for attr in ("media_content","media_thumbnail"):
+        for v in (getattr(entry,attr,None) or []):
+            url=v.get("url","") if isinstance(v,dict) else ""
+            if usable_image(url): return url
+    for enc in getattr(entry,"enclosures",[]) or []:
+        url=enc.get("href") or enc.get("url") or ""
+        if usable_image(url) and ((enc.get("type") or "").startswith("image/") or re.search(r"\.(?:jpe?g|png|webp)(?:\?|$)",url,re.I)):
+            return url
+    for field in ("content","summary","description"):
+        val=getattr(entry,field,None)
+        raw=" ".join(v.get("value","") for v in val) if isinstance(val,list) else (val or "")
+        if raw:
+            soup=BeautifulSoup(raw,"html.parser")
+            for img in soup.find_all("img"):
+                url=img.get("src") or img.get("data-src") or ""
+                if usable_image(url): return url
     return ""
+
+IMAGE_CACHE_PATH=DOCS/"image_cache.json"
+try: IMAGE_CACHE=json.loads(IMAGE_CACHE_PATH.read_text(encoding="utf-8"))
+except Exception: IMAGE_CACHE={}
+OG_REQUESTS=0
+OG_REQUEST_LIMIT=45
+
+def image_for_entry(entry,link):
+    image=extract_image(entry)
+    return image if usable_image(image) else fetch_og_image(link)
 
 CATEGORY_VISUALS = {
     "国内重要ニュース": ("🇯🇵", "国内"),
@@ -107,29 +132,32 @@ CATEGORY_VISUALS = {
 }
 
 def fetch_og_image(url):
-    if not url or not url.startswith(("http://", "https://")):
-        return ""
+    global OG_REQUESTS
+    if not url or not url.startswith(("http://", "https://")): return ""
+    now=datetime.now(timezone.utc).timestamp()
+    cached=IMAGE_CACHE.get(url)
+    if isinstance(cached,dict) and now-cached.get("at",0)<(7*86400 if cached.get("image") else 86400):
+        return cached.get("image","")
+    if OG_REQUESTS>=OG_REQUEST_LIMIT: return ""
+    OG_REQUESTS+=1
+    image=""
     try:
-        headers = {
-            "User-Agent": "Mozilla/5.0 (compatible; PersonalNewsRSS/1.0; +https://github.com/)"
-        }
-        req = Request(url, headers=headers)
-        with urlopen(req, timeout=8) as r:
-            charset = r.headers.get_content_charset() or "utf-8"
-            page = r.read(2_000_000).decode(charset, errors="replace")
-        soup = BeautifulSoup(page, "html.parser")
-        for attrs in (
-            {"property": "og:image"},
-            {"name": "twitter:image"},
-            {"property": "twitter:image"},
-        ):
-            tag = soup.find("meta", attrs=attrs)
+        req=Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; PersonalNewsRSS/1.3)"})
+        with urlopen(req,timeout=6) as r:
+            content_type=r.headers.get("Content-Type","")
+            if "html" not in content_type.lower(): return ""
+            charset=r.headers.get_content_charset() or "utf-8"
+            page=r.read(1_000_000).decode(charset,errors="replace")
+            final_url=r.geturl()
+        soup=BeautifulSoup(page,"html.parser")
+        for attrs in ({"property":"og:image"},{"name":"twitter:image"},{"property":"twitter:image"},{"name":"twitter:image:src"}):
+            tag=soup.find("meta",attrs=attrs)
             if tag and tag.get("content"):
-                return tag["content"].strip()
-    except Exception:
-        pass
-    return ""
-
+                candidate=urljoin(final_url,tag["content"].strip())
+                if usable_image(candidate): image=candidate;break
+    except Exception: pass
+    IMAGE_CACHE[url]={"image":image,"at":now}
+    return image
 
 def fetch_one(name,url,hint,kind):
     feed=feedparser.parse(url)
@@ -144,14 +172,12 @@ def fetch_one(name,url,hint,kind):
         src=source_name(e,name)
         title=normalize_title(title,src)
         text=f"{title} {summary}"
-        if excluded(text): continue
+        if excluded(text) or insect_news(text): continue
         cat=classify(text,hint)
         limit=int(CFG["summary_chars"])
         if len(summary)>limit: summary=summary[:limit].rstrip()+"…"
         guid=hashlib.sha256((link+"|"+title).encode()).hexdigest()
-        image = extract_image(e)
-        if not image:
-            image = fetch_og_image(link)
+        image = image_for_entry(e,link)
         out.append(dict(id=guid,title=title,link=link,summary=summary,source=src,category=cat,published=pub,image=image))
     return out
 
@@ -314,6 +340,39 @@ h2 a{{text-decoration:none}} h2 a:hover{{text-decoration:underline}}
 .meta{{display:flex;justify-content:space-between;gap:8px;font-size:.76rem;color:var(--muted);border-top:1px solid var(--line);padding-top:9px}}
 @media (max-width:1000px){{.grid{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}
 @media (max-width:620px){{.wrap{{padding:12px}} header{{display:block}} .rss{{margin-top:5px}} .grid{{grid-template-columns:1fr;gap:12px}} .toolbar{{margin:0 -12px;padding-left:12px;padding-right:12px}}}}
+
+/* Readability refresh v1.2 */
+.searchbar{{display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:14px}}
+.searchbar label{{font-size:.88rem;font-weight:750;white-space:nowrap}}
+.searchbar input{{flex:1;min-width:0;background:transparent;color:var(--text);border:0;outline:0;font:inherit;padding:7px}}
+.searchbar button{{background:var(--chip);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:7px 12px;cursor:pointer}}
+@media(max-width:620px){{.searchbar label{{display:none}}}}
+:root{{--bg:#f5f7fb;--card:#fff;--text:#172033;--muted:#566176;--line:#dce3ee;--chip:#fff;--chip-active:#2258c8;--chip-active-text:#fff}}
+@media(prefers-color-scheme:dark){{:root{{--bg:#10151e;--card:#1b2431;--text:#f3f6fc;--muted:#b6c2d4;--line:#354355;--chip:#1d2836;--chip-active:#8cb7ff;--chip-active-text:#102033}}}}
+body{{line-height:1.7;letter-spacing:.01em}}
+.wrap{{max-width:1360px;padding:28px 24px}}
+header{{align-items:center;margin-bottom:22px;gap:22px}}
+h1{{font-size:clamp(1.55rem,2.6vw,2.1rem);font-weight:850;letter-spacing:-.02em}}
+.rss{{font-size:.89rem;line-height:1.8}}
+.rss a{{text-decoration:none;font-weight:700}}
+.rss a:hover{{text-decoration:underline}}
+.toolbar{{gap:9px;padding:12px 0 16px;margin-bottom:8px;top:0;box-shadow:0 5px 12px -12px #0009}}
+.filter{{font-size:.9rem;padding:10px 15px;white-space:nowrap}}
+.filter:focus-visible,.bookmark-btn:focus-visible{{outline:3px solid #6b9fff;outline-offset:2px}}
+.status{{font-size:.94rem;font-weight:700;margin:0 0 16px}}
+.grid{{gap:20px}}
+.news-card{{border-radius:18px;box-shadow:0 5px 20px rgba(0,0,0,.055);transition:box-shadow .2s,transform .2s}}
+.news-card:hover{{box-shadow:0 9px 28px rgba(0,0,0,.12);transform:translateY(-2px)}}
+.media.has-image{{aspect-ratio:16/8.8}}
+.card-body{{padding:18px}}
+.category{{font-size:.78rem;padding:5px 10px;font-weight:800;border:1px solid var(--line)}}
+h2{{font-size:1.18rem;line-height:1.55;margin:8px 0 11px;font-weight:800;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}}
+.summary{{font-size:.94rem;line-height:1.7;-webkit-line-clamp:2;margin-bottom:16px}}
+.meta{{font-size:.82rem;padding-top:12px;flex-wrap:wrap}}
+.bookmark-btn{{width:40px;height:40px;font-size:1.45rem}}
+@media(max-width:1000px){{.grid{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}
+@media(max-width:620px){{.wrap{{padding:16px}}.grid{{grid-template-columns:1fr;gap:16px}}.toolbar{{margin:0 -16px 14px;padding-left:16px;padding-right:16px}}.card-body{{padding:16px}}h2{{font-size:1.16rem}}.rss{{margin-top:9px}}header{{margin-bottom:16px}}}}
+
 </style>
 </head>
 <body>
@@ -322,6 +381,7 @@ h2 a{{text-decoration:none}} h2 a:hover{{text-decoration:underline}}
   <div><h1>Personal News RSS</h1><div class="rss">画像付きニュースカード（記事画像優先） ・ <a href='external.html'>📡 外部RSS</a> ・ <a href='rss-admin.html'>⚙ RSS管理</a></div></div>
   <div class="rss">RSSリーダー登録用：<a href="feed.xml">feed.xml</a></div>
 </header>
+<div class="searchbar"><label for="newsSearch">🔎 記事を検索</label><input id="newsSearch" type="search" placeholder="キーワードでニュースを絞り込む" autocomplete="off"><button id="resetSearch" type="button">クリア</button></div>
 <nav class="toolbar">{''.join(buttons)}</nav>
 <div id="status" class="status"></div>
 <main id="grid" class="grid">{''.join(cards)}</main>
@@ -330,6 +390,7 @@ h2 a{{text-decoration:none}} h2 a:hover{{text-decoration:underline}}
 const buttons=[...document.querySelectorAll('.filter')];
 const cards=[...document.querySelectorAll('.news-card')];
 const status=document.getElementById('status');
+const newsSearch=document.getElementById('newsSearch');
 const STORAGE_KEY='personal-news-rss-bookmarks-v1';
 function loadBookmarks(){{try{{const v=JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]');return new Set(Array.isArray(v)?v:[]);}}catch(e){{return new Set();}}}}
 let bookmarks=loadBookmarks();
@@ -342,6 +403,7 @@ function filterNews(category,setHash=true){{
     if(category==='all') visible=true;
     else if(category==='bookmarks') visible=bookmarks.has(card.dataset.id);
     else visible=card.dataset.category===category;
+    if(visible && newsSearch.value.trim()) visible=card.textContent.toLocaleLowerCase().includes(newsSearch.value.trim().toLocaleLowerCase());
     card.hidden=!visible;
     if(visible) shown++;
   }});
@@ -352,6 +414,8 @@ function filterNews(category,setHash=true){{
 }}
 cards.forEach(card=>{{const btn=card.querySelector('.bookmark-btn');if(!btn)return;btn.addEventListener('click',e=>{{e.preventDefault();e.stopPropagation();const id=card.dataset.id;if(bookmarks.has(id))bookmarks.delete(id);else bookmarks.add(id);saveBookmarks();syncBookmarkUI();const active=buttons.find(b=>b.classList.contains('active'))?.dataset.category||'all';if(active==='bookmarks')filterNews('bookmarks',false);}});}});
 buttons.forEach(b=>b.addEventListener('click',()=>filterNews(b.dataset.category)));
+newsSearch.addEventListener('input',()=>filterNews(buttons.find(b=>b.classList.contains('active'))?.dataset.category||'all',false));
+document.getElementById('resetSearch').onclick=()=>{{newsSearch.value='';filterNews(buttons.find(b=>b.classList.contains('active'))?.dataset.category||'all',false);}};
 syncBookmarkUI();
 let initial='all';
 if(location.hash){{try{{const h=decodeURIComponent(location.hash.slice(1));if(buttons.some(b=>b.dataset.category===h))initial=h;}}catch(e){{}}}}
@@ -389,9 +453,10 @@ def fetch_external_feed(cfg):
     for e in d.entries[:40]:
         title=re.sub(r"\s+"," ",getattr(e,"title","")).strip(); link=getattr(e,"link","").strip()
         if not title or not link: continue
-        summary=clean_summary(getattr(e,"summary","") or getattr(e,"description","") or "")
+        summary=clean(getattr(e,"summary","") or getattr(e,"description","") or "")
+        if insect_news(title + " " + summary): continue
         pub=parse_date(e); guid=hashlib.sha256(("external|"+link+"|"+title).encode()).hexdigest()
-        image=extract_image(e) or fetch_og_image(link)
+        image=image_for_entry(e,link)
         out.append(dict(id=guid,title=title,link=link,summary=summary,source=name,category=genre,published=pub,image=image,tags=entry_tags(e)))
     return out
 
@@ -409,6 +474,20 @@ def write_external_index(items):
     tbs="".join(f"<button class='tf' data-tag='{html.escape(t,quote=True)}'>#{html.escape(t)}</button>" for t in tags[:60])
     page=f"""<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>外部RSS</title><style>
 *{{box-sizing:border-box}}body{{margin:0;background:#111318;color:#edf0f5;font-family:system-ui,sans-serif}}.w{{max-width:1500px;margin:auto;padding:20px}}a{{color:inherit}}nav a,button,select{{background:#1b1f27;color:#edf0f5;border:1px solid #303744;border-radius:999px;padding:7px 11px;margin:3px;text-decoration:none}}.tools,.tagbar{{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}}.grid{{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}.card{{background:#1b1f27;border:1px solid #303744;border-radius:15px;overflow:hidden}}.card[hidden]{{display:none}}.media{{display:block;aspect-ratio:16/9;overflow:hidden}}.media img{{width:100%;height:100%;object-fit:cover}}.fallback{{height:72px;display:grid;place-items:center;font-size:2rem;background:#252b36}}.body{{padding:14px}}small,p{{color:#9da6b5}}h2{{font-size:1.05rem}}p{{font-size:.9rem}}.active{{background:#edf0f5;color:#111318}}@media(max-width:1000px){{.grid{{grid-template-columns:repeat(2,1fr)}}}}@media(max-width:620px){{.grid{{grid-template-columns:1fr}}}}
+
+/* Readability refresh v1.2 */
+body{{background:#10151e;color:#f3f6fc;line-height:1.7}}.w{{max-width:1360px;padding:28px 24px}}h1{{font-size:2rem;margin:0 0 18px}}
+nav{{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}}nav a{{padding:9px 14px;font-weight:750}}
+.tools{{align-items:center;background:#1b2431;border:1px solid #354355;border-radius:14px;padding:14px;margin:16px 0;gap:10px}}
+.tools select{{min-width:200px;font-size:1rem;padding:10px}}.tools button{{padding:10px 15px;cursor:pointer}}
+.tagbar{{max-height:122px;overflow-y:auto;gap:7px;margin:18px 0}}.tagbar button{{cursor:pointer}}
+.grid{{gap:20px}}.card{{background:#1b2431;border-color:#354355;border-radius:18px;box-shadow:0 5px 20px #0002}}
+.body{{padding:18px}}.body h2{{font-size:1.18rem;line-height:1.55;margin:10px 0}}.body h2 a{{text-decoration:none}}.body h2 a:hover{{text-decoration:underline}}
+.body p{{font-size:.94rem;line-height:1.7;color:#b6c2d4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}
+.body small{{font-size:.83rem;color:#b6c2d4}}.active{{background:#8cb7ff;color:#102033}}
+@media(max-width:1000px){{.grid{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}
+@media(max-width:620px){{.w{{padding:16px}}.grid{{grid-template-columns:1fr;gap:16px}}h1{{font-size:1.6rem}}.tools select{{min-width:0;flex:1}}}}
+
 </style></head><body><div class="w"><h1>📡 外部RSS</h1><nav><a href="index.html">📰 マイニュース</a><a href="external.html">📡 外部RSS</a><a href="rss-admin.html">⚙ RSS管理</a></nav><div class="tools">サイト <select id="site"><option value="">すべて</option>{opts}</select><button id="clear">解除</button><span id="count"></span></div><div class="tagbar">{tbs}</div><main class="grid">{''.join(cards)}</main></div><script>
 const cs=[...document.querySelectorAll('.card')],s=document.getElementById('site'),ct=document.getElementById('count');let tag='';function ap(){{let n=0;cs.forEach(c=>{{let ok=(!s.value||c.dataset.site===s.value)&&(!tag||(c.dataset.tags||'').split('|').includes(tag));c.hidden=!ok;if(ok)n++}});ct.textContent=n+'件';document.querySelectorAll('.tf').forEach(b=>b.classList.toggle('active',b.dataset.tag===tag))}}s.onchange=ap;document.getElementById('clear').onclick=()=>{{s.value='';tag='';ap()}};document.querySelectorAll('.tf,.tag').forEach(b=>b.onclick=()=>{{tag=b.dataset.tag;ap();scrollTo(0,0)}});ap();
 </script></body></html>"""
@@ -593,6 +672,7 @@ def main():
     external.sort(key=lambda x:x["published"],reverse=True)
     write_external_index(external)
     write_rss_admin()
+    IMAGE_CACHE_PATH.write_text(json.dumps(dict(list(IMAGE_CACHE.items())[-1000:]),ensure_ascii=False),encoding="utf-8")
     print("generated",len(items),"items")
 
 if __name__=="__main__": main()
