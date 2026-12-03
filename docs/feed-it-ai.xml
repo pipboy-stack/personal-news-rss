@@ -4,84 +4,56 @@
 <link>https://example.invalid/</link>
 <description>個人用ニュースフィード</description>
 <language>ja</language>
-<lastBuildDate>Wed, 02 Dec 2026 17:46:04 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 01:13:42 +0000</lastBuildDate>
 <item>
-<title>英国の最難関サイバー防衛試験、米OpenAI最新モデルは5時間で突破</title>
-<link>https://news.google.com/rss/articles/CBMibEFVX3lxTE5HUXVxLUFJRG9feEF2WHdwOXdsR1h0QjROWFUxMEtNUGduQUlDMGlleERXaDN1ZFBLZWJIRUlob050eVNjZjFGNjRaUUVrNkdhUTlnY0lwRmtGaUdwai1iY0JaUEpCNmpmMmY4Zg?oc=5</link>
-<guid isPermaLink="false">107aec7eb2598b14d7c2f1f01008470fc4d1fbef4ee41ca222665a832ed1e881</guid>
-<pubDate>Wed, 02 Dec 2026 17:37:35 +0000</pubDate>
+<title>米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告 AIによる暗号研究の進展受け</title>
+<link>https://www.itmedia.co.jp/news/article/2612/03/2000003670/</link>
+<guid isPermaLink="false">7e85d1f1a33e02ae2e55ace9878d723a23e5264ae0bd55f27165057cbc2ac7d2</guid>
+<pubDate>Thu, 03 Dec 2026 00:51:45 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>英国の最難関サイバー防衛試験、米OpenAI最新モデルは5時間で突破 日本経済新聞</p><p><b>ソース:</b> 日本経済新聞</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>米国家安全保障局（NSA）は、最先端AIによる暗号研究の進展を受け、国家安全保障システムの耐量子暗号（PQC）への移行を直ちに加速するよう勧告した。現在の暗号に直ちに広範な脅威をもたらすものではないと評価しつつ、計画的な移行を促している。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>Google、Google AI StudioおよびGemini Live APIにおいて開発者向けに2,000種類以上のプリセット音声を提供開始</title>
-<link>https://news.google.com/rss/articles/CBMirgFBVV95cUxOUllnZUJmc2ZtTlZ1ekIzeXlYZ09XeHdoMC1YTXhyQVZzczBBVDhickJUVFFnOEJkNzE5MDhFcEdqTzZCY2lCRTBUaktOTlEyM3FmVEh1eWNaQkpkeGhsYmRjcmNUMDBXWk9GVkp3VmNDMy1hdUhSVWFZaDVDMUhLdk91WEZrNDgyeFBqa2tRMzJKMDBoaU5INHYyRVgycWhkVkZJc3BxaVVPNGxOMnc?oc=5</link>
-<guid isPermaLink="false">300aea5089d0e08dbdf1eeea49aadd4365680040f52cf2f1424276b909df101a</guid>
-<pubDate>Wed, 02 Dec 2026 17:12:50 +0000</pubDate>
+<title>「109シネマズ」に不正アクセス、個人情報9万件漏えいか チケットWeb販売いまだ停止、窓口か券売機のみに</title>
+<link>https://www.itmedia.co.jp/news/article/2612/03/2000003669/</link>
+<guid isPermaLink="false">6fcc59b52c47e7b69ab30ab2e1d994c3bf340971605f9f61792e63356f945d9d</guid>
+<pubDate>Thu, 03 Dec 2026 00:51:39 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Google、Google AI StudioおよびGemini Live APIにおいて開発者向けに2,000種類以上のプリセット音声を提供開始 Moomoo</p><p><b>ソース:</b> Moomoo</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>オンラインチケット販売は1日夕から停止している。3日上映分のチケットは、劇場窓口と自動券売機で販売する。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>Google：Gemini 4のリアルタイム翻訳機能がGoogle翻訳およびGoogle Meetで順次展開中</title>
-<link>https://news.google.com/rss/articles/CBMipgFBVV95cUxNMHhoRk5POWZXbklwN1hSd0pteE5oc0pWSmhZM0JRQWNKYWF4UkVxN1FHdUxHaVUxa0VvS19UU1RTM204czJtNFEzdGEyeDloc2JtSzNxTmV6em40S2Q1blBoNWQ5SjRLcW9lbXNFd1hseVBxREtsWnJlZ3otdlIwa3M1MXdzMmpSYXNaN0FBS1p1UU5TTlZmbXhjR0wtb2lYYUgxekhR?oc=5</link>
-<guid isPermaLink="false">b4ef958d4daa50c85f3a122b9abebbfbefa9a53818fbb613b8567823bfbb4910</guid>
-<pubDate>Wed, 02 Dec 2026 17:11:31 +0000</pubDate>
+<title>京都銀行、ローン申込者情報1万人分漏えい 免許証やマイナ画像26人分も NTTデータのシステムに不正アクセス</title>
+<link>https://www.itmedia.co.jp/news/article/2612/03/2000003658/</link>
+<guid isPermaLink="false">d5b4bdd3e9bfb2c9fd7fa5b347122e8e4ab3048340a0ca64845fbf346a49ddf5</guid>
+<pubDate>Thu, 03 Dec 2026 00:10:46 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Google：Gemini 4のリアルタイム翻訳機能がGoogle翻訳およびGoogle Meetで順次展開中 Moomoo</p><p><b>ソース:</b> Moomoo</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>26人分は、運転免許証やマイナンバーカードなど本人確認書類の画像データも漏れた。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>グーグル、ユーザー操作なしでコード実行を可能にするAndroidの3つの脆弱性を修正</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE9vY21JTElfeTJJYXdfTHJMVWdURlNrUWs4Z0JmOWJHczdmclZtdVRkX0hoMWVJVWw5N0lrY2FhOUhuNmtKUTJGenpTTWRscVdOMzZlSjcxNzItb0d3REN2ckVVd0pENzlVOEFaVjJGYWZiS3Ix?oc=5</link>
-<guid isPermaLink="false">a181cf495d39354eab4a2a31a239933c80079d6a67fb834fcc4330f1c9fb82a0</guid>
-<pubDate>Wed, 02 Dec 2026 16:05:00 +0000</pubDate>
+<title>Google、音声対話モデル「Gemini 4 Live」発表 応答開始まで0.39秒に 70以上の言語の同時通訳モデルも</title>
+<link>https://www.itmedia.co.jp/news/article/2612/03/2000003657/</link>
+<guid isPermaLink="false">cdda932528fb8f0c3538a0611d64bca993ce72ab4b05d14f37ac4aee1b21879f</guid>
+<pubDate>Wed, 02 Dec 2026 23:33:22 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグル、ユーザー操作なしでコード実行を可能にするAndroidの3つの脆弱性を修正 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Googleは、リアルタイム音声対話モデル「Gemini 4 Live」と70以上の言語に対応する音声翻訳モデル「Gemini 4 Live Translate」を発表した。応答開始までの時間を0.39秒に短縮し、映像から自発的に話し掛ける機能も追加。GeminiアプリやGoogle翻訳、スマートグラスなどに順次展開する。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>「ウォーターサーバーのおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはプレミアムウォー</title>
-<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE0zRk1GVGNRQVdVNWhYd2lFYndPNElCQ3BuSFdZVEVYbm9xRWFYYzlPTF82NEpaLXZyTGxTSmZpTFk1cFZhMHBHUktCZWNYOXc4bHBYUWE4NU5fMGIwampPRXpVd3BvcExrTWE1SXFzOEdGS25JbU5KX3Zabw?oc=5</link>
-<guid isPermaLink="false">2fa099a31b24755db79ee43c597b8ec334433603c747ff75537060a2c4eedad6</guid>
-<pubDate>Wed, 02 Dec 2026 16:00:32 +0000</pubDate>
+<title>「ヒューマノイドのハッキングはWebよりもシャレにならない」 日本のロボットベンチャーがわざわざ独自チップを作った理由</title>
+<link>https://www.itmedia.co.jp/news/article/2612/03/2000003652/</link>
+<guid isPermaLink="false">412cbd9f57ffe026c5f0c025f43c77286f43e203fe3496efb0ee2ef1b1311dae</guid>
+<pubDate>Wed, 02 Dec 2026 23:30:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>「ウォーターサーバーのおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはプレミアムウォー ニコニコニュース</p><p><b>ソース:</b> ニコニコニュース</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>ドーナッツロボティクスが、ロボットをオフラインで自律稼働させる独自AIチップの試作品を発表した。高速化・省電力化に加え、セキュリティ耐性を高め、米中が先行するフィジカルAI市場での普及を目指す。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>生成AIへの入力前、23％が「特に確認や対応をしていない」削除・置換をしていない社内情報を入力した人は10％―Ninj</title>
-<link>https://news.google.com/rss/articles/CBMie0FVX3lxTFB3anNJVTl4aFY3X2JvOWdjX2VPdlRCX3NXMEFYYnRUb3VqeVRVY1NCTXl0T09hVC1jamszeDVqNWFybWJfOVlaT0FkLTZMRGZVZnBaMnZ0OUVST05XRGVXemk3U1FjMzZibVF0WUdhS3MxMEswaGFzaEFGQQ?oc=5</link>
-<guid isPermaLink="false">3a2fd3a05c3c2ec54634659ddaebe6d40e3f8c982976a2336b475e9a5b34b97d</guid>
-<pubDate>Wed, 02 Dec 2026 16:00:31 +0000</pubDate>
+<title>NVIDIAのフアンCEO、GTCにサプライズ登壇 議会聴取の翌日に</title>
+<link>https://www.itmedia.co.jp/news/article/2612/03/2000003656/</link>
+<guid isPermaLink="false">0c919b50fd766b4c4fa7864de989673faa045d6060813088964715f37adb5e24</guid>
+<pubDate>Wed, 02 Dec 2026 21:41:51 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>生成AIへの入力前、23％が「特に確認や対応をしていない」削除・置換をしていない社内情報を入力した人は10％―Ninj ニコニコニュース</p><p><b>ソース:</b> ニコニコニュース</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>NVIDIAのジェンスン・フアンCEOは、ワシントンD.C.で開催中の「GTC Washington, D.C.」のパネルディスカッションにサプライズ登壇し、数週間の不在を謝罪した。前日の1日には不倫疑惑や対中半導体輸出を巡り米下院の非公開聴取を受けており、3日には米上院銀行委員会の公聴会で証言する予定だ。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>「AIO対策ツールのおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはOtterly.A</title>
-<link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nc2c5Z2dvOG9GSDBKU2x2bHpqb1NlanktSHh5dG80Qnp6ZWZwUG10dUU2UW5Od1pQX1puc3VQb0w4Vm1GQXdfUlNMYWw4clpSTEQtMUM1Y3VDWlVoYVkzdUZNRVpBTGdV?oc=5</link>
-<guid isPermaLink="false">fab7fbfec83750ccc490f3ebb886bf21e5ab6ee017225737ba6d6fccb2a3ea74</guid>
-<pubDate>Wed, 02 Dec 2026 16:00:20 +0000</pubDate>
+<title>【やじうまミニレビュー】Alexa+の実力をEcho Timeで検証。強力なAmazon連携、AIは成長に期待</title>
+<link>https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2161387.html</link>
+<guid isPermaLink="false">8ff30113815775be7d59e511857987b33ae5df8cfff6e5b15c8fbc7f4ccfc70b</guid>
+<pubDate>Wed, 02 Dec 2026 21:13:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>「AIO対策ツールのおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはOtterly.A ニコニコニュース</p><p><b>ソース:</b> ニコニコニュース</p>]]></description>
-</item><item>
-<title>OpenAIがDotsエージェントを拡大展開、Meta Platformsのデジタルアシスタントに対抗</title>
-<link>https://news.google.com/rss/articles/CBMicEFVX3lxTE9iUDF2ODQxX29YSFVEOUdOVFVQX0xscnd0QmgzSGhEODYyOGRROGNMclJQSnFoMWhBdDVUZzlKZnlaUXZyUGFLTmlOSGRBYTdyZlc0Q093WThCdnFnZXdqTE9ZQ2E2bVpJcXJES1BPc0Q?oc=5</link>
-<guid isPermaLink="false">f10184cc46ad1746f75b3a6efdd0e5090d51b24b72ccedc7c21f19fd7ea65a74</guid>
-<pubDate>Wed, 02 Dec 2026 15:27:00 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAIがDotsエージェントを拡大展開、Meta Platformsのデジタルアシスタントに対抗 Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース</p><p><b>ソース:</b> Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース</p>]]></description>
-</item><item>
-<title>OpenAI、DotsをChatGPT Plusに拡大し、米国でWallet決済に対応</title>
-<link>https://news.google.com/rss/articles/CBMikgFBVV95cUxNZTRLYUxFQ1p2ZHQxU2txY3VLT1BBTm0tM3ZzenBFeVZ6cFJXdlgxWk5wVXlibjNnR285MWJ2dTVrd044aEhGNC1OUV90eGZLa1hha3dtZ2p0aXhPQUxqR21YWk5GMmxCbUFaWGlhWVZGQnRaZ29MRENpSlRIc0pIZ016S2YzRThIWDhzMUh5d09zUQ?oc=5</link>
-<guid isPermaLink="false">7b63a63d74965aa920f87e4db56b0f4a5e95ddb209c15066fc1565e0f6b6afe2</guid>
-<pubDate>Wed, 02 Dec 2026 15:05:02 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、DotsをChatGPT Plusに拡大し、米国でWallet決済に対応 Unite.AI</p><p><b>ソース:</b> Unite.AI</p>]]></description>
-</item><item>
-<title>米OpenAI、企業価値や資金調達力に募る投資家の懸念</title>
-<link>https://news.google.com/rss/articles/CBMid0FVX3lxTE5TNC1NWXBCUGpvVE5EX1JUSFBURTdIQ1Btb09PNzVoZVBaQ1drcUplZE1OLTMwVVFQTWE5c3hqVHFiOE5pUWlLS3dmaWExMTUwV1JkOURMc0p4ZnQ0cDFzVjBNM0xFUnNLNVFmb25HRm10Z0poTkZZ?oc=5</link>
-<guid isPermaLink="false">fcba67fccc6830d6ca77d07884e015c3c8f9dd14fc1eb7a6377197f5943e5c7e</guid>
-<pubDate>Wed, 02 Dec 2026 15:00:00 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>米OpenAI、企業価値や資金調達力に募る投資家の懸念 日本経済新聞</p><p><b>ソース:</b> 日本経済新聞</p>]]></description>
-</item><item>
-<title>Android勢、歓喜！ 言わば“純正”の忘れ物防止タグ「Pixel Tag」を自腹購入</title>
-<link>https://news.google.com/rss/articles/CBMickFVX3lxTE1sb2J5eTdnNVptby1rLTJQdHBSU3lpeFE4VnRBZlFJMzNxZF9yeXJsTlVua2wyWFQyVHZjZFVobTlLY3lIMEw5Q19NYW5QSWxuejhJbDZpTUF4UHFPelFObXVMVTg3aUYtaVFWN0prMll2QQ?oc=5</link>
-<guid isPermaLink="false">fad623e9c193525ce3939a3dde9f648038e6c58faef164c9ad3e0cf7920d347c</guid>
-<pubDate>Wed, 02 Dec 2026 15:00:00 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Android勢、歓喜！ 言わば“純正”の忘れ物防止タグ「Pixel Tag」を自腹購入 ケータイ Watch</p><p><b>ソース:</b> ケータイ Watch</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p></p><p><b>ソース:</b> PC Watch</p>]]></description>
 </item><item>
 <title>メルカリ、AI使った新サービスをいち早く公開する「mercari0」始動 第1弾はトレカの価値を調べるツールなど</title>
 <link>https://www.itmedia.co.jp/news/article/2612/02/2000003654/</link>
@@ -90,186 +62,53 @@
 <category>IT・AI</category>
 <description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>メルカリは12月2日、AIを使って開発した新サービスをいち早く公開する場「mercari0」（メルカリゼロ）を立ち上げたと発表した。第1弾として、トレーディングカードの価値や損益を確認できる「T by mercari0」と、AIが商品を提案する「Q by mercari0」のβ版の提供を始めた</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>OpenAI、自発型エージェント「Dots」を日本を含む世界のChatGPT Plus加入者に開放</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1vdEo5by0zVHltZ1B5bDIzUW5xVzZYbmZIWE5sRzJHUUtFakVvME5adjdJM0F2aEdjbk91WDNLRjRja1FNMklpYVBsalNMYWxvV1BjZldFaDN3Z3c2NS03X2VPZlNnM0RmNTFFeHhsci1Uc0Zz?oc=5</link>
-<guid isPermaLink="false">3e900a0db29edca5a3fc483120ea9b486e3acd6d1d998799771dc2b77288040f</guid>
-<pubDate>Wed, 02 Dec 2026 14:55:00 +0000</pubDate>
+<title>通信アプリで他人のクレカ情報提供か 容疑で男子高校生逮捕 約475万件無料公開も</title>
+<link>https://www.itmedia.co.jp/news/article/2612/02/2000003646/</link>
+<guid isPermaLink="false">429762d00a20aedef8344e7dcb2ebf4b6cc14d8657d0f8bb683156da50e19604</guid>
+<pubDate>Wed, 02 Dec 2026 08:20:27 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、自発型エージェント「Dots」を日本を含む世界のChatGPT Plus加入者に開放 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>秘匿性の高い通信アプリを使ってクレジットカード情報などを公開し売買したとして、京都府警は12月2日、不正アクセス禁止法違反の疑いで高校生の少年（16）＝京都府精華町＝を逮捕した。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>“撮ること”をAI映像制作にどう融合させるのか？</title>
-<link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rWEk3ZXdzOUpzbnJBNXFmRzhUVEd2Ymt3emtXemxEOENtUk84MWVjMlNMNEdqU2JNYlBEaXFzXzY2bnk5X1hZdWU0THpIUQ?oc=5</link>
-<guid isPermaLink="false">afd5162d92c433cf4a483a7cc6706093ffed073554e82c2c66537829e5b10926</guid>
-<pubDate>Wed, 02 Dec 2026 14:39:46 +0000</pubDate>
+<title>「出社したら1日5000円」──HENNGEが年間2.5億円をかけてまで“雑談できるオフィス”にこだわるワケ</title>
+<link>https://www.itmedia.co.jp/news/article/2612/02/2000003645/</link>
+<guid isPermaLink="false">f99b005725aa761ba03fc2e1e3c2220871ed6cd0a3864191dbb935a3aee6741b</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:15 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>“撮ること”をAI映像制作にどう融合させるのか？ VIDEO SALON</p><p><b>ソース:</b> VIDEO SALON</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>HENNGEは出社1日あたりの手当を、導入時の5倍となる5000円まで引き上げた。義務化せず手当で出社を促す理由や出社率の変化、新宿への本社移転の狙いを同社に聞いた。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>【PDFダウンロード】Claude Motion神ワザ6選、説明動画づくりの手順</title>
-<link>https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kMWJsOGNocTVRMnZaZVl3bkp6MG5vRzhLNGJfaE5WWEVNZThLU3o0MGhQdE03TlZQQVJqcEMxVVMwSW1lTW5QSXpGaw?oc=5</link>
-<guid isPermaLink="false">83cef70c6d1a9270b8521fbf32ffb45e23dca639d83580b7a3b4b28937c87fbb</guid>
-<pubDate>Wed, 02 Dec 2026 14:32:38 +0000</pubDate>
+<title>画像を編集可能なSVGへ変換。Baidu、AI「Unlimited-SVG」公開</title>
+<link>https://pc.watch.impress.co.jp/docs/news/2161304.html</link>
+<guid isPermaLink="false">5cd92d9880b737894a668e26580d34aa0d5aed949b729dd7d7fbca85e7289086</guid>
+<pubDate>Wed, 02 Dec 2026 07:59:54 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【PDFダウンロード】Claude Motion神ワザ6選、説明動画づくりの手順 ビジネス+IT</p><p><b>ソース:</b> ビジネス+IT</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>中国Baiduは12月1日、画像を編集可能なSVG形式に変換するAIモデル「Unlimited-SVG」をHugging FaceやModelScopeで公開した。MITライセンスで提供するオープンウェイト(モデルの重み)モデルで、無料で利用できる。</p><p><b>ソース:</b> PC Watch</p>]]></description>
 </item><item>
-<title>Google Chrome 158で229件の脆弱性を修正、Criticalは21件 CVE-2026-141751など、Windows・macOS・Linux・Androidで更新を|セキュリティニュースのセキュリティ対策Lab</title>
-<link>https://news.google.com/rss/articles/CBMiowFBVV95cUxNT0ZtSk80VWs0bUptb2hQV0FWd3JyaVlLZlpDcnhJMmdjM2hOUFRpMWlMWmJNWkVQeWZJUFJycmMta2xUQXJmSHFvZWh5dDFqT3dFZDVjbDlwTEowR0FzSVVCcTJiZmRIWUxEMUptcVRvQnNudGhnS0JSUTd1YXhtZTlJX21TVUl6RHcyQjNCa3VudThmc1AxSmZPbGNHTkdrOFhB?oc=5</link>
-<guid isPermaLink="false">8b4355465b33c190a3e20e5f9c04ee905e843a5c769a282f05ba33745e0a148f</guid>
-<pubDate>Wed, 02 Dec 2026 14:25:08 +0000</pubDate>
+<title>18年前からあったUEFIの脆弱性、AnthropicとGoogleがAIで発見</title>
+<link>https://pc.watch.impress.co.jp/docs/news/2161229.html</link>
+<guid isPermaLink="false">469be422468def8e00345959b26dda8253e565b2e6ca1387fe4ce9bbee16c541</guid>
+<pubDate>Wed, 02 Dec 2026 07:18:27 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Google Chrome 158で229件の脆弱性を修正、Criticalは21件 CVE-2026-141751など、Windows・macOS・Linux・Androidで更新を|セキュリティニュースのセキュリティ対策Lab 合同会社ロケットボーイズ</p><p><b>ソース:</b> 合同会社ロケットボーイズ</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>約18年間にわたって、UEFIにプリブート環境での任意コード実行につながる脆弱性が潜んでいたことが分かった。Anthropicは11月30日、ファームウェア開発環境「EDK II」に存在する脆弱性「CVE-2026-97631」について報告した。Claude(未公開の社内研究用バージョン)を利用して見つけたもので、パッチの開発もClaudeが行なった。開発元のTianoCoreにはあらかじめ報告済みで、10月15日にリファレンスコードへ修正が反映され、その後アドバイザリも公開…</p><p><b>ソース:</b> PC Watch</p>]]></description>
 </item><item>
-<title>非エンジニアのためのClaude Code仕事術、「有能な部下」としての使い方を一冊に</title>
-<link>https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ndFBDTGkzYkVsZXlkZjdzVmduRVl6dElhRm96WVpCdUtDc05mTkxSdW9GUnJDdkRzTUxrdVZLOVRYdw?oc=5</link>
-<guid isPermaLink="false">3142717abe8fbb9ffbd7963cecd412d24393b51fb946c59bb6680de5224ca5f0</guid>
-<pubDate>Wed, 02 Dec 2026 14:23:49 +0000</pubDate>
+<title>AWSからAIネイティブなオフィススイート 「Quick Docs」「Quick Sheets」「Quick Slides」提供へ</title>
+<link>https://www.itmedia.co.jp/news/article/2612/02/2000003640/</link>
+<guid isPermaLink="false">409fb7ada8be2680a4e180662e745eec15c2414ad7681004afd253b62955c8a2</guid>
+<pubDate>Wed, 02 Dec 2026 06:21:43 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>非エンジニアのためのClaude Code仕事術、「有能な部下」としての使い方を一冊に shiritomo</p><p><b>ソース:</b> shiritomo</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>米Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>Blenderを開かずに3D制作完了、個人開発のClaude Code拡張がGitHub4,300スター超え</title>
-<link>https://news.google.com/rss/articles/CBMiQkFVX3lxTE5qVmxHLVZHLUtDS0F5Rm1QaVBnQlhxcngwV09VU0QyR0lSelltSTJ3ZGRsN0NBbzQ0LXR0S1JxaksxQQ?oc=5</link>
-<guid isPermaLink="false">893395257766bac639f0f467ea71877f996a53c272a8f127a30c30baad6d0e1e</guid>
-<pubDate>Wed, 02 Dec 2026 14:23:34 +0000</pubDate>
+<title>ビューカード会員の個人情報4838件漏えい 会員サイト「VIEW&#x27;s NET」に不正アクセス、サービス停止</title>
+<link>https://www.itmedia.co.jp/news/article/2612/02/2000003639/</link>
+<guid isPermaLink="false">167716e9a080d13cd72e08d6c9db60a588b706f32e288f1517cbe3948810e306</guid>
+<pubDate>Wed, 02 Dec 2026 06:08:55 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Blenderを開かずに3D制作完了、個人開発のClaude Code拡張がGitHub4,300スター超え shiritomo</p><p><b>ソース:</b> shiritomo</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>VIEW&#x27;s NETとビューカードアプリのサービスは一時停止しており、利用者からは「引き落とし額が分からなくて困っている」といった声が出ている。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>Androidマルウェアは、Google Chromeになりすまして画面上のアクティビティを監視する。</title>
-<link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcXpaOGRvSEo0LWJmNzc4bE03WkQ0XzhfV3FQLV8tM1pJalhnWlVYejEtV0NHTmlpblk3YjdNY29TclhfN21oZU9Zdi1DeXUzcHEzR1lOMnhoY0pWUDU0b0RmTUFRa1lzOXo4aFFaX3pDanpfZWlHcTRianF0NUlyVjh5dmxOc2ZCamZv?oc=5</link>
-<guid isPermaLink="false">b114373bffc329a63e4e9e44249bd8026bf03010c09b6fecb567ca3baa208af1</guid>
-<pubDate>Wed, 02 Dec 2026 14:10:47 +0000</pubDate>
+<title>Google、AI検索からのクリック数やクリック率を「Search Console」で確認可能に</title>
+<link>https://www.itmedia.co.jp/news/article/2612/02/2000003635/</link>
+<guid isPermaLink="false">0bdfb040583005a6012f29c9517a5a958605680bf2966633a2ab16c468a68c48</guid>
+<pubDate>Wed, 02 Dec 2026 05:32:51 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Androidマルウェアは、Google Chromeになりすまして画面上のアクティビティを監視する。 Vietnam.vn</p><p><b>ソース:</b> Vietnam.vn</p>]]></description>
-</item><item>
-<title>OpenAIのAIモデルが、英国が抱える最も困難なサイバーセキュリティ上の課題を克服した。</title>
-<link>https://news.google.com/rss/articles/CBMilwFBVV95cUxNXzNjTXkydzVORmtuSXVkSDNNbHBqN1k1aktMMkVELXRFR0JkbVA4amVxVjBFVmNmMUc2cFpuTWhkNWE3S0laaFIzRGtMQ3ZJeXR5c204eFJTSXBheTNCSHBOeGFKQUgtYzdnY0hCZE5oeUR0RG0wRGZtZGk5X2xnbjhDbEpXYzh4UHRpOTAtRFkzeGRkX2dR?oc=5</link>
-<guid isPermaLink="false">9e2385f6abdbe616766391a1527826bf59750e52b6fabf519c457e42188ca937</guid>
-<pubDate>Wed, 02 Dec 2026 14:05:18 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAIのAIモデルが、英国が抱える最も困難なサイバーセキュリティ上の課題を克服した。 Vietnam.vn</p><p><b>ソース:</b> Vietnam.vn</p>]]></description>
-</item><item>
-<title>AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ</title>
-<link>https://news.google.com/rss/articles/CBMihgFBVV95cUxNa1ZzRk5XbFBjQzZCbmZxUHdTdF93YnBrdWEzSzlxU3B4MWRoUVB3NHNXN09BWWNpdHluSTduN1pFTms4Vk1wYU1MVlVPVlNVNzF6ZVV6TWN0MzRSaG5SRlc4SnRyQldBb2FVcm44bWhyWjRBdmhWRFdublpCRTV3ZkdYWlJIZw?oc=5</link>
-<guid isPermaLink="false">af7ec6ec8e9b51f1ce0284f94fddbc2114cb72c9e2a27c17efd6ed1b1926a19f</guid>
-<pubDate>Wed, 02 Dec 2026 13:59:24 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>AWSとOpenAIが協力してFDE（Forward Deployed Engineering）を展開へ Publickey</p><p><b>ソース:</b> Publickey</p>]]></description>
-</item><item>
-<title>宿泊業界特化の生成AI研修「Hotel AI Academy」を本格展開。宿泊業界の現場・本部で活用できるAIエージェントを、最短2日で習得。</title>
-<link>https://news.google.com/rss/articles/CBMickFVX3lxTE54S3FjT3FDRl9oRjUzMzM2SGJLdVhucEtsbnRUbmoxZlZBTHoxOHNyQll1TlhSQkFYT3g1ZW1oOGhLb1h2SXZQdzJucVdqNlI4MVVSTGtyYUJ3YnBVX0hobTNUNWZ5WGJIWkRKQkhONVY4QQ?oc=5</link>
-<guid isPermaLink="false">96d3db8c76063c0911aa11058fff19b31cb575f15cb79016a3110a5fb8b4dab7</guid>
-<pubDate>Wed, 02 Dec 2026 13:10:03 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>宿泊業界特化の生成AI研修「Hotel AI Academy」を本格展開。宿泊業界の現場・本部で活用できるAIエージェントを、最短2日で習得。 Infoseek</p><p><b>ソース:</b> Infoseek</p>]]></description>
-</item><item>
-<title>【こいつ…動くぞ!】貴方の資料がヌルヌルうごく「Claude Motion」神ワザ6選</title>
-<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6Uk9nR2F0THdqTEtMQ1Jtc3ROMjJjSVk3cy1STEkzOGo4Z0VpUmhJTGRSQkJNYndtRWdWdTR1Rl9QM0Y4Nzl0YlRWdXVGcFF0bTFV?oc=5</link>
-<guid isPermaLink="false">b6bc5da698ff57e8c1d6bc018828a397d1c9961389fa96670db0367cac49da2b</guid>
-<pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【こいつ…動くぞ!】貴方の資料がヌルヌルうごく「Claude Motion」神ワザ6選 ビジネス+IT</p><p><b>ソース:</b> ビジネス+IT</p>]]></description>
-</item><item>
-<title>大規模言語モデルにコードを書かせて生成する画像は専用の画像生成AIが作る画像より有用だとの指摘</title>
-<link>https://news.google.com/rss/articles/CBMickFVX3lxTE5GcTZlSEw0YnNXMG1OOEJKSWFlVXl5UVBaYVBmRDloc3JjeE53d19zTUZTMk84Z0llcE5BX2ZjdlNkVWVxOEJ6MzcxZWMtNE9YQzhmZ21tMFF2NHlveGdaeHozWGlyeUxPZTRPcnZzdE1KZw?oc=5</link>
-<guid isPermaLink="false">001db4fb6000a91b4b624f56ec9e4b0c31e71d02ec2aab6b6b8e372a6d8b113f</guid>
-<pubDate>Wed, 02 Dec 2026 13:00:00 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>大規模言語モデルにコードを書かせて生成する画像は専用の画像生成AIが作る画像より有用だとの指摘 GIGAZINE</p><p><b>ソース:</b> GIGAZINE</p>]]></description>
-</item><item>
-<title>Google、Gemini 4のAIエージェントが数学論文6本を自動作成 人間は最初の指示だけ（ビジネス＋IT）</title>
-<link>https://news.google.com/rss/articles/CBMif0FVX3lxTFBNT3JndXdTbThVcEllRk96QkxxRHliWHQyMXJaUzhTVkdsYXpobUVDS3p1SDlJV21Wek1PREdXQnhBb0xoY0lNZkpGdzdMTWtoRFhxc3NJSGEyU0JjVkRVb29ZZkRXU0pZV2JtZUR6Q0E2OEpwZ25Rd0x4ZGZVX0E?oc=5</link>
-<guid isPermaLink="false">a0cd5bb0bc31050b7f5b796eaac7a42b0516eb5a36a5cbac4c11f67f11475f1c</guid>
-<pubDate>Wed, 02 Dec 2026 12:55:10 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Google、Gemini 4のAIエージェントが数学論文6本を自動作成 人間は最初の指示だけ（ビジネス＋IT） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
-</item><item>
-<title>アプリも動画もすっきり。Androidの広告をブロックする無料の選択肢（ライフハッカー・ジャパン）</title>
-<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVVkal9uelJoTC1hbnJTNHgzajVOWnFVWmhXQmxZV2ppeWhaQlA1bHJIa1MySEVwbjdhbzBMYzJrcUtKemIwZjVHSWNobUxtUWNYTC1MZi1Kd1ZteldFcml6UVh5X3U1c2h6TS1YOEVLaGUxNzN1VDI4Um56NWUxbE9PcU1ScmNI?oc=5</link>
-<guid isPermaLink="false">01817ba76115e87659a455837a0b0c584989fd478465006d09449aa8407374e5</guid>
-<pubDate>Wed, 02 Dec 2026 12:51:01 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>アプリも動画もすっきり。Androidの広告をブロックする無料の選択肢（ライフハッカー・ジャパン） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
-</item><item>
-<title>20代転職希望者が生成AIを活用する場面 3位「自己分析やキャリアの棚卸し」、2位「応募書類などの作成・添削」、1位は？</title>
-<link>https://news.google.com/rss/articles/CBMibkFVX3lxTE1RZWsydFA5Sl9zb0xJVXlKV1NtdlBxLXRPRjNUakNGRVZsZDhlckt5WjFDNHFWc09Sc2xRSGxDN0xaOXdkeXMzem9Od0JJSm52MlRuWV9nc1d4YjdIUWFvYkhERHpiY0IweXNQMEtB?oc=5</link>
-<guid isPermaLink="false">9326fa90b1e119606dea876eda49a9342953dfc2041f531bc7d0808cbf3525a7</guid>
-<pubDate>Wed, 02 Dec 2026 12:36:34 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>20代転職希望者が生成AIを活用する場面 3位「自己分析やキャリアの棚卸し」、2位「応募書類などの作成・添削」、1位は？ au Webポータル</p><p><b>ソース:</b> au Webポータル</p>]]></description>
-</item><item>
-<title>「生成ＡＩで業務支援を」 壮瞥商工会などが講習会</title>
-<link>https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kQU50UmFSRzlWdFFxZnNKU3BzaTJSRnRWSzJiTGNmNmVFRHBIa2RJZlpVT01EOVJGYnk2Y0UycDFBTkZMRElvSTJHTQ?oc=5</link>
-<guid isPermaLink="false">54d61d75f1d4ccbf808fe0d5b4a6de16d622a0765ffc07ba44be5d72bb30bddd</guid>
-<pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>「生成ＡＩで業務支援を」 壮瞥商工会などが講習会 47NEWS</p><p><b>ソース:</b> 47NEWS</p>]]></description>
-</item><item>
-<title>警告：Bazuka Androidマルウェアは銀行口座情報を盗み出します。</title>
-<link>https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3dfcTljYzFEN3dMaE5rOTRsa0lSWldzQlJoZVQ5SlhkLXhuWWZnUUNlNVNRWlJxS21RMkxfVGN1UFl5V0ttSVdvNkgwV2RGb0tXa25BVl9FN295UFl2VzBOWDFTdXhLZUNGZGR1QVNzTEgxNzFybDhJLUpyT0NJYmZQbllaYXlBR1c4dS1n?oc=5</link>
-<guid isPermaLink="false">9c120b9cfb65b84db4e36ff6029ea962cfbdbb62c799fe3be6f4269a621eab3a</guid>
-<pubDate>Wed, 02 Dec 2026 11:48:52 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>警告：Bazuka Androidマルウェアは銀行口座情報を盗み出します。 Vietnam.vn</p><p><b>ソース:</b> Vietnam.vn</p>]]></description>
-</item><item>
-<title>Photoshop生成AIの使い方ガイド！機能・プロンプトのコツも解説</title>
-<link>https://news.google.com/rss/articles/CBMiakFVX3lxTFB0Mk94QVFXaS1VQmRSclVPcl9WU0szelZKWkJCUTdIU3AwbjBjSEoxdVJaSXlhQWNhS3czbzZJa1R6alF2NGpTdkhHalBYVTNXTm1vcmhsTG5pNXJaNDBsTUI4dGttMTNzcFE?oc=5</link>
-<guid isPermaLink="false">a134dfef7f33534918decfc32cfaf3ef7946d0976ca3c2c138305fc36a3e4381</guid>
-<pubDate>Wed, 02 Dec 2026 11:42:29 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Photoshop生成AIの使い方ガイド！機能・プロンプトのコツも解説 AIsmiley</p><p><b>ソース:</b> AIsmiley</p>]]></description>
-</item><item>
-<title>AIの「安値時代」終焉、買い手は性能より価格を重視</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE5rNGdqU0pDcjIzdFdaMjYzeW02WWJiTS1YTGhiS1ZqaFBDTmJtUkgydXFqaHRITUlYMjZtVUJFaW93Y2hpT2QwUmNleFpEb2lMeTBPZzVmMFV4TUdjV3BjaFdMdzhfMHBLeXAxaUJyWHhFcGx6?oc=5</link>
-<guid isPermaLink="false">f5f8778743181453b49033944f521a6b1969aba886a40376d7062c3af56bf4fc</guid>
-<pubDate>Wed, 02 Dec 2026 11:26:00 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>AIの「安値時代」終焉、買い手は性能より価格を重視 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
-</item><item>
-<title>生成AI利用率63.7％、1年でほぼ倍増 博報堂DY調査、AIを「疑いながら使う」生活者の実態</title>
-<link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GZlloRmpSNTdYV3VtdVBaU0pKV1UwWHpFMDJ0d0prdVhNd3NmX1FUYXg5TzF4T0RRX21Tam1wd0daMEhFTnN3NlVYM3oycjY4bXRROVNYUXpHU2JCaEE?oc=5</link>
-<guid isPermaLink="false">0edfde9a171e95bfabf50ac523aaeb49bbf2ea7cc62eeea86b2a4dfa3cda68c4</guid>
-<pubDate>Wed, 02 Dec 2026 11:17:13 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>生成AI利用率63.7％、1年でほぼ倍増 博報堂DY調査、AIを「疑いながら使う」生活者の実態 電波タイムズ</p><p><b>ソース:</b> 電波タイムズ</p>]]></description>
-</item><item>
-<title>HubSpotのハリガン氏、リソースの80%をClaudeとChatGPTに振り向ける：「これはクライアントサーバーからSaaSへの移行よりはるかに大きな転換だ」</title>
-<link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iYVhIcTRfVjliT0RkZ2d0YUVkVVpEYjAzTEtHMkVQS0FVSUJzdkNOUkpWbENKMkowOGhzT1c3dEtZWnZVSHluTUZGTE1DNnNaeUJUWHp2Z3JCQQ?oc=5</link>
-<guid isPermaLink="false">8cd0e99ad41393f27828e1e0f53434de462b74929c8fed340046c3fb580a8ee5</guid>
-<pubDate>Wed, 02 Dec 2026 11:08:00 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>HubSpotのハリガン氏、リソースの80%をClaudeとChatGPTに振り向ける：「これはクライアントサーバーからSaaSへの移行よりはるかに大きな転換だ」 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
-</item><item>
-<title>DeepMindのメルビン・ジョンソン氏、ベンチマークは数週間ごとに飽和すると指摘 Gemini 4は4モデルに分裂</title>
-<link>https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2YWJXclRmNnQ1ZzIyMUQxaElta1ZRc3RaaER6ZFN3d0NUVlBhYmt0SDNVVnZDM2RORnM4Y180bWU4YktzVE9RUklLN3NyYmhIbVJ3NUFPSUJBUQ?oc=5</link>
-<guid isPermaLink="false">a86747b99ded6f4ef0658b7e59283a23dcda38249f5da6b25d1a36c59f11ea72</guid>
-<pubDate>Wed, 02 Dec 2026 11:08:00 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>DeepMindのメルビン・ジョンソン氏、ベンチマークは数週間ごとに飽和すると指摘 Gemini 4は4モデルに分裂 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
-</item><item>
-<title>Gemini活用を2～3時間の1回で──株式会社if、Gemini</title>
-<link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZMzZRSllQdjFlZUxacWRQSmpPUmF5N055Q1NyVG1KdTlDNmJiZjJJckJLMW8xYnZwaGpFWkRxR084dXpnczJ6U0hLYnVMVEU4LVVUb1BxdFQ5dGtrSkd6OFNEeWdDWno1?oc=5</link>
-<guid isPermaLink="false">657703934e8f947452801594c2b5a829841085dd624b637daf975740a2ee22b5</guid>
-<pubDate>Wed, 02 Dec 2026 11:00:34 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini活用を2～3時間の1回で──株式会社if、Gemini ニコニコニュース</p><p><b>ソース:</b> ニコニコニュース</p>]]></description>
-</item><item>
-<title>「Android Drop」の12月版発表 日本も対象の「Family Hub」や「Googleフォト」の「動画メーカー」など（ITmedia Mobile）</title>
-<link>https://news.google.com/rss/articles/CBMif0FVX3lxTE5QTnUzYzBBUTQwWGxaejBQRXJKcm1SeXY1Y3VsN3dnR1ZwM2hRU3FvUnBmd2RESWViT0FvOHJoYjVvYkY5MTJtSk81VkVqVmRkeGpaZmN6X2h3REI3Q3Z2VXZHb29TaldDamhIOVhON01kcWRxaUFTRXU0UUZMSEk?oc=5</link>
-<guid isPermaLink="false">b3277832fdb5335bf890e88d5467341339a26402600166d9125e49bbeed7520b</guid>
-<pubDate>Wed, 02 Dec 2026 10:16:32 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>「Android Drop」の12月版発表 日本も対象の「Family Hub」や「Googleフォト」の「動画メーカー」など（ITmedia Mobile） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
-</item><item>
-<title>Sakana AI、Sakana Chatを利用できる公式アプリをiOSとAndroid向けに公開</title>
-<link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yd1E3Sm9BeTdES0FIV0pwcVp5OWxkbXhLei1YYjZ4QS1hWUR4Q1AxLTJqYVQxSDF2ZkVTWHVEODJlZnp4dVIwX1ZvdXZ2RjNtVnVCaTJRM3E1RjdmamNnQjFpeVI1Zw?oc=5</link>
-<guid isPermaLink="false">df64cee1e19ba19ae6b15259f92a7fe33c2a5022a35cf4198ec81bd2f56ff815</guid>
-<pubDate>Wed, 02 Dec 2026 10:08:09 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Sakana AI、Sakana Chatを利用できる公式アプリをiOSとAndroid向けに公開 gihyo.jp</p><p><b>ソース:</b> gihyo.jp</p>]]></description>
-</item><item>
-<title>ESET、隠しADBトンネル経由で被害者の画面を配信するAndroidトロイの木馬「TZRat」を発見</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1pdnJlNHZJZVVneXNoVjltQlJkbzcyNmg2MEVBcTc4eXhiNWlTUTZ1MXJxeTJ0NzhCZVR0R1lUQ1VGSWk1MFRwQ1JOY1Q1Z0UtSEtJMThlelJlc3k3SmFiY0N3WDFJdE9HWVB5TmNPQXVlSExx?oc=5</link>
-<guid isPermaLink="false">ebf405d718a955059e04d7ad4e6aa62387cddc710c907068e712060a4bff5082</guid>
-<pubDate>Wed, 02 Dec 2026 10:05:00 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>ESET、隠しADBトンネル経由で被害者の画面を配信するAndroidトロイの木馬「TZRat」を発見 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Googleは、無料分析ツール「Google Search Console」の機能を拡充し、「AIモード」や「AI Overviews」など生成AI検索機能からのクリック数とクリック率（CTR）を世界で確認できるようにしたと発表した。また、検索の「優先するニュース提供元」とDiscoverの「フォロー」を「Favorites」に統合する。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item>
 </channel></rss>
