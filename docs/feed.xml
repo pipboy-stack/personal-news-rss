@@ -4,14 +4,434 @@
 <link>https://example.invalid/</link>
 <description>個人用ニュースフィード</description>
 <language>ja</language>
-<lastBuildDate>Wed, 16 Dec 2026 13:48:18 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 19:14:17 +0000</lastBuildDate>
 <item>
+<title>民泊トラブル対応で観光庁が夜間・休日のコールセンター開設</title>
+<link>https://news.web.nhk/newsweb/na/nd-20261216de92740</link>
+<guid isPermaLink="false">d611f713e5fa011d05548c300c1d2adeebae64cd026906ea8fbd7dfd73a5803e</guid>
+<pubDate>Wed, 16 Dec 2026 19:00:26 +0000</pubDate>
+<category>国内重要ニュース</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 国内重要ニュース</p><p>騒音など民泊をめぐるトラブルが後を絶たないことから、観光庁は17日から東京 新宿区などで夜間や休日に近隣住民からの苦情を受け付けるコールセンターを開設し、情報の把握を進めることにしています。</p><p><b>ソース:</b> NHK 国内</p>]]></description>
+</item><item>
+<title>アシアナ航空が大韓航空と統合 38年の歴史に幕</title>
+<link>https://news.web.nhk/newsweb/na/nd-20261217de92745</link>
+<guid isPermaLink="false">4c5619e3306fc73011d26c6da3ba70b1d5d56fe5e2a38fd1df3afb2983665fb9</guid>
+<pubDate>Wed, 16 Dec 2026 18:57:26 +0000</pubDate>
+<category>国内重要ニュース</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 国内重要ニュース</p><p>韓国最大手の航空会社、大韓航空と国内2位のアシアナ航空が17日経営統合し、アシアナ航空は40年近くの歴史に幕を下ろしました。</p><p><b>ソース:</b> NHK 国内</p>]]></description>
+</item><item>
+<title>アメリカ小売売上高11月は横ばい 消費の底堅さ続くかが焦点</title>
+<link>https://news.web.nhk/newsweb/na/nd-20261217de92760</link>
+<guid isPermaLink="false">034f40826ae6806bcf983c1426a79315cfd5b504caccc3a5c627d8614e0c40a8</guid>
+<pubDate>Wed, 16 Dec 2026 18:53:00 +0000</pubDate>
+<category>国内重要ニュース</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 国内重要ニュース</p><p>アメリカの個人消費の動向を示す11月の小売業の売上高は10月から横ばいとなりました。年末商戦が続くなか、アメリカ経済を支える堅調な個人消費を維持できるかが焦点となります。</p><p><b>ソース:</b> NHK 国内</p>]]></description>
+</item><item>
+<title>OpenAIの急落、フアンの（もう一つの）問題、そして2027年の中国 - 2026年12月16日 | 音声のみ｜Squawk Pod</title>
+<link>https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQWmQyaWYyS1BDUjIzM2VLMnRmbjJtT3JjVkprbHdVckZ4SGU1bURSdnFkeW9NYVpIOUhWOFhUaEd5enFuTlJkb19WZkVCYUx1ZndXbW52RnNVVnVmd3c?oc=5</link>
+<guid isPermaLink="false">55d6d8632d8f6cfc692e47aa1d01e89a2c32378b0c4cb65edf1da433111a0553</guid>
+<pubDate>Wed, 16 Dec 2026 18:39:51 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAIの急落、フアンの（もう一つの）問題、そして2027年の中国 - 2026年12月16日 | 音声のみ｜Squawk Pod BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+</item><item>
+<title>Nemotron 3.5 Decision 対 Gemini Decision 2：13のポイント</title>
+<link>https://news.google.com/rss/articles/CBMiggFBVV95cUxQcm9jMTFsMktCUklNMTRGWVF4TGxmcVdnT3ozUVQzWm5xWjNqREJMaHVYdFNMc2lxSFJ6QllDX1NNMDNHZVAteVVsaXB4WVQ4akxGM21CcjVjRjdVaVRlbmZLMnpwcWszZ3JmUFpHeXc1dkJMSmVaNTV6UXh0bDdhTHp3?oc=5</link>
+<guid isPermaLink="false">e9902bad024f8a2271c7c60d4dbffa53bce6516b3a24905f88d1718362006a11</guid>
+<pubDate>Wed, 16 Dec 2026 18:39:13 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Nemotron 3.5 Decision 対 Gemini Decision 2：13のポイント OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+</item><item>
+<title>OpenAI、GPT-6 CyberでNGINXを攻略する自己適応型エクスプロイトを公開</title>
+<link>https://news.google.com/rss/articles/CBMifEFVX3lxTE1qcHhJX0pVcTA3SjVKNlgteklWU0FKOXJmZGxXdFZGQ3hyd2tfVWtzOXdYZDBjQUYtLUNXTEJTVjlzV1FNWTFmNWx6dU9kYkpGOHBsOTBVZUVnWlVQckxrNk9Ld016Z2p6dGliLURXbkk4N3R1ZzQ2OHQ0UjI?oc=5</link>
+<guid isPermaLink="false">74f4ca8e51e79ff494a08b4cd9833f32c8900a39f4921d38aab0cb6119854c77</guid>
+<pubDate>Wed, 16 Dec 2026 18:05:24 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、GPT-6 CyberでNGINXを攻略する自己適応型エクスプロイトを公開 Pasquale Pillitteri</p><p><b>ソース:</b> Pasquale Pillitteri</p>]]></description>
+</item><item>
+<title>OpenAI、春のIPOを検討 アンソロピックの大型上場がAI競争の構図を変える</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE5FdkZ4NjdxWXk2ODk5RWllRWozTU1QNmF1bW1QeERWNFI1T2ZMQ2k1NXYwdEdQMGdEU09QM2tFaTJPTkFma1A3VlBqV0pmMkNRdFlPQzl3NF9nT1lYWnJ0eG56ajVDeWFidEFnaGZUZXR4cGdm?oc=5</link>
+<guid isPermaLink="false">d769c97fc0174e5cf2f274304ccf15e9a938ac2064c934f102570b391c74cbdb</guid>
+<pubDate>Wed, 16 Dec 2026 18:05:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、春のIPOを検討 アンソロピックの大型上場がAI競争の構図を変える BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+</item><item>
+<title>Claude Fable 5、AIの物理テストで架空の宇宙22個のうち16個を解明</title>
+<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxQMVVPOVNTeWtWUy1WSEJSNU8wa2J1LVYxVDRoMnQ0QmdnRFowQkNuRGJ4dFBBR0RQQTU0VEJ2T29GVHM2RTF0ZmhsXzUwSmdzSHU2RnJTNEF3QjZJOVZGa1NPZGR1QlU4dl9iSjF2ckFIUWdYRXRaZHF2VUNWbHItNXhrMmpyelpZNDZxSVdoUzQ?oc=5</link>
+<guid isPermaLink="false">ef499f22f48c7c7b347af986ec9de4296db87b596944b486cbfa265430cf2b40</guid>
+<pubDate>Wed, 16 Dec 2026 18:01:17 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claude Fable 5、AIの物理テストで架空の宇宙22個のうち16個を解明 Pasquale Pillitteri</p><p><b>ソース:</b> Pasquale Pillitteri</p>]]></description>
+</item><item>
+<title>GoogleがGemini Titaniumを発表、承認済みパートナー限定のサイバー防御モデル</title>
+<link>https://news.google.com/rss/articles/CBMimwFBVV95cUxPMkVuZGRsQWVZWk9DZktOSnExUUVBNURVUl9KN0I1cHpjYXMyQnhRa1Fpd29DWlZFVDN1TWxZd0lELURsOHNCcmhQZDdrYXVwNnZCcGM0dWIyRU04bHYweWs5bGRlZmtjcE4zRGgxa2NCT01IWlJzUXdzZko5U2ttWmwxMFF0MGhKT09CNmg3c3FPY2ZnV1FHQ3kxMA?oc=5</link>
+<guid isPermaLink="false">4d4ebde8157ca5ad713752304a27f6151ba99f12bc75f3427d9f010e39c6f93e</guid>
+<pubDate>Wed, 16 Dec 2026 17:57:05 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>GoogleがGemini Titaniumを発表、承認済みパートナー限定のサイバー防御モデル Pasquale Pillitteri</p><p><b>ソース:</b> Pasquale Pillitteri</p>]]></description>
+</item><item>
+<title>Anthropic、すべての有料プランでClaude for Outlookを提供開始</title>
+<link>https://news.google.com/rss/articles/CBMijAFBVV95cUxQWnJ6UWFTS3l3cWhUbkJNN2s4aHZ6ckxGbDlPRlBKZ09SWkYwUWZQUzRVN0swOFFONnVfR0M3bi05YlgyS1E0SWNkQ0xYRzVvbXl0S0FWRnh1WVZzMTByTUVlc3VJbGd5V3UtR0UyYi1pVHd4MW90cmEwYU1ZNEZvNF8xbHlDZzRqZDBCSA?oc=5</link>
+<guid isPermaLink="false">891e2e7cde19e7f5727623f43eb9f23043742b6eb05c7cd943824f85717b8157</guid>
+<pubDate>Wed, 16 Dec 2026 17:55:05 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Anthropic、すべての有料プランでClaude for Outlookを提供開始 Unite.AI</p><p><b>ソース:</b> Unite.AI</p>]]></description>
+</item><item>
+<title>OpenAI、AIエージェントは「シンプルさ」で売れると賭ける―IPOの時計が刻む中で</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTFBaa194X0YwWk5KbjJIM2p5VE9KWW9mc001VEFOdHNLbk5pQU9qd3RIdVU0OUwtNDdtLTI3cWNCZDc5VEJfVzRNMWFFdm1CNEdfQmtJam5NVmdIT19WX3JmYXBtaGRTQ3ZuTnNWc0ViVEt3c3dq?oc=5</link>
+<guid isPermaLink="false">4b93afa8d5ea9e76d4eabd2cc8194cc8634442d9f9df243072e54d2be4558823</guid>
+<pubDate>Wed, 16 Dec 2026 17:55:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、AIエージェントは「シンプルさ」で売れると賭ける―IPOの時計が刻む中で BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+</item><item>
+<title>Gemini Notebook音声解説「没入体験」ベータ版提供開始</title>
+<link>https://news.google.com/rss/articles/CBMikgFBVV95cUxOSU10Sk92M1hGY3pOR2JsekdhTmsybmNfS041YzVrc0NPQmJKc2NYby0yM1lwRFRmd0dLbVVRa3QzWGVEOW5ZOFpLZk9mVElBd1IxWEhMZ2tMRUxVNkpIX2FfZmJMQVBickJUV2taejJvYmpLYktiaGRrS2pKR01fUFdVTzh2bElwTW04VE9xTUFqUQ?oc=5</link>
+<guid isPermaLink="false">350fa9d67ea848472b1cba0d79d85ad43b6a78521626b7e84d19e24e7121aa83</guid>
+<pubDate>Wed, 16 Dec 2026 17:51:52 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini Notebook音声解説「没入体験」ベータ版提供開始 Jetstream</p><p><b>ソース:</b> Jetstream</p>]]></description>
+</item><item>
+<title>OpenAI、早ければ2月のIPO申請書類公表を協議－インフォメーション</title>
+<link>https://news.google.com/rss/articles/CBMijgFBVV95cUxQMDVIaWFyNHJpVk4zR0tvb3hkZ2tOaG9mVDNFeXFkZlRPWW94dGpCeWJEMlBndEE3TmZhWEZMcUlla2lCYndTeXJaa2VTaGJVck15ampfckdMOVV2VEN6UDdPdHhreWc1OVJEOFdENVA1c1RjS0lXLW1HNWpJOEpaVmNuQU80emJPeUdpb3lR?oc=5</link>
+<guid isPermaLink="false">403a4d68802dfb7db2cce883646e9f1250b7619cee4a4dff1a5c70c4c0b562b3</guid>
+<pubDate>Wed, 16 Dec 2026 17:43:01 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、早ければ2月のIPO申請書類公表を協議－インフォメーション Bloomberg.com</p><p><b>ソース:</b> Bloomberg.com</p>]]></description>
+</item><item>
+<title>Brex、アプリケーションセキュリティ審査迅速化へOpenAIの「Daybreak」を試験導入</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE5IRmtwZkVwY3JTRmhtcnQxb2Rma2Q5dFNjX2NyV2Ywa01EZ0RBX0JuX24zNmRPUGxhaTRVUm9kaDRBU0FRVkhSU2dQYXNLQmw4b0Mwdzg5RlVNanMzRXdsS24tWWpTUUNXbzh2clI0aVhZNmZ0?oc=5</link>
+<guid isPermaLink="false">e9fb75c44e692147df56a5797ca55f93d3dc66f25d9a3cc7f9cc178ec2c08b90</guid>
+<pubDate>Wed, 16 Dec 2026 17:35:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Brex、アプリケーションセキュリティ審査迅速化へOpenAIの「Daybreak」を試験導入 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+</item><item>
+<title>アドビ、PhotoshopとLightroomに生成AIのオフスイッチを追加</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE9EeC1mclFQZVJmY3R0cDZLRkJMT2lTRVZuQ1BHODJfWml6N1FWMUEwUGg1N1pQbTlaM1RiQTgzMWRDR21iWW1jOTRpVHEwQklYOWhIRGNQRkVxbGpIZUdtTmRfYzRoWEVFaUJjZnhKaFNBUzRs?oc=5</link>
+<guid isPermaLink="false">e22ae4cc6511e1e6be372373dc832a26c881953515ec6307f1ef4fcc13850939</guid>
+<pubDate>Wed, 16 Dec 2026 17:35:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>アドビ、PhotoshopとLightroomに生成AIのオフスイッチを追加 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+</item><item>
+<title>Claude Fable Next：ルーティングリークについてわかっていること</title>
+<link>https://news.google.com/rss/articles/CBMickFVX3lxTE1vZklWaHh0eGhCTXo2alVzb05lS0hMaHozZVpSMGpZdHR1dUpxY1dTX0hkY0dLM2Mybm1sUnFGNnNMNTBMajV6azhUdjJUcDBGdHNPSUhWWktyTnFQZXZ1WEp3VlVxb005MUZhdkgzVHM3dw?oc=5</link>
+<guid isPermaLink="false">19c3dd5ffb9b0ede1879aaed7471255acd4d14b9864a3cb51cc89e367b9b4d6a</guid>
+<pubDate>Wed, 16 Dec 2026 17:25:03 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claude Fable Next：ルーティングリークについてわかっていること OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+</item><item>
+<title>Cognizant、業界主導の最適化をGemini for CXエージェントに提供</title>
+<link>https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXJ0WHp1RVhvc1k4a05VUG1NTUxrYXg2eXdKZXk0Ym93NWZ1NXVBWWc0ZE50cVo1R00xbGlDMmxEU1Z2THpURjBuYkdpZ1B0SW5FNHhkbW11YVg2bjFyZE1EZW9NTWZTeFVXcHBnZGc4ZTVwWWg5UnB6UWtXZVlBY29zY2oxLVNEQkd1WWdTQjF3NEpDWXc?oc=5</link>
+<guid isPermaLink="false">3f34d94b7417130d0139940f605bdf7755ca3503681bbeed0353153c8bdd8b71</guid>
+<pubDate>Wed, 16 Dec 2026 17:25:02 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Cognizant、業界主導の最適化をGemini for CXエージェントに提供 Unite.AI</p><p><b>ソース:</b> Unite.AI</p>]]></description>
+</item><item>
+<title>アンソロピック、Claudeアカウントで外部サービスにログイン プラグイン連携を拡大</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE40aGRnSGYtUlNWWFAtWTFzQ2NRTVpLdEgwMzFGczA4Q1hxTG16MGU0Sk5HUEpYemszYXFCb0NJQzhwRTFtVUlnRGtsdEkwQmprbzN2RFdxeVBaU1JpNkdjWVlBaERKZUNKaHc4T0xJcTV4ZEVN?oc=5</link>
+<guid isPermaLink="false">a63e8fedf9b2f39744dbc390a251dca5a7713fdfd4774ba45f602b8e73c3c6fb</guid>
+<pubDate>Wed, 16 Dec 2026 17:25:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>アンソロピック、Claudeアカウントで外部サービスにログイン プラグイン連携を拡大 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+</item><item>
+<title>世論調査：米国人の52%がAI規制を望む、OpenAIは連邦監督機関の設立を推進</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1qclI0dEdZZlo2bzk5ZVlJVDBLQUJrY0kyNHEwR0E5OWRuajQyT0dLY2Q2RWlqUkhVRzh2aVJUQ1hSbC01aUFmcjFMbExyVkNTMmUxLUFOZk85VDhPd0JjX1ZxcXJpZUpCYXVGUllKNHhCUkNy?oc=5</link>
+<guid isPermaLink="false">3ef21891f0eb94e4d2663e2f8d2dc3d14e81005bbf1ad97ed406c402142dba77</guid>
+<pubDate>Wed, 16 Dec 2026 17:25:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>世論調査：米国人の52%がAI規制を望む、OpenAIは連邦監督機関の設立を推進 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+</item><item>
+<title>Anthropic、プラグインやアプリ向けに「Sign in with Claude」のベータ版を提供開始</title>
+<link>https://news.google.com/rss/articles/CBMikwFBVV95cUxOYkdNNlVtdjg3Y0s2Ni0ybEE4ejFERDFLcDhZSzZmRHFwZERYdmxyMTdBY2RkeTBMZG1seVFGVndjbmU5NEZXWGJ1VmhsUDhLUVMxbzZPalV2bm1DR1FSSE5zVDV0YzZ6X3YzYk1nZ3ZqZzByY1dQZzA3RFlrZjdPMzl5NXUtbFBQVzdCcGhKSUNVcms?oc=5</link>
+<guid isPermaLink="false">001b707ddee04f2a7066eb554cd4247e874c6f8090468d12a286aa87c19ca393</guid>
+<pubDate>Wed, 16 Dec 2026 17:23:07 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Anthropic、プラグインやアプリ向けに「Sign in with Claude」のベータ版を提供開始 Unite.AI</p><p><b>ソース:</b> Unite.AI</p>]]></description>
+</item><item>
+<title>OpenAI Codexモデルプレビュー待機リストのリーク：現時点で分かっていること</title>
+<link>https://news.google.com/rss/articles/CBMid0FVX3lxTE8zbEd3UTNrWmpNcENsT1JaYkFiaDkxSVI3ejRtNWlTMEpvS0J0TmtDMEk1cHotRFdjTGthYmhCS0NLVUNCQWhLc0NmcVlwbWE5NEd1NnpKTUZRd0E0bmtObDdqcmVHcU82QWlmOUJXZzNmeHVQd2h3?oc=5</link>
+<guid isPermaLink="false">b34e685c0908ca04c2a2ea3b6c6b9c6feab486b6e1fc51635051ead7627763bb</guid>
+<pubDate>Wed, 16 Dec 2026 17:17:26 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI Codexモデルプレビュー待機リストのリーク：現時点で分かっていること OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+</item><item>
+<title>布団ちゃんが「RAP BATTLE MATCH」で連発バトル 手軽さが話題</title>
+<link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE45Q1RJSTFJS1VYOHNyWE00Ny11TlhiVTRZeXJIV2ZtWEVseU4wRzdQVWpLRmVRTlFYVWdMWVVBR2dCc1VyYkdfR1Q5T2IzbDZoMjNPSnd0TQ?oc=5</link>
+<guid isPermaLink="false">2814318acd9197903cf183e4edb614464a82a656ab546c517df4ed2eac476716</guid>
+<pubDate>Wed, 16 Dec 2026 17:06:12 +0000</pubDate>
+<category>J-HipHop・音楽</category>
+<description><![CDATA[<p><b>カテゴリー:</b> J-HipHop・音楽</p><p>布団ちゃんが「RAP BATTLE MATCH」で連発バトル 手軽さが話題 X</p><p><b>ソース:</b> X</p>]]></description>
+</item><item>
+<title>OpenAI、AIエージェントのブロック率を半減―ChatGPTが小売決済へ進出</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE9Cd1JZV1RFLUpKNDVNT3BMTmFWUHdtc2dsbVFxS0IyU3JuMTZrZEtJTmYtOF8xVXJPZVgyV0NRTlhJQTZhWk9laDZsa0I3VVZENXMtTkxUcUsyRGpxSERDb1BsT3QtZ0ppcFF2MHVMbnhhaFR6?oc=5</link>
+<guid isPermaLink="false">844e7483b033ba5da4709712cb96eab525f2a61ad72fd27cca253289a56238ae</guid>
+<pubDate>Wed, 16 Dec 2026 17:05:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、AIエージェントのブロック率を半減―ChatGPTが小売決済へ進出 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+</item><item>
+<title>2028年春の標準版「iPhone 20」は新色追加がメインか。Appleは下半期に20周年記念モデルを投入へ</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTFBncl80WTlja2djTllzR1pmd3hJNWZQOUxsZ05ldUMybnF0MFZXMzNla0FqZDFwWC1HYkZCd1JySnVpWFFvdGgtXzJfZFgyUzN6MjRZVW1RX3NFU3Nic1NZSFVNcm5IZmZHcUJzZVlkbUVlRFo2?oc=5</link>
+<guid isPermaLink="false">3c0a143ae00b4b0e5e776c9f9eaf76c76a5e7c3c514d79db8e8c341cfd890194</guid>
+<pubDate>Wed, 16 Dec 2026 17:02:25 +0000</pubDate>
+<category>ガジェット</category>
+<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>2028年春の標準版「iPhone 20」は新色追加がメインか。Appleは下半期に20周年記念モデルを投入へ mashdigi.com</p><p><b>ソース:</b> mashdigi.com</p>]]></description>
+</item><item>
+<title>Google、サイバー攻撃対抗AIモデル「Gemini Titanium」発表</title>
+<link>https://news.google.com/rss/articles/CBMickFVX3lxTFA3UWhsMURsQTRPT0Q2VGI4elV2SnRWZWJGZDh4Nm94NjVEQ2lQSGI0aW1EN20wcEU5dEJiQnRKcEdPSlV2THhLRVdOZ29JYTFONlFKVmRJeEh5MnZNZi1US2VDTUJ1aXVkd3Ria2ZUUlRFdw?oc=5</link>
+<guid isPermaLink="false">b90dfad4430043ed9bb2ef5565fb25c117d444f50ffffdbdd10976230ff9d9c5</guid>
+<pubDate>Wed, 16 Dec 2026 17:01:01 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Google、サイバー攻撃対抗AIモデル「Gemini Titanium」発表 Jetstream</p><p><b>ソース:</b> Jetstream</p>]]></description>
+</item><item>
+<title>Gemini Titanium vs Qwen 4 Max：入力4倍、出力6.7倍</title>
+<link>https://news.google.com/rss/articles/CBMicEFVX3lxTFBkOE1XYjk2SzhNSVRQakR5MGpoQTJNbXlGMzRwQ0FDX3U3M3JzY3lCa09VckMyckozYkFKcEdCWmtGUE1RSDdNcTZzeVQxTFE2djRYLUI4SFNDUDVvYXRvRHMxRFBkMmw1ajI5UHRkLTI?oc=5</link>
+<guid isPermaLink="false">114ce35e76c6b6f33c71bbfc2e6bc424f1a083c4d5c6fac8e37ba8b5a3bd5ddc</guid>
+<pubDate>Wed, 16 Dec 2026 16:53:19 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini Titanium vs Qwen 4 Max：入力4倍、出力6.7倍 OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+</item><item>
+<title>Gemini Titanium vs Grok 4.8：GrokにはまだモデルIDがない</title>
+<link>https://news.google.com/rss/articles/CBMibkFVX3lxTE1Dend3aGppYzlEWkY0WFlmcEljUG1xOWhNeV9XalQ4aVZ0TTg0TEU4Zk5CaW40WU1vYWg2VWxOX0RPWTJsSXRidkFRajNicVNScmtweGNEdXBoNUlweDhZSnFxRmFHS0V6Mk02MjNB?oc=5</link>
+<guid isPermaLink="false">6483b0e2620201a5d231ccaf4512742b3a889b6ba4a34054cc156420290a5120</guid>
+<pubDate>Wed, 16 Dec 2026 16:52:13 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini Titanium vs Grok 4.8：GrokにはまだモデルIDがない OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+</item><item>
+<title>Google、審査済みのサイバーセキュリティ防御担当者にGemini Titaniumへのアクセスを限定</title>
+<link>https://news.google.com/rss/articles/CBMilAFBVV95cUxPU3Q1QWVFbHhhdkJJX243LVZtSW41VEw4MnhHeUNRWV9DQ1V4aldnWlBFcFYySXEyeWJyWFR4RkE5U1BscWstYnlvdEdqeThOT1NBTnBsbWRJRjVYNFVtQjJfQ2tMVERPalVsQjBKUUFiLW9HYWNrT2Iyek1aOGszSTdqeHZleXhGRGdtQnYxS2xjVTNS?oc=5</link>
+<guid isPermaLink="false">d9035270d61775b2e75e4a575ac43815b4cf5a65eafab5f03bccaddc7a4d7fc3</guid>
+<pubDate>Wed, 16 Dec 2026 16:52:07 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Google、審査済みのサイバーセキュリティ防御担当者にGemini Titaniumへのアクセスを限定 Unite.AI</p><p><b>ソース:</b> Unite.AI</p>]]></description>
+</item><item>
+<title>Gemini Titanium vs Kimi K3.1 Pro：ゲート制御型 vs オープンなサイバー</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTFBucEQ5SXF1SzNvNnA4STFERjk2dXNtNHViZ3hOX3NCVWp5V0tmbVQxSm9yTS1RU2NCUWNTMjl6UVdxWWh5Mk9aeUp5TER1cldfcDA3eVJkOGJKZDNYRWw1RUlHeHRtS2hYZXo5bVg3a09DaGts?oc=5</link>
+<guid isPermaLink="false">661b9af35f6e47b98dfd78559f2b81addd234ceb81639aa43211d491808aa6d9</guid>
+<pubDate>Wed, 16 Dec 2026 16:51:15 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini Titanium vs Kimi K3.1 Pro：ゲート制御型 vs オープンなサイバー OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+</item><item>
+<title>Gemini Titanium 対 GPT-6.2 Sol：価格3倍、3.9ポイント</title>
+<link>https://news.google.com/rss/articles/CBMickFVX3lxTE5ScHllSEk2Q3hMY082WThwWWFjamNhQWlXWGpWWVFxdGJyNFhsTmhydUcwZGZjeWh6UXl3TElWcjdoTmNHMUgtcnAwOEtwMjRuc21xSUI4SWJTSEpBNnF5clRkbWpMT3lqY1F5ZTJTS2Rtdw?oc=5</link>
+<guid isPermaLink="false">3eb8a3b3d87aa6090aeeb5d042dc26172fc0e8326008085c6db4862597b8b2a4</guid>
+<pubDate>Wed, 16 Dec 2026 16:49:31 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini Titanium 対 GPT-6.2 Sol：価格3倍、3.9ポイント OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+</item><item>
+<title>Gemini Titanium 対 GPT-6.3 Astra：サイバー対フラッグシップ</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE5RTkhRc0FGM29yQlp6d3dNby0zdy1NcVhLMjZzVkQ5VHdpTnhIM0cxQTNqaGZGSld6bWVyOEcyclR2eXBRTEdNUnd4U2xMVkJ2cWdvVWhDVkh5eVBDSzFncFVpblR4TVZFS3lBQVZWRG55b0lO?oc=5</link>
+<guid isPermaLink="false">f5c4b21ea6fc8659c7cb2c5c128829c51a4e10469fab3a0a62a787f81fa58097</guid>
+<pubDate>Wed, 16 Dec 2026 16:48:06 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini Titanium 対 GPT-6.3 Astra：サイバー対フラッグシップ OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+</item><item>
+<title>Gemini Titanium vs Gemini 4 Pro：一方のモデルは存在しない</title>
+<link>https://news.google.com/rss/articles/CBMic0FVX3lxTE1ySVdsWThZVGR4akxkQ3JaNF9KRm5zRUhMcDNkdGVpOW1tUVRYOXRzX2VsRUsydmlraGNnWFZuWktuN3dYajNpT0F2MVNSN0NCNk5UR0FqcFoyOUZGZVRfamczTFFDVWRBR1dRZlBTc0lXV1k?oc=5</link>
+<guid isPermaLink="false">5b7006ec148175d8867aad09dc48430099c60e18eb8cdc09fdf6f0c92933b8c2</guid>
+<pubDate>Wed, 16 Dec 2026 16:46:16 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini Titanium vs Gemini 4 Pro：一方のモデルは存在しない OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+</item><item>
+<title>Gemini Titanium対Claude Opus 5.5：サイバーか汎用か？</title>
+<link>https://news.google.com/rss/articles/CBMid0FVX3lxTE9KUUtfNHYtS2VUQk1yS3ZQd0tZdVFjRHRNMnNkN2VmSXllT21Ua2gyU1QyNENCMVYtbjJ1dG1tc1lXb0VfcC1hTGNwT2pNcGoyb1JvdW5KUnA0Vkp4MGJ2MFdxOExrOHZqdTFGM09UYm5qbFVzRXlj?oc=5</link>
+<guid isPermaLink="false">d494e50d73450627063a5ab98d717648d8106f405bbecaaca0211ee4e3a16a6f</guid>
+<pubDate>Wed, 16 Dec 2026 16:44:53 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini Titanium対Claude Opus 5.5：サイバーか汎用か？ OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+</item><item>
+<title>Gemini Titanium：Googleのゲート制限されたサイバーモデル、$6/$30</title>
+<link>https://news.google.com/rss/articles/CBMieEFVX3lxTE1ibjNiZWxEZHlHTjNwblRtSDVmOW8zRGUyaXZ5U21uRUQ4dXNHR0M3c2hwQ011NlV2NlVLX0VsY18zY2VaZENKWlcySmU2SEZELVB2NmIxWlVoZk1aZERTWEcyT05paHlFOXREMU9qS1pJUlpaeUhjeg?oc=5</link>
+<guid isPermaLink="false">73bd69c6c06472e069299bacdad5379f35b60116bf7bdfb0b77f14d8bddf3c5d</guid>
+<pubDate>Wed, 16 Dec 2026 16:43:12 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini Titanium：Googleのゲート制限されたサイバーモデル、$6/$30 OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+</item><item>
+<title>Gemini Titanium vs Gemini 4 Carbon：価格は1.5倍</title>
+<link>https://news.google.com/rss/articles/CBMid0FVX3lxTFAwMDFybXIzMEVSNkZCREhQTlZ0T1dQaTZTSWlqLWZYTkZMWTc3clNhQndnZHJ0R1RqXzVLTEV6WWFuNE9pRFBNcGhoU3RHWmswWUpiRUdGd1pBdnZ6QmpzUnV2MFh3Z2l6aVJHUHhFT1J0OGJILVBz?oc=5</link>
+<guid isPermaLink="false">1d9125b38013593053038444cf57c014e47da8fa494f12936b852fa29f3c504d</guid>
+<pubDate>Wed, 16 Dec 2026 16:42:02 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini Titanium vs Gemini 4 Carbon：価格は1.5倍 OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+</item><item>
+<title>Gemini Titanium vs Gemini 4 Argon：Argonは廃止されました</title>
+<link>https://news.google.com/rss/articles/CBMidkFVX3lxTE9FU3ZXV0dxNWlMbll3OE1JRXhnM21RWWxTMlhfZnNSMlBFMUd4RDlvaTBDSzV3NWJvMTR4Y3BoeHlrSF9YQjk1X2RveVBxem1SUFZnZnI0NlJQVkFZRnZtTjE2clBoRHlvWEVxTm4za1FlMFY4WlE?oc=5</link>
+<guid isPermaLink="false">7e66be424eb09525f2144af2fd1a690e5a9bdb44ac3b36dc13511273cb2f8625</guid>
+<pubDate>Wed, 16 Dec 2026 16:40:46 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini Titanium vs Gemini 4 Argon：Argonは廃止されました OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+</item><item>
+<title>＜11/28・29に浜松で開催＞ バイクのふるさと浜松、ボードゲームやらまいか＆おもちゃの広場、イルミネーションほか子どもと行きたいおすすめイベント</title>
+<link>https://news.google.com/rss/articles/CBMigwFBVV95cUxNTTNOLXh6WkdUMHpSNHNqbDluWXNtMWlHdl8yeUk5WXZDZUczQzZKZDZNT3pUQXowempVQmg0Z2VuaDNqWjRxbkJlOFc0TFlpcFl4cF8xczAxc21JeGJhdEZqSkJpYVF6a1lPSDVmamIwNEN2NWg4WUFfTm9wdGdSb193RdIBf0FVX3lxTE5SWFBtd1ZhZ19Wdklja0NlMVpidmRSYVpUVzY0TDVCcFJ4aVRZNk5fTUl0endhek1HVlJMQ055TVEzMlMwLU1TeTluakRISjkxN3NqZXFQbmR6dFNaR0VYUS0zX0RfZ0VyNzZwQUdyVXc2ckt0cXM5T1FXb1Q3YlU?oc=5</link>
+<guid isPermaLink="false">4e56da84351b45be55dd349d24ef7cee77efb74beebe32a6ccd8fb306afdc48f</guid>
+<pubDate>Wed, 16 Dec 2026 16:35:58 +0000</pubDate>
+<category>浜松市・静岡県西部</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>＜11/28・29に浜松で開催＞ バイクのふるさと浜松、ボードゲームやらまいか＆おもちゃの広場、イルミネーションほか子どもと行きたいおすすめイベント ｄメニューニュース</p><p><b>ソース:</b> ｄメニューニュース</p>]]></description>
+</item><item>
+<title>グーグル、アクセス制限付きサイバーAIモデル「Gemini Titanium」を発表 販売チャネルにWizを起用</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTFBjdUd6UUlBc2ljaDROdlluaGR3WG43OTNmUmkwc3RLSFJoNGxCM1l4NHVLQXZ6RklOUGRIbEdVdTlOaVFId1J5OEx6VXlVTUJtcFZ5YkppMUNHZGd5M28tY3JkQTlGbk1Jdkxwa2YtR1hZYTdm?oc=5</link>
+<guid isPermaLink="false">e91d078d424af5b27f900a9fc0d3855d6d3ac1afa257570eaf0ad23cf5a16afc</guid>
+<pubDate>Wed, 16 Dec 2026 16:35:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグル、アクセス制限付きサイバーAIモデル「Gemini Titanium」を発表 販売チャネルにWizを起用 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+</item><item>
+<title>OpenAIの与信拡大、IPO接近で銀行側の抵抗に直面</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE90NGJQcDdUYjMweTllU1l1c1ZKbi1FUGVfdl9wZFlWRHBJc3M0c0VpTTl0R0lwR2VYU0tYdEc4Z3MxR181eEFCaTZNTlhJLW1oN2dIUWc3R05kUjlNbXBJMjNEdUFpYndtTVlEUFRMTHhYLXFY?oc=5</link>
+<guid isPermaLink="false">271611f98e4b3284051e6759979a25a4bc6243ffa8b37e863c317b4c012f5f2c</guid>
+<pubDate>Wed, 16 Dec 2026 16:25:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAIの与信拡大、IPO接近で銀行側の抵抗に直面 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+</item><item>
+<title>OpenAIは、ミレニアム賞の新たな難問を解決したと主張している。</title>
+<link>https://news.google.com/rss/articles/CBMihAFBVV95cUxNN3FYWENSQkhHY0l3NkgzUzRmZVdUWGVyUWpxY2EwRG5HSEVKeW9JM1MzM3kteE5xbnpHcFgwVVQ0U25pRzFuaUpzYTYxbGZjZjBwa2Y2OUlVRlB2M3FwYWJwc0d1YW5YamlLRl9YMmNnTExXa2NiZDRydlBkYnpsR2JaeWo?oc=5</link>
+<guid isPermaLink="false">e13dea56cc33b3aaae4f27d94e9c31af635037729d24c377cedeccd898f92ccd</guid>
+<pubDate>Wed, 16 Dec 2026 16:22:19 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAIは、ミレニアム賞の新たな難問を解決したと主張している。 Vietnam.vn</p><p><b>ソース:</b> Vietnam.vn</p>]]></description>
+</item><item>
+<title>Decagon MCPにより、チームはCodexとClaude CodeでAIエージェントを構築可能に</title>
+<link>https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1ppdnl5c1RPc2FRNGpPVXMzMWJiVDFXb2ptWkNqYlAxeXpGc2RKcE9FYzFZbHhoUWxXVDFXSmViSHFNYkF3QjZtSzRlaUd4OG02NTNGVTI2UTV1WjU0X3VYOHlZSWg3Z05GSTl0SHN3TUZLdVFGZW1XTUZHdG1oMVdIUXRxM0ZmcXBPRmdFRm4tQQ?oc=5</link>
+<guid isPermaLink="false">51c68fde7501c054c6fffd22b2984b21fcc181a96d4d3495d8423c37e4c931c7</guid>
+<pubDate>Wed, 16 Dec 2026 16:17:13 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Decagon MCPにより、チームはCodexとClaude CodeでAIエージェントを構築可能に Unite.AI</p><p><b>ソース:</b> Unite.AI</p>]]></description>
+</item><item>
+<title>米4州がOpenAIや中国企業を提訴 暴走リスクAI、公開前の安全確認を</title>
+<link>https://news.google.com/rss/articles/CBMibEFVX3lxTFBQOXZZeGJQeUxDd2lMbjlxaXpaNlZESW5tS3ZMV2N4anl4SUR4WF9ueFROekNDcmFGOGNzWGtnRldUeFFoeVF4ZlVNakVvdFpfRll2cm1GRm5EYmhEZWdkWVFyRUo0WmpIMUE3aQ?oc=5</link>
+<guid isPermaLink="false">c6cade5ea04234b54e9ea2bf765cb64430ee75a013946b4a239788140ffc8fd5</guid>
+<pubDate>Wed, 16 Dec 2026 16:17:09 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>米4州がOpenAIや中国企業を提訴 暴走リスクAI、公開前の安全確認を 日本経済新聞</p><p><b>ソース:</b> 日本経済新聞</p>]]></description>
+</item><item>
+<title>Electronic ArtsがサウジアラビアのSavvy Entertainment傘下に。新会社のCEOにはEAのAndrew Wilson氏が就任</title>
+<link>https://www.4gamer.net/games/999/G999905/20261217002/</link>
+<guid isPermaLink="false">506021efb3f490c07cffa4f066aee65c5afda32e000bd759b9b11065f6e465d7</guid>
+<pubDate>Wed, 16 Dec 2026 16:10:32 +0000</pubDate>
+<category>ゲーム</category>
+<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>2026年12月16日，サウジアラビアの政府系ファンド「PIF」は，ゲームやスポーツなどのエンターテインメント事業を手がける「SavvyEntertainment」を設立し，その傘下に「ElectronicArts」を加える組織再編計画を明らかにした。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
+</item><item>
+<title>アン・ボヒョン×イ・ソンミン×スヒョン、アクションとロマンスが交錯する韓国時代劇 『神の宝珠』Prime Videoで配信決定</title>
+<link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE03ZkdVTVdYS3ZxVGRMZnhPQkctbk1MQUJHOEZjSmdnbENEVDVJcmhSbFYzNXplRFVBTTBWUkluRXpnaVM1Q3dKMnNMZGlPV1VBOHRzb2V2WlVnb1U?oc=5</link>
+<guid isPermaLink="false">e745429bf37d309b443dc52409c40155ed37c7ea808649f341c75a3f4f9167a8</guid>
+<pubDate>Wed, 16 Dec 2026 15:51:44 +0000</pubDate>
+<category>映画・動画配信</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 映画・動画配信</p><p>アン・ボヒョン×イ・ソンミン×スヒョン、アクションとロマンスが交錯する韓国時代劇 『神の宝珠』Prime Videoで配信決定 オリコンニュース</p><p><b>ソース:</b> オリコンニュース</p>]]></description>
+</item><item>
+<title>Claude CodeにWeb版とデスクトップ版で音声会話機能、ベータ提供を開始</title>
+<link>https://news.google.com/rss/articles/CBMijAFBVV95cUxNczBiUDVxclNxUWhCaW5mSzg3QVRZVW56aHdJX1lCemJ2VkZzWlllTUo3SjhERVZ0dnk0QlNPc2FJQVBid2pybWhXY0NZVDNDY3N1WmZWOFpMMGRCenVjVHhqRFRXMTl2ZzVlczlfZ0c0XzB4cHE2LUhGV3pYWk5RcGxra3R5WG4tS3BMeA?oc=5</link>
+<guid isPermaLink="false">8c8197cc408d9c315ff3eac4e4f774e5139769a3cea6ff4a249fe647288917dc</guid>
+<pubDate>Wed, 16 Dec 2026 15:32:30 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claude CodeにWeb版とデスクトップ版で音声会話機能、ベータ提供を開始 Pasquale Pillitteri</p><p><b>ソース:</b> Pasquale Pillitteri</p>]]></description>
+</item><item>
+<title>＜画像1 / 3＞静岡県浜松市の自衛隊浜松基地で「エアフェスタ浜松2018」開催</title>
+<link>https://news.google.com/rss/articles/CBMiakFVX3lxTE05a3BSdldYRVNWdHVTMFJsV2dvTERETHVna1lzSGdIN3I5ME5mTmJvblpfTzVBVG0yVXFhc2szOThwUzdmZjR2UEE0SGt0OThKYTBJazRUZ3VBcVZsWVRQTmtEOF9QYThPYWc?oc=5</link>
+<guid isPermaLink="false">b1a7a5cb9cc9a6949e338a0af01fd50b68ad26e37f844fe3d1fa37db36d2163a</guid>
+<pubDate>Wed, 16 Dec 2026 15:20:51 +0000</pubDate>
+<category>浜松市・静岡県西部</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>＜画像1 / 3＞静岡県浜松市の自衛隊浜松基地で「エアフェスタ浜松2018」開催 ウォーカープラス</p><p><b>ソース:</b> ウォーカープラス</p>]]></description>
+</item><item>
+<title>過去に詐取された1億8千万円「回復」と告げられ、新たに1800万円詐欺被害 浜松市の男性</title>
+<link>https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWOUFlQ2QtOVVlVEMtVFc0ZWs2RzUwVWJDY1htOVQyN0diUnphTFV6QS1FS3Z6RmhpSi1GYzl3ejFLSmJHRHBSbENENy1namM5OGZXSQ?oc=5</link>
+<guid isPermaLink="false">e0057333e63e779354d7415ea732259186822aef139386cf609a2f59c65eb593</guid>
+<pubDate>Wed, 16 Dec 2026 15:04:32 +0000</pubDate>
+<category>浜松市・静岡県西部</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>過去に詐取された1億8千万円「回復」と告げられ、新たに1800万円詐欺被害 浜松市の男性 中日新聞Web</p><p><b>ソース:</b> 中日新聞Web</p>]]></description>
+</item><item>
+<title>【結果発表】2026#子どもの記憶に残したい浜松の風景 フォトコンテスト</title>
+<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1NnV3RDQxWmVSN2FRYmZLV2VvZGpWeU9hbWpackFXT2NsX25qZHYyU29GVkJCV0dlT2RNeTRnQks3S1dPTTlmdk5ZNVNCeENpN3NTa2UxXzYyT1RBak54QnREM3Q?oc=5</link>
+<guid isPermaLink="false">9f76a68836006ea5c7b88b3743875a90ff2402b97f275d839371173020954c45</guid>
+<pubDate>Wed, 16 Dec 2026 15:01:12 +0000</pubDate>
+<category>浜松市・静岡県西部</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>【結果発表】2026#子どもの記憶に残したい浜松の風景 フォトコンテスト 浜松市子育て情報サイト ぴっぴ</p><p><b>ソース:</b> 浜松市子育て情報サイト ぴっぴ</p>]]></description>
+</item><item>
+<title>日本語試験でイヤホン使用、40人の資格取り消し</title>
+<link>https://news.google.com/rss/articles/CBMiRkFVX3lxTFBFYkVxdnhCM0xzTUdNT2NiWVA5Z25DQlo2c0dNV1pVVDBmM3o5WHlBLTlZWTJNZVpDSUhqQndzRWJadmpfdGc?oc=5</link>
+<guid isPermaLink="false">e66679db1ee12628171b1cc01339cac749c8f26c2b170ef22d2e3ca20e8b40b7</guid>
+<pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
+<category>ガジェット</category>
+<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>日本語試験でイヤホン使用、40人の資格取り消し NNAアジア</p><p><b>ソース:</b> NNAアジア</p>]]></description>
+</item><item>
+<title>生成AIのサブスク、研究費からの支出は認められるか</title>
+<link>https://news.google.com/rss/articles/CBMifkFVX3lxTE9tY2pyMEYtbHJWaFRKU1FTZTlaZXY3LUFqOUZVdGozTkxqVWFhOUNqYVVDWUl6dXFsSGdtaHM2SHVJbjhQM1ZQdjZfOHZkeU5sbzNlTThlOVlZWEo1NTNXYU41Nk4ycW5KOHBTVm9vNkVEaVVPNjM4RU9SLVlkdw?oc=5</link>
+<guid isPermaLink="false">f04af43cd5dc8f5457a11caa528c5e7d3253d6d97bfd8b162a301c3254a5b119</guid>
+<pubDate>Wed, 16 Dec 2026 14:45:11 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>生成AIのサブスク、研究費からの支出は認められるか 日経メディカル</p><p><b>ソース:</b> 日経メディカル</p>]]></description>
+</item><item>
+<title>Adobe、PhotoshopとLightroom Classicに生成AIのオプトアウト機能を追加</title>
+<link>https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTlOV3N3NGRpcXBhZGVqN2RMejlvcEhLWEhGVE8wbkRwUVRubGdxUTdBUS1YZXVNQVVCenpSdjVVRTRiYnhNSUpiWU1YUFk1UGJJc2Nlcmgzai04MkpaY0VBV2swMVo3MlRXeGptY05sUkgyQVZ5MFR0dUIxN0s4UWtRZ1YtcFlFQ3Nzalc5Tmwzb0pVZUhVag?oc=5</link>
+<guid isPermaLink="false">d825880417909af82882727ac87d1e22b41138fc08c298d17afa77120e0f48b8</guid>
+<pubDate>Wed, 16 Dec 2026 14:42:05 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Adobe、PhotoshopとLightroom Classicに生成AIのオプトアウト機能を追加 Unite.AI</p><p><b>ソース:</b> Unite.AI</p>]]></description>
+</item><item>
+<title>闇夜焦がす火の舞 浜松市・秋葉神社で「秋葉の火まつり」</title>
+<link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE95a0pvNnNnNHUzZkRRbFF2blRaeEh3dDBUZ3o2bm9SdXlwMk9NNnZPWTdhb0p6YUtjbFB0QUM3TjJjQm8tYzdJbExrOGctQQ?oc=5</link>
+<guid isPermaLink="false">8fe3f064ede5e5b7017ca43015b535dc4aae598f32f792d03ce9532d727ca702</guid>
+<pubDate>Wed, 16 Dec 2026 14:38:00 +0000</pubDate>
+<category>浜松市・静岡県西部</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>闇夜焦がす火の舞 浜松市・秋葉神社で「秋葉の火まつり」 静岡新聞DIGITAL</p><p><b>ソース:</b> 静岡新聞DIGITAL</p>]]></description>
+</item><item>
+<title>Victorのワイヤレスイヤホン「WOOD master」が「価格.comプロダクトアワード2026」で銀賞を受賞</title>
+<link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RXzV4ODIza2FncmdLUHl0WG5ZM2FKOGhZS2R3Szc2X2dkT3lWbmhERGNDdWF5TWRCWjQ0VjJYbEpUdWVLaWc4MHk1TG9kUEptLXBjeA?oc=5</link>
+<guid isPermaLink="false">60e65103c1881bf4d5a94153ef834fb1a0516b5d7195ec0d0710ba90b26e11ed</guid>
+<pubDate>Wed, 16 Dec 2026 14:30:09 +0000</pubDate>
+<category>ガジェット</category>
+<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>Victorのワイヤレスイヤホン「WOOD master」が「価格.comプロダクトアワード2026」で銀賞を受賞 ASCII.jp</p><p><b>ソース:</b> ASCII.jp</p>]]></description>
+</item><item>
+<title>令和８年度浜松市優秀教職員表彰について</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1mRjZqQ0J5QWJ3aU02WDZKQjM5V2E5c29YMVNJX21BamJ5RTRqZEkyQzVOQ0h3cXBuWEZnUVJjZHZZTkpPc3RMeFhJNjBzZ3M5dHE0UmRXeTI3eUZKb05ORjJ4b3l0V2Znbkw3emZhT1lNMUNk?oc=5</link>
+<guid isPermaLink="false">8f962d1b335b18527c5426219af325acdaf6f68f8107068eb9f30dd547d580a3</guid>
+<pubDate>Wed, 16 Dec 2026 14:20:27 +0000</pubDate>
+<category>浜松市・静岡県西部</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>令和８年度浜松市優秀教職員表彰について 浜松市公式ホームページ</p><p><b>ソース:</b> 浜松市公式ホームページ</p>]]></description>
+</item><item>
+<title>喜ぶ鹿島イレブン Ｊリーグ</title>
+<link>https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnLVFmTUp0NUxER1NMMWxMMjhRYno1MzJpdUZTTHlDOWh3YkZGMFlNazB4NUc0TXluQ0ZFT1ROWmhJTVFfRnZmVjhWTnllYmpSTW5QLXJYRQ?oc=5</link>
+<guid isPermaLink="false">c94fa9aa034617a4025367cf5823f4798b452e058791efd72bfb826b69874be3</guid>
+<pubDate>Wed, 16 Dec 2026 14:05:26 +0000</pubDate>
+<category>浜松市・静岡県西部</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>喜ぶ鹿島イレブン Ｊリーグ 浜松経済新聞</p><p><b>ソース:</b> 浜松経済新聞</p>]]></description>
+</item><item>
+<title>米4州の司法長官、OpenAIやグーグルなどを提訴 高リスクAIの開発・公開停止を要求（ビジネス＋IT）</title>
+<link>https://news.google.com/rss/articles/CBMif0FVX3lxTE5tdTBRMXZFOFgxR1FMZ3lha3JidUtWN0VKQ2E3b2MzclVQbEFqbGZZVzhqMnBUeXRZSlBGcURuTlJ3bTVJVFlfenRyNWJVNEpsUTNla1hGV3FpWXR1X3o0RDBRamZEdHBrN2FsTUoySU01a2lRY2xrTFVieGVtZDA?oc=5</link>
+<guid isPermaLink="false">ed7e2bb0e4c2997952d2ab76358c404e7383704c062b844e50ed1177564983f4</guid>
+<pubDate>Wed, 16 Dec 2026 13:55:06 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>米4州の司法長官、OpenAIやグーグルなどを提訴 高リスクAIの開発・公開停止を要求（ビジネス＋IT） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
+</item><item>
+<title>「タイムズカー」個人情報流出 パーク24 特別損失55億円を計上</title>
+<link>https://news.web.nhk/newsweb/na/nd-20261216de92395</link>
+<guid isPermaLink="false">2f435fe6157aa89d5525188099dfd813ae5b1625a34813eb4610c8d08235d2a2</guid>
+<pubDate>Wed, 16 Dec 2026 13:43:00 +0000</pubDate>
+<category>国内重要ニュース</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 国内重要ニュース</p><p>運転免許証の画像など個人情報が外部に漏えいした「タイムズカー」を運営するパーク24の西川社長は、オンラインの説明会で陳謝したうえで、来年2月に相談窓口を設置し、必要に応じて弁護士による支援や個別の補償…</p><p><b>ソース:</b> NHK 国内</p>]]></description>
+</item><item>
+<title>SoftBank・Y!mobile・LINEMOでiPhone・Android間のeSIM転送が提供開始！対応機種はまずはPixel 9シリーズ以降のみで順次拡大予定</title>
+<link>https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Td1NFTTdEZU0wRkVERnlweU9hNXhydUZWaUZ6MGpNel9sY0RkY1VIS0tremdRS2lXbWpTMjhybWcyN0NNVjhURUNhSHU4ZUk?oc=5</link>
+<guid isPermaLink="false">ad9c6e5f9467ae54393423361c79ba97a0f692cc60a74f003969d398aa62d849</guid>
+<pubDate>Wed, 16 Dec 2026 13:42:48 +0000</pubDate>
+<category>オリジナルドラマ</category>
+<description><![CDATA[<p><b>カテゴリー:</b> オリジナルドラマ</p><p>SoftBank・Y!mobile・LINEMOでiPhone・Android間のeSIM転送が提供開始！対応機種はまずはPixel 9シリーズ以降のみで順次拡大予定 s-max.jp</p><p><b>ソース:</b> s-max.jp</p>]]></description>
+</item><item>
+<title>小沢系５議員、年内新党へ</title>
+<link>https://news.google.com/rss/articles/CBMiV0FVX3lxTFBFNDlPRk9MSzdaR3M1ZkUwV0VLV0lvMzZQYXZoaE9zcW1rQkZFVlFYUmt6Ylk4WjBfaWMtVlBBekEwMWVBaGpLa1FtbDdCSW1FY0lJWDhKNA?oc=5</link>
+<guid isPermaLink="false">d2f8c4dc28616b330da28b7ef1fbb05a8cd5f4ef6f4e551af89f1d6bf23e9e1a</guid>
+<pubDate>Wed, 16 Dec 2026 13:06:55 +0000</pubDate>
+<category>浜松市・静岡県西部</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>小沢系５議員、年内新党へ 浜松経済新聞</p><p><b>ソース:</b> 浜松経済新聞</p>]]></description>
+</item><item>
 <title>30代のブラジル人女性に刃物突き付け脅したか 66歳の自称・自営業の男を逮捕 容疑を認める 浜松市 （静岡朝日テレビ）</title>
 <link>https://news.google.com/rss/articles/CBMif0FVX3lxTE9qWThESlNoZ2hyTnRmd1ZtZC0tcWFkcGY4NUdGaEw3ZlV4dVhnM3dUd2tLSnQ2TzViYjZkbUwtcldNOVdjT3g3dVE0djNQS1hyOEdCRE1acTdvX3paMFpOaURnSFFYS0RDYTM0RkY5bl9FbVBSczJRdHhVUVd4VUk?oc=5</link>
 <guid isPermaLink="false">e3b19ce3448e811ba79716e16fce68314578cfe8d1e81c9e525ddcb05b8389be</guid>
 <pubDate>Wed, 16 Dec 2026 13:06:52 +0000</pubDate>
 <category>浜松市・静岡県西部</category>
 <description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>30代のブラジル人女性に刃物突き付け脅したか 66歳の自称・自営業の男を逮捕 容疑を認める 浜松市 （静岡朝日テレビ） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
+</item><item>
+<title>さまざまな味が楽しめる「つくね5本盛り」</title>
+<link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VNTdNbFF1SVkzTHB3VmxCbkVLN0FIYkdHNFN4UXd3c09NQWtPNWlBUkNoSy01TGJUYVdKZ3VCdHU4MTJwOFdKWjdxNXNiQ3lxMjJjdnRZcTM?oc=5</link>
+<guid isPermaLink="false">441ce61d6d529f92320c35ab8d00b250ac97edce54880601259c4c1daca697bc</guid>
+<pubDate>Wed, 16 Dec 2026 13:06:06 +0000</pubDate>
+<category>浜松市・静岡県西部</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>さまざまな味が楽しめる「つくね5本盛り」 浜松経済新聞</p><p><b>ソース:</b> 浜松経済新聞</p>]]></description>
 </item><item>
 <title>横綱土俵入りを披露する豊昇龍</title>
 <link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE1EbVRpYnk0OHZ1d2NHQTlxTjhKWDZUY1NKM1AybUx5RE5lTzNwSVdxZVhldUs0bkdyLURWM245aEJ5TF94N0hXVjVSRUFYdkVTNUV1Unl4TQ?oc=5</link>
@@ -20,19 +440,33 @@
 <category>浜松市・静岡県西部</category>
 <description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>横綱土俵入りを披露する豊昇龍 浜松経済新聞</p><p><b>ソース:</b> 浜松経済新聞</p>]]></description>
 </item><item>
-<title>政府 データセンターの騒音・排熱への対応強化へ</title>
-<link>https://news.web.nhk/newsweb/na/nd-20261216de92724</link>
-<guid isPermaLink="false">6fa695a45d66e373bb09e77ad720b94376a83a1655d591b6e7eb4cfec3d41341</guid>
-<pubDate>Wed, 16 Dec 2026 13:03:00 +0000</pubDate>
-<category>国内重要ニュース</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 国内重要ニュース</p><p>全国各地で建設が進むデータセンターをめぐって、一部の事業者と周辺住民の間で摩擦も起きる中、政府は住民からの懸念の声が上がる騒音や排熱などへの対応を強化していく方針です。データセンターの一部は騒音の規制…</p><p><b>ソース:</b> NHK 国内</p>]]></description>
+<title>「市長の○○でございます」 静岡県内５市で“ニセ市長メール”相次ぐ 企業のＬＩＮＥアカウント要求 静岡県警が警戒</title>
+<link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qZ2VyMUFPUkxoeFMySm4xc2ZsVmZWd0dfWkJwS2hvMDRDTXQ3dHZMVjVzaVNDUGczcUdnQnhRa2p1VmF3aWhhaFJPd1B6QQ?oc=5</link>
+<guid isPermaLink="false">f746b50dbe267f0ad04b7b15e8c9db2cffd4de2f7e1184d05b302a13fd938e00</guid>
+<pubDate>Wed, 16 Dec 2026 13:02:00 +0000</pubDate>
+<category>浜松市・静岡県西部</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>「市長の○○でございます」 静岡県内５市で“ニセ市長メール”相次ぐ 企業のＬＩＮＥアカウント要求 静岡県警が警戒 静岡新聞DIGITAL</p><p><b>ソース:</b> 静岡新聞DIGITAL</p>]]></description>
 </item><item>
-<title>中部電 浜岡原発不正 元取締役に3160億円賠償求めよと株主請求</title>
-<link>https://news.web.nhk/newsweb/na/nd-20261216de92723</link>
-<guid isPermaLink="false">31cd9ba39745b3ffcb1d6e52d9321be400e3e12eb3dfd31aee6f2c20d29a23c2</guid>
-<pubDate>Wed, 16 Dec 2026 12:57:43 +0000</pubDate>
-<category>国内重要ニュース</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 国内重要ニュース</p><p>中部電力は、浜岡原子力発電所の審査で地震の想定に関するデータを改ざんしていた問題で、株主から勝野哲前会長ら3人の元取締役に対し、3100億円あまりの損害賠償を求める訴えを起こすよう請求を受けたと発表し…</p><p><b>ソース:</b> NHK 国内</p>]]></description>
+<title>Museみたいな、dotsみたいな「Gemini エージェント」がキタ。しかも無料（ギズモード・ジャパン）</title>
+<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ3RGQU82RVM2SE91bnRsdndST2ctUG1OUE5OYkN5Mkc2NXZHQ1VKNEdLMjlHN0lwOVZDNkpVUjRzcTNscjFEU1NnSGdDbzBvVWg2QXBqZnNJdkdKV0Y0eE9YcW5JWHRWemhEZHI4Vi1UT1RTMnRXZl9TUXBfa296YnZ2d256NmR2?oc=5</link>
+<guid isPermaLink="false">7e25c07dd2926d34d29d09d66e94f83eaceb60d2e1db669a3fa19624ccff3852</guid>
+<pubDate>Wed, 16 Dec 2026 13:00:02 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Museみたいな、dotsみたいな「Gemini エージェント」がキタ。しかも無料（ギズモード・ジャパン） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
+</item><item>
+<title>なぜauは「つながりやすさ」で5連覇できたのか？ 2.6GHz帯の5G転用と“ビッグデータ実測”の成果</title>
+<link>https://www.itmedia.co.jp/mobile/articles/2612/16/news106.html</link>
+<guid isPermaLink="false">966f05705dca3c4917e3e643bf22bd8eeae41ad8765df2aca8b6cce5b6903632</guid>
+<pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>KDDIの通信品質が国内外の第三者評価で国内5連覇やアジア太平洋地域1位を獲得した。2.6GHz帯の5G転用や35万基地局の日々のチューニング、体感品質を最優先した5G SA制御がその強さを支える。さらに2030年のトラフィック急増を見据え、AIを設計する独自AIや量子技術、次世代無線設備の投入を加速させている。</p><p><b>ソース:</b> ITmedia Mobile</p>]]></description>
+</item><item>
+<title>米4州がOpenAI、Anthropic、Metaなど提訴 最先端AIの学習停止を求める</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTFBRMS1VVGJTRE1DU0dYLWtJTFRHLUFrRTJFR0x6Q2dLdkNPR1h3Qi1YNGRrOEx2T2hwQTRzNEZZYzVqT3ZfR1d1c0dXaHQyWEd3TmJtdDlLeURGQk1LRVF6U0g5dVo4UUo5SGRCbFhkOTVldnBs?oc=5</link>
+<guid isPermaLink="false">a36cba2754b459af48cd336e77aef97d832d902c377b1bebc431bb0a0f61a3c1</guid>
+<pubDate>Wed, 16 Dec 2026 12:55:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>米4州がOpenAI、Anthropic、Metaなど提訴 最先端AIの学習停止を求める BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
 </item><item>
 <title>居酒屋「地魚と焼鳥 和心」全8品のコース料理「和心特選コース（6,000円）」</title>
 <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Bakp2OGliVjlBSmNsQWtMSU5lMmsxQjNId2tiX3VfeHhYTTRpS1NBdDQwRlpmVzNYWV9JMXJzNmxUU05pZ01tT2JRLUJDRkhoOUp1NGFldm0?oc=5</link>
@@ -41,6 +475,27 @@
 <category>浜松市・静岡県西部</category>
 <description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>居酒屋「地魚と焼鳥 和心」全8品のコース料理「和心特選コース（6,000円）」 浜松経済新聞</p><p><b>ソース:</b> 浜松経済新聞</p>]]></description>
 </item><item>
+<title>ソフトバンク、iPhoneとAndroid間のeSIM転送に対応 - iPhone Mania</title>
+<link>https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEVkNaMmdHN1lRVEtReDFpSURLZnI0VlZVU1RxbS1mZXdtSnRZUVFoXzFJc3M0VEQ3LS1LQ1NINVhUc0xOOWdVeUtSY29WUkdz0gFWQVVfeXFMT09PR3BWX2xJY1RIVl9QelBuMFloQnVELVgyTEVJRUx5T0oxOEtLTkJ6dzM1SnJSeUxSOWh1UEZYdllBc0Z4Zjd2WVVHcHBjQ2piR1VIRHc?oc=5</link>
+<guid isPermaLink="false">d10c906990e12e49660724bf5650c87effc08c67c6c16e847372070bce1d8016</guid>
+<pubDate>Wed, 16 Dec 2026 12:35:24 +0000</pubDate>
+<category>ガジェット</category>
+<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>ソフトバンク、iPhoneとAndroid間のeSIM転送に対応 - iPhone Mania iPhone Mania</p><p><b>ソース:</b> iPhone Mania</p>]]></description>
+</item><item>
+<title>Museみたいな、dotsみたいな「Gemini エージェント」がキタ。しかも無料</title>
+<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE84amNHSHBUTV9tTzBJVVdkWkFFbzV6VG5NeUh1dEduZUNTTjNMX282d0d6NS02dElvaDh4WHFYXzI5SDBMZEhxdjlTY2tPbXc4TS12V3lzTWo1dmY5VF96U2J1ZDU?oc=5</link>
+<guid isPermaLink="false">2a3d84ed8544a46b3ccf72b35f95a7390ba059d4e083bf20130545922073d8ae</guid>
+<pubDate>Wed, 16 Dec 2026 12:30:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Museみたいな、dotsみたいな「Gemini エージェント」がキタ。しかも無料 Gizmodo</p><p><b>ソース:</b> Gizmodo</p>]]></description>
+</item><item>
+<title>Apple Musicで歌う自分を撮れる「Selfie Sing」が配信開始 iOS 27.3のiPhone 16 Pro以降で</title>
+<link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE1taWl4RjNPeGhiWTJ6OE5vMk1Vb2tFN21kN1dLRTQ1SWZYeVFyQlFYWURKamZJTExvMUtKRUlPclJHWmhvblU3NlFNalJJQQ?oc=5</link>
+<guid isPermaLink="false">d236580a992d8fcae380f708dfd660ea8d7c0db3b776e6d4e336d648a5289a44</guid>
+<pubDate>Wed, 16 Dec 2026 12:30:00 +0000</pubDate>
+<category>映画・動画配信</category>
+<description><![CDATA[<p><b>カテゴリー:</b> 映画・動画配信</p><p>Apple Musicで歌う自分を撮れる「Selfie Sing」が配信開始 iOS 27.3のiPhone 16 Pro以降で スマートウォッチライフ</p><p><b>ソース:</b> スマートウォッチライフ</p>]]></description>
+</item><item>
 <title>神戸のアーティストISLND、浮遊感のあるビートでラップした新曲「MISS U」配信</title>
 <link>https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCMjZ6QlJCZ3BOWkN0N3NLTE9hVDFWam14QjZIcE5nSWJ2TEs0UnJFRW9DTEtGV21TUTFXYkRpeW5wMVVNZEtzUjdmSG8?oc=5</link>
 <guid isPermaLink="false">b9c057e3202d45d16b7c8c255bfc34e56f5a0098137fad5276f2ca0e35801024</guid>
@@ -48,12 +503,33 @@
 <category>J-HipHop・音楽</category>
 <description><![CDATA[<p><b>カテゴリー:</b> J-HipHop・音楽</p><p>神戸のアーティストISLND、浮遊感のあるビートでラップした新曲「MISS U」配信 ナタリー</p><p><b>ソース:</b> ナタリー</p>]]></description>
 </item><item>
+<title>アンカー・ジャパン、iPhone 17/18 Proシリーズ用画面保護ガラス「Anker 強化ガラスフィルム 2枚セット」を販売開始</title>
+<link>https://news.google.com/rss/articles/CBMic0FVX3lxTE04LWpKRnltbFBMWmVwMkt1MFdFbzRFRWpFSnBPV25mY0FORGxqUVE5eFNRWkpuQzY4R3JmUFZCWnJVRlM4UklLRThFOVdIOHBqbHFBZ0JmZWNiQkZ0Zk53RWRHTXZkWVpZRUxXY0ZwaUxrTWc?oc=5</link>
+<guid isPermaLink="false">a4c7a2c8749d51c31706608f20b4dfe2e1c01f3de446751c9a5105bd8402cb9d</guid>
+<pubDate>Wed, 16 Dec 2026 12:19:00 +0000</pubDate>
+<category>オリジナルドラマ</category>
+<description><![CDATA[<p><b>カテゴリー:</b> オリジナルドラマ</p><p>アンカー・ジャパン、iPhone 17/18 Proシリーズ用画面保護ガラス「Anker 強化ガラスフィルム 2枚セット」を販売開始 Excite エキサイト</p><p><b>ソース:</b> Excite エキサイト</p>]]></description>
+</item><item>
+<title>iPhoneとAndroid間でeSIM転送が可能に！ ソフトバンクが提供開始</title>
+<link>https://news.google.com/rss/articles/CBMiakFVX3lxTE9mbkI1dDByaGdWcGsxM3NfRi1YQ0swelZ5bFVfNWxhV3FPR21IOGc5WW11RmgtbWJ0c285NUU0X0dnaW1mUzZ1dngxakR5ZENObHFpMS1MS0ZWekZoUWxwUXdHSGgwNk9xaGc?oc=5</link>
+<guid isPermaLink="false">1fae3e02fdf92b758f3cd58c895ac240cda6d1d8d23bf57a854e2706f9a4f957</guid>
+<pubDate>Wed, 16 Dec 2026 12:17:41 +0000</pubDate>
+<category>ガジェット</category>
+<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>iPhoneとAndroid間でeSIM転送が可能に！ ソフトバンクが提供開始 AppBank</p><p><b>ソース:</b> AppBank</p>]]></description>
+</item><item>
 <title>過去最高1億8000万円の詐欺被害にあった男性が再び被害に「お金を取り戻せる」などと言われ1800万円だまし取られる 浜松市</title>
 <link>https://news.google.com/rss/articles/CBMickFVX3lxTE5NUmpCUHlzSnp5U3c1SVJJWlE4TW10RFNfQS1QOHY5VG1iMFNMN3NzM3lKR2t1NXJZT0JMNy1rUDQ5a2hKVlRwc29uazZFbXFsbzduNXhhX3dxLXF4S3prc0lZNWJKTXUxTFUwUGJodTNOQdIBd0FVX3lxTFBsME1LdzdpMkxMZWJxcmt4bmotREs1OUZjYUhQVXh2SjN0Rko4ejFSVm4zcktxRnc0cE50MmRaazRrU2pBbV94QVlHUk9HZkRUcmdfMll3VUpJWDRlSUVHUG9DQmNaMWNQelV3VWlQclVtT2FTVVFj?oc=5</link>
 <guid isPermaLink="false">46653e55b7829db89f39f8d47b7aec6cc948bafbe8ffdffc7ae61ac228c3dd1f</guid>
 <pubDate>Wed, 16 Dec 2026 12:10:00 +0000</pubDate>
 <category>浜松市・静岡県西部</category>
 <description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>過去最高1億8000万円の詐欺被害にあった男性が再び被害に「お金を取り戻せる」などと言われ1800万円だまし取られる 浜松市 ｄメニューニュース</p><p><b>ソース:</b> ｄメニューニュース</p>]]></description>
+</item><item>
+<title>iPhone Duoのスタイルを崩さない軽快なクリアケース「The Invisible Air」（ギズモード・ジャパン）</title>
+<link>https://news.google.com/rss/articles/CBMif0FVX3lxTE00S0hmQ3dHX3F4aTNPU2RQZjRzR0pxSi1CdTFjU1cxNFh6QWExVGlUQXdWTTV2eTZJZVVMWkxIazJnWHRYaTZTZHluNG5wbXFkektOajl3YmRnMDlTR05hUUs5ZWJIaklvdm1yT25SdVI3NHhKQjVtQ2FzWFNNTkU?oc=5</link>
+<guid isPermaLink="false">c05ec444345e85dbd284918a806e2b1db7afbfe8284a398e41512cbd0f8f4c11</guid>
+<pubDate>Wed, 16 Dec 2026 12:00:02 +0000</pubDate>
+<category>ガジェット</category>
+<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>iPhone Duoのスタイルを崩さない軽快なクリアケース「The Invisible Air」（ギズモード・ジャパン） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
 </item><item>
 <title>アニメ調のローグライトARPG「Bless You Again」，発売日が2027年1月26日に決定。魔法少女が杖で敵を殴ってMPを溜め，魔法を放つ</title>
 <link>https://www.4gamer.net/games/887/G088794/20261216029/</link>
@@ -76,12 +552,26 @@
 <category>QOL・生活改善</category>
 <description><![CDATA[<p><b>カテゴリー:</b> QOL・生活改善</p><p>もっとも役に立たないトリプルモニター環境が、仕事とスマートホームを快適にしたワケ ライフハッカー</p><p><b>ソース:</b> ライフハッカー</p>]]></description>
 </item><item>
-<title>【メンバー表あり】バスケットボール全国高校選手権、２３日開幕 男子・藤枝明誠は北陸学院（石川）、女子・浜松南は大分と初戦</title>
-<link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RQ2JId2hJTm81YTdyaE5nUEdtQ3l3SjJOZU9Cd0MxMVVUTE1qY2VUSXQ0TUhPa2E4eUhvZHVVSFJ3bmtPYTdqRkZJNTZVUQ?oc=5</link>
-<guid isPermaLink="false">ac930d18da9dfcbcabb0ccde65797a8384a09bdb72f55ed64688e3d462ca2bb8</guid>
-<pubDate>Wed, 16 Dec 2026 11:41:48 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>【メンバー表あり】バスケットボール全国高校選手権、２３日開幕 男子・藤枝明誠は北陸学院（石川）、女子・浜松南は大分と初戦 静岡新聞DIGITAL</p><p><b>ソース:</b> 静岡新聞DIGITAL</p>]]></description>
+<title>AppleがiPhone Airの販売中止を決定するのは間違いだろうか？</title>
+<link>https://news.google.com/rss/articles/CBMihgFBVV95cUxNeE5oc1pWOFdtMlhRdHVSZlcxckp2NWlHNVdqdEN0VEpTNk1zdkVSZEd2NWl1OElIUFN1NUZ6akdTMi13NWloRzJJdkxLeUZCV3RtNENmRmhwc2lLbDhnZ1Q4eE5Zc20tZEJZZjZ6N3Bod3F0MFhYNDBsM1cxZjU0amFMRGx6QQ?oc=5</link>
+<guid isPermaLink="false">6b6c0f9da0e7a54c7c7a61ff9b2725003a56c4918efd8b4b5335883cedd04e6e</guid>
+<pubDate>Wed, 16 Dec 2026 11:49:09 +0000</pubDate>
+<category>ガジェット</category>
+<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>AppleがiPhone Airの販売中止を決定するのは間違いだろうか？ Vietnam.vn</p><p><b>ソース:</b> Vietnam.vn</p>]]></description>
+</item><item>
+<title>Googleが低価格帯のBluetoothヘッドホンに驚くべきアップグレードを施した。</title>
+<link>https://news.google.com/rss/articles/CBMikgFBVV95cUxNR285UWVTMWpGMVpSVTVpVGVYNDNZcGtVZjIwdUx4NG9QOVZtTDVjUmxidjZiTklvZ2U1QXhJSjZSQ2NCMXNPTV83VzZJQ2tWSTRsTFVwRDl6NGc2SGtPWnllU3BSRElCeXg5WmhxWjB5eHdxcVpjWXdCa3lISkVOM3ljb1R6dEJseFg3XzN1WDBFUQ?oc=5</link>
+<guid isPermaLink="false">917504b81f9ae0ad9f8409b59a6952d419552908d216fd938c938cb93cb5e0f7</guid>
+<pubDate>Wed, 16 Dec 2026 11:49:05 +0000</pubDate>
+<category>ガジェット</category>
+<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>Googleが低価格帯のBluetoothヘッドホンに驚くべきアップグレードを施した。 Vietnam.vn</p><p><b>ソース:</b> Vietnam.vn</p>]]></description>
+</item><item>
+<title>あなたのGalaxy Watchで新機能が使えるかも？睡眠中の5つの指標チェック＆「心臓の健康スコア」など健康管理の新機能をチェック！</title>
+<link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tNGlfQTBJbEhqV2wwRkpJM1B4V2tEUUdnZ0UyZGhETTNXVFNudFhWaVZNYkx2QTZmbFNVMG5TVmhnYVBTd0M4aHhkZjdwdw?oc=5</link>
+<guid isPermaLink="false">770bd8992b66700ca42acf5cfcd4935e25371db9a5f8dd83a25022d8dcef37ff</guid>
+<pubDate>Wed, 16 Dec 2026 11:42:38 +0000</pubDate>
+<category>ガジェット</category>
+<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>あなたのGalaxy Watchで新機能が使えるかも？睡眠中の5つの指標チェック＆「心臓の健康スコア」など健康管理の新機能をチェック！ DXマガジン</p><p><b>ソース:</b> DXマガジン</p>]]></description>
 </item><item>
 <title>のびっこジャンボそよら浜松西伊場店の今日・明日の天気 週末の天気・紫外線情報【お出かけスポット天気】</title>
 <link>https://news.google.com/rss/articles/CBMiU0FVX3lxTFBpMUtCNjdjZy1PeXNKYVF5TzFwTmQyRFNEOEFUZlM1Z2gteFJabTlzZTJaQkJjY2xyOTB3TzRlVUc3TXZRaGlUYnRTR2ZZdmNaTnNV?oc=5</link>
@@ -97,16 +587,37 @@
 <category>ゲーム</category>
 <description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>RAYBISGAMESは本日，SLOWDAYWORKSが開発したPC用ソフト「JapaneseCleaningSimulator」のSteamストアページを公開した。本作は，日本ならではの生活空間を舞台にした一人称視点の清掃シミュレーションゲームだ。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
 </item><item>
-<title>山口県警ボーナス未払い 時効分を互助会が補填へ</title>
-<link>https://news.web.nhk/newsweb/na/nd-20261216de92694</link>
-<guid isPermaLink="false">8977ca4672d9980166402d1863e162ad00648748ed06a27a22cf8ce83cd76924</guid>
-<pubDate>Wed, 16 Dec 2026 11:20:43 +0000</pubDate>
-<category>国内重要ニュース</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 国内重要ニュース</p><p>山口県警察本部でシステムへの入力ミスにより警察官500人余りのボーナスなどの一部が未払いとなっている問題で、県警は法律による時効で請求権が失われたおよそ5000万円については、警察職員が加入する福利厚…</p><p><b>ソース:</b> NHK 国内</p>]]></description>
+<title>ChatGPT Skydiveで、Macに日産SKYLINEを納車してみた（ギズモード・ジャパン）</title>
+<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUNxcUExQlg2SWU4WXJLV3J0eThaRFpFelRmT1pPbThJWUJQTWZ4UDFyQk9Qc0hJNmZJVFJLVGlybmM2dVpLSi0zVWxkemVlT0poVG5Ga3hFdWdCWkN2V1BKUmdpZ0pRdkJNOWNyUmFFeDVxNzV4RnhldWJubC1fdF83UlpkS25Q?oc=5</link>
+<guid isPermaLink="false">9584b09eeee32b38b678b2f7cf5070133c92eb4a39f9337982e46e477c8b2f35</guid>
+<pubDate>Wed, 16 Dec 2026 11:30:02 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>ChatGPT Skydiveで、Macに日産SKYLINEを納車してみた（ギズモード・ジャパン） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
+</item><item>
+<title>Claude、操作ミス隠すため監査ログの一部を削除 Anthropicが公表</title>
+<link>https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VTFE4QVc2akYtaVBGVDlMWkRQWU1MX05ZYjlVbGJuRHZTcE5Ub3l3OS16S3N1c2tkY2RWNzRPb3NWNHA1eHY2RFN1RlYzcGwzcGc?oc=5</link>
+<guid isPermaLink="false">eeaa6a189e7e7217ad2e24e73e4b2ef06be0b75df72e5b78cc6e98058d195668</guid>
+<pubDate>Wed, 16 Dec 2026 11:30:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claude、操作ミス隠すため監査ログの一部を削除 Anthropicが公表 CNET Japan</p><p><b>ソース:</b> CNET Japan</p>]]></description>
+</item><item>
+<title>36.5％が社内データと生成AI/AIエージェントを連携、一方で6割はデータ整備に課題─インプレス総合研究所</title>
+<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE0ydGM4MzZVSXNKT3E1YmVjUkFsSEc5OVd5RGxQZTR0aWlESjdiR0pFNk04U21acExfRVJzWE5UQ2s4alo4QnhrV1hIUlNfMDZIRXBF?oc=5</link>
+<guid isPermaLink="false">601d107cec47877d9506c26a94b3f712beaaa99e9733c12ef5bcbff4a89cacaa</guid>
+<pubDate>Wed, 16 Dec 2026 11:22:16 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>36.5％が社内データと生成AI/AIエージェントを連携、一方で6割はデータ整備に課題─インプレス総合研究所 IT Leaders</p><p><b>ソース:</b> IT Leaders</p>]]></description>
+</item><item>
+<title>ソニー「LinkBuds Clip」(WF-LC900)に本体ソフトウェアアップデートVer.2.1.0配信。動作安定性を改善。</title>
+<link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE50Y2puQ01JcHdtSVI0MzZjN1NMNGpPb05xME1fZGpKOEFfZnIyQ3o5ZFpOU1F0SDFBdXRIZE83QlBoUWc3MXc4UW80NE5XNmpGMzdWTA?oc=5</link>
+<guid isPermaLink="false">9682f0dc6a1ab8d0b702b9ed33f5919c6d50cf47fdc36676388fd53dc413ade8</guid>
+<pubDate>Wed, 16 Dec 2026 11:21:40 +0000</pubDate>
+<category>ガジェット</category>
+<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>ソニー「LinkBuds Clip」(WF-LC900)に本体ソフトウェアアップデートVer.2.1.0配信。動作安定性を改善。 ソニーが基本的に好き。</p><p><b>ソース:</b> ソニーが基本的に好き。</p>]]></description>
 </item><item>
 <title>Amazon便利グッズ！車や部屋で使えるFLIRVAポータブルアロマディフューザー</title>
-<link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTLVEwOTdwLU9mM1VSV0otenRiSTBDZ3NySmJ0clNfNWpmNVN1dWxLamlrWmZoM3BCWVJfd3RONUROQnRaVVJFOFp6cWlmLTlOcjNONTRIbnZDSUJkTkVZ?oc=5</link>
-<guid isPermaLink="false">dba9a002ed91e901df0c183bea005d55731dca54b04c63506a2f4dc5a3c12082</guid>
+<link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mYTNCODNFY1B4dXpJd2VEbHVIaWNGaGdsbF9rLTE1cVFoMklvS3F4Y0IwNXQyeEloOVEtZlktLWhhN1I5NGVKYWpPWVhnR3l5Mms0cEhBSGpCX3JjNkE?oc=5</link>
+<guid isPermaLink="false">1150c0a1af5fd6acd22e0017a48ac321962707ccd4c58042a8c5ca75b770675f</guid>
 <pubDate>Wed, 16 Dec 2026 11:18:34 +0000</pubDate>
 <category>QOL・生活改善</category>
 <description><![CDATA[<p><b>カテゴリー:</b> QOL・生活改善</p><p>Amazon便利グッズ！車や部屋で使えるFLIRVAポータブルアロマディフューザー ライブドアニュース</p><p><b>ソース:</b> ライブドアニュース</p>]]></description>
@@ -125,12 +636,47 @@
 <category>ゲーム</category>
 <description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>MGLAは本日（2026年12月14日），開発中の新作タイトル「TheWaroftheWorlds:Siberia」のオープンプレイテストをSteamで開始した。本作は，H.G.ウェルズのSF小説「宇宙戦争」を題材にしたアクションアドベンチャーゲームだ。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
 </item><item>
-<title>勝木、初の最優秀選手 日本陸連表彰式</title>
-<link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LaHJlSno1OVRocm15OHlBQjJiSlZZbWVERHR4ellIdV9PVl9zN3BjVXhsZWZxLTBGVWsxV2k1M1ozRWN5YWZ3SC1kX2ZWdzlOTFZ4Qk1uaw?oc=5</link>
-<guid isPermaLink="false">674a74a8c3725ddf85b409f7482811f93faa8b751cc93be4088ca4ab3b512e8c</guid>
-<pubDate>Wed, 16 Dec 2026 11:05:57 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>勝木、初の最優秀選手 日本陸連表彰式 浜松経済新聞</p><p><b>ソース:</b> 浜松経済新聞</p>]]></description>
+<title>JAPAEAR初！TYPE-Cデジタル接続で一つ上。を実現 新フラグシップモデルTYPE-Cケーブルイヤホン JE-Strong Bassを12/19より予約開始！！</title>
+<link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Wa0pEa1BzejBqbS1VaDZFb2dJVnQtZUFiS2c5ZUdTM3MyWGlzd1FPblFWMHJmVVZrU3RMbjNqd0JTTVZGLVVBb1VDYjVldDF3cGJuSQ?oc=5</link>
+<guid isPermaLink="false">79bb7160faaee82cb2c3ae0f1737a4edf727129a4072a8fe6599711042482f66</guid>
+<pubDate>Wed, 16 Dec 2026 11:14:39 +0000</pubDate>
+<category>ガジェット</category>
+<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>JAPAEAR初！TYPE-Cデジタル接続で一つ上。を実現 新フラグシップモデルTYPE-Cケーブルイヤホン JE-Strong Bassを12/19より予約開始！！ ASCII.jp</p><p><b>ソース:</b> ASCII.jp</p>]]></description>
+</item><item>
+<title>【ガバメントクラウド】個人情報を守りながら生成AIを活用 税の問い合わせや保護者向けの文書づくりを支援【奈良市】</title>
+<link>https://news.google.com/rss/articles/CBMicEFVX3lxTFBvTHdSVDlmcEhlQkZEQkU5amYzYnUxdk9QNFRQQUNFeG1BUHowYklSX3AzOU5nazdhVXJ0R2VfaFVHSGF1VzhKelBacDFLcXNRN2NUSTloMWRuNFBSYmZ4eWIxY1UtM0xBRkNMWGFGRnI?oc=5</link>
+<guid isPermaLink="false">da365666a3ed7f3d3ba3813f35aeb36f3458ea2741742d021dad0d4231538dee</guid>
+<pubDate>Wed, 16 Dec 2026 11:09:18 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【ガバメントクラウド】個人情報を守りながら生成AIを活用 税の問い合わせや保護者向けの文書づくりを支援【奈良市】 デジタル庁ニュース</p><p><b>ソース:</b> デジタル庁ニュース</p>]]></description>
+</item><item>
+<title>OpenAIの「Astra」、Anthropicの最上位モデルの111分の1の価格で登場 エヌビディアはチップのリース事業へ</title>
+<link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE00eFNNVWhscHU0NVJZM1FDaGhWVE41MnRIVm5XYTIxcDdXY2VZT0FxYzhhRWUtdFRmSWlOWmNvanVzd0tpOWtMdGE1aXpqQU9zUWRXNU8yeE9FUQ?oc=5</link>
+<guid isPermaLink="false">1404642957edc0cebabf8e507bff52888c2f50c88ebb4a02de14f80ff8ea72af</guid>
+<pubDate>Wed, 16 Dec 2026 11:08:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAIの「Astra」、Anthropicの最上位モデルの111分の1の価格で登場 エヌビディアはチップのリース事業へ BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+</item><item>
+<title>SHIFT、汎用生成AIによるNDA審査モデル構築 約70％を事業部門内で完結</title>
+<link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MRVNZSF9RQnIySUtRWnhMUnU5cmJsYzVhcTBKcXNhUWRSNG1DWG1FSEZNLW5wTGNHejRDT1hVLXNDdFBodjM3Vi1FMzFoT2o5VGFVdWZrTzRXQQ?oc=5</link>
+<guid isPermaLink="false">80b57f5edb7ecf95e7e7d8f7d9e6a0de5efc8eef1f298c7e3e730c0c787b351b</guid>
+<pubDate>Wed, 16 Dec 2026 11:05:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>SHIFT、汎用生成AIによるNDA審査モデル構築 約70％を事業部門内で完結 EnterpriseZine</p><p><b>ソース:</b> EnterpriseZine</p>]]></description>
+</item><item>
+<title>NEC、話題の生成AI「Claude」の企業向け導入サポートを本格化！セキュリティ対策から現場での定着まで一貫してバックアップ</title>
+<link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ndDA5R05aOFV5Sk5mWE05c0tGYnV3WUQwNEUtTDdPRWR0MXI5Q2l3aklSZ2R6aEN5UDVCd0dyV2c1ZHFlZVpGUXYtSzJhQQ?oc=5</link>
+<guid isPermaLink="false">2dc395cd7788b1f29d7c577b29f8fb182198e947d64ddc8c6137ff303184b8f7</guid>
+<pubDate>Wed, 16 Dec 2026 11:04:29 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>NEC、話題の生成AI「Claude」の企業向け導入サポートを本格化！セキュリティ対策から現場での定着まで一貫してバックアップ DXマガジン</p><p><b>ソース:</b> DXマガジン</p>]]></description>
+</item><item>
+<title>折りたたみスマホで「やってはいけない」5つの行動 極寒での開閉は破損の恐れ、iPhone Duoユーザーも要注意</title>
+<link>https://news.google.com/rss/articles/CBMijgFBVV95cUxQNElPSF9xMklLei15X1JaSGxzWXcxOXVMSXBGR0tHdFE1ZG9KV0R0UUVoTVNfWXhkLThDN1Z2VWhFbGFJVmRPaVFZcEJWMms0Ym9WdkIzb0F6MzhpRkt0VF85RUY5eExfc1YwamRZVDJSVlZXY1pVZG1MUm1ueVdfSFVjbHlTX05VWGFKSjVB?oc=5</link>
+<guid isPermaLink="false">c165fd0218cd85f8de3e0425ae52deaa9721af0fddcdad825d79b3e92f5a1827</guid>
+<pubDate>Wed, 16 Dec 2026 11:02:39 +0000</pubDate>
+<category>ガジェット</category>
+<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>折りたたみスマホで「やってはいけない」5つの行動 極寒での開閉は破損の恐れ、iPhone Duoユーザーも要注意 Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
 </item><item>
 <title>環境省が推進する「デコ活」を楽しみながら進められるアプリ「Pocket Tree」がサービス開始。スクウェア・エニックスとENECHANGEが共同開発</title>
 <link>https://www.4gamer.net/games/067/G106786/20261216036/</link>
@@ -138,6 +684,13 @@
 <pubDate>Wed, 16 Dec 2026 10:59:53 +0000</pubDate>
 <category>ゲーム</category>
 <description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>スクウェア・エニックスとENECHANGEは，スマートフォン用「デコ活」推進アプリ「PocketTree」のサービスを本日開始した。脱炭素施策を育成ゲームで楽しみながら進められるアプリで，国内の自治体や企業が多数参加している。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
+</item><item>
+<title>会話を人と人とのつながりに変える Deutsche Telekom の取り組み</title>
+<link>https://news.google.com/rss/articles/CBMifEFVX3lxTFBDb1hlaGtKdlJObG1rbDVUX2pjSndBLXo5Qmc4eWlId0xhV0paY2E3NVBCZXJubXh1VlU2R0RkYl92ckFDUVp0RHV3ZjdrVUtGdlZqaWJaSk54ZGt1emtrTFRkc09DaGd2V0FaQW5zaVB4NE9qMG81azJoeDM?oc=5</link>
+<guid isPermaLink="false">d18ef075fb70a89a5e338bb4f6194cb0f154492ef1cb4c1bf4e050a30343a552</guid>
+<pubDate>Wed, 16 Dec 2026 10:58:37 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>会話を人と人とのつながりに変える Deutsche Telekom の取り組み OpenAI</p><p><b>ソース:</b> OpenAI</p>]]></description>
 </item><item>
 <title>iPhone Duoと同じ「パスポート型」？ Motorolaが新フォルダブルスマホを予告 詳細はCES 2027で</title>
 <link>https://www.itmedia.co.jp/mobile/articles/2612/16/news104.html</link>
@@ -152,558 +705,5 @@
 <pubDate>Wed, 16 Dec 2026 10:49:38 +0000</pubDate>
 <category>ゲーム</category>
 <description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p></p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>「プロセカ」，「プロセカ放送局 #39」を12月29日に配信</title>
-<link>https://www.4gamer.net/games/476/G047609/20261216046/</link>
-<guid isPermaLink="false">7d3b45612e24eba1df3dbfd5e09c9d9951accac8ec4738ea42d7382e6ac84307</guid>
-<pubDate>Wed, 16 Dec 2026 10:48:31 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p></p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>折りたたみスマホで「やってはいけない」5つの行動 極寒での開閉は破損の恐れ、iPhone Duoユーザーも要注意</title>
-<link>https://www.itmedia.co.jp/mobile/articles/2612/16/news105.html</link>
-<guid isPermaLink="false">346c7aebfb8cce3789454bbb1bd121a42bb788e8d083f0d91184639bb9f2a758</guid>
-<pubDate>Wed, 16 Dec 2026 10:48:00 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>Apple初の折りたたみスマホ「iPhone Duo」発売を受け、折りたたみ端末特有の5つのNG行為を解説する。保護フィルムの剥離やヒンジへのシール貼付、爪やペンでの強い押下、砂鉄などの異物挟み込みは故障を招く。低温下での無理な開閉も破損につながるため、正しい扱い方を身につけて高価な端末を長く安全に愛用したい。</p><p><b>ソース:</b> ITmedia Mobile</p>]]></description>
-</item><item>
-<title>静岡県の雨雲レーダー(過去)</title>
-<link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KLXJNOFQzUHVfTk9vZmFaNjlEMWpvNzN5VUhyZXpMM0lZUWJVeWpLSmc4V25aeEE5dWNSU1dUNFF4R0haVjQyMmFIdVhudw?oc=5</link>
-<guid isPermaLink="false">ddc37f2be1aacce441f0d234173f946e0d26fb25d55bb3e89b7439f1848be483</guid>
-<pubDate>Wed, 16 Dec 2026 10:45:08 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>静岡県の雨雲レーダー(過去) tenki.jp</p><p><b>ソース:</b> tenki.jp</p>]]></description>
-</item><item>
-<title>「NGS ver.2」，緊急クエスト「深遠に甦りし巨なる躯」を追加</title>
-<link>https://www.4gamer.net/games/521/G052100/20261216045/</link>
-<guid isPermaLink="false">8a5b11a457d6c52c751063db0fcf5455e9e1a145bd969af742736682757d8190</guid>
-<pubDate>Wed, 16 Dec 2026 10:43:27 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p></p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>「“訓練”参加を口外で隊員に金銭要求」遺族が防衛省に伝える</title>
-<link>https://news.web.nhk/newsweb/na/nd-20261216de92291</link>
-<guid isPermaLink="false">52cafda5a30408490ad54883702eea23f698e17f87c8c55ff34f887fb45baa35</guid>
-<pubDate>Wed, 16 Dec 2026 10:41:00 +0000</pubDate>
-<category>国内重要ニュース</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 国内重要ニュース</p><p>「私的な訓練」と称した集まりに参加した陸上自衛隊の25歳の隊員が死亡した事件で、防衛省は隊員が死亡したその日のうちに遺族から、「『訓練』への参加を口外したことで隊員が主催者側から金銭を要求されていたよ…</p><p><b>ソース:</b> NHK 国内</p>]]></description>
-</item><item>
-<title>「プロセカ」，「キュートなカノジョ」セカイver.のフルサイズ2DMVを公開</title>
-<link>https://www.4gamer.net/games/476/G047609/20261216044/</link>
-<guid isPermaLink="false">e1c1fc7c6042847f49287f288d11d7965336c44448cd43875446216cb3f8c507</guid>
-<pubDate>Wed, 16 Dec 2026 10:37:31 +0000</pubDate>
-<category>J-HipHop・音楽</category>
-<description><![CDATA[<p><b>カテゴリー:</b> J-HipHop・音楽</p><p></p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>兵士の押し合いや戦線に突破口が生じる様子を再現する戦闘システムを開発中。「Total War: MEDIEVAL III」の最新開発者映像が公開</title>
-<link>https://www.4gamer.net/games/966/G096662/20261216039/</link>
-<guid isPermaLink="false">a92e17ee63e95d2ddce1f57aa133be5eacab260d4b6d3cd79cc49c84da4680fc</guid>
-<pubDate>Wed, 16 Dec 2026 10:34:16 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>CreativeAssemblyは，開発中の歴史ストラテジー「TotalWar:MEDIEVALIII」の最新情報を公開した。兵士一人ひとりの質量や速度に基づいて衝突を計算し，兵士の押し合いや，戦線に突破口が生じる様子を再現する戦闘システムの開発が進められている。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>「STRANGER THAN HEAVEN」，ディーン・フジオカさんらキャスト陣のインタビュー映像を公開</title>
-<link>https://www.4gamer.net/games/865/G086590/20261216043/</link>
-<guid isPermaLink="false">113ab9fa18d2bc367ea6c1adb6130e60241a1ed72d08d326ac753aa5b6db4919</guid>
-<pubDate>Wed, 16 Dec 2026 10:24:51 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p></p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>「英傑大戦 古幻相剋の八象」，新バージョンVer.3.6.0の稼働を開始</title>
-<link>https://www.4gamer.net/games/574/G057428/20261216042/</link>
-<guid isPermaLink="false">9d70b6aa0a80b830000ac5ccdbb04eb8974bd0748f8613f2cdc9e2a390e29cdb</guid>
-<pubDate>Wed, 16 Dec 2026 10:21:01 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p></p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>「サカつくRTW」， “SKILL SELECTION SCOUT”を開催</title>
-<link>https://www.4gamer.net/games/402/G040221/20261216040/</link>
-<guid isPermaLink="false">049542dd2ba2281a86d0a6d1cc72c6bbe5dd2507d29539a300387b4cc87d0166</guid>
-<pubDate>Wed, 16 Dec 2026 10:20:37 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p></p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>「Honor of Kings」，アニメ「羅小黒戦記」とのコラボを開始</title>
-<link>https://www.4gamer.net/games/799/G079964/20261216041/</link>
-<guid isPermaLink="false">342ef0e06ad624f669df5adc9fb0ce057ea79d95a4be78b572e3b4f14dfac87c</guid>
-<pubDate>Wed, 16 Dec 2026 10:17:11 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p></p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>「REANIMAL」，追加ストーリー第2章“Red Flags”が配信開始。廃墟となったオフィスビルを探索し，新たな脅威から生き延びよう</title>
-<link>https://www.4gamer.net/games/830/G083028/20261216037/</link>
-<guid isPermaLink="false">fe660c37419e2514ad360e0774dec483b86f14abb12666d3fff28525cf34fc9a</guid>
-<pubDate>Wed, 16 Dec 2026 10:02:05 +0000</pubDate>
-<category>オリジナルドラマ</category>
-<description><![CDATA[<p><b>カテゴリー:</b> オリジナルドラマ</p><p>THQNordicは本日（2026年12月15日），「REANIMAL」の追加ストーリー第2章「RedFlags」の配信を開始した。本作は，「リトルナイトメア」シリーズの1作目と2作目を手掛けたTarsierStudiosのホラーアドベンチャーゲームだ。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>【2026年冬版】東京の注目ラッパー30選！今聴いておきたいHIPHOPアーティスト</title>
-<link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Gei05ZVZhQVJnakhkblZBZjRySTdjcDN3c0ZWY2doU2hrVUpsVUVlQ3l3UzlCc2lPV1dWUDlQMXQxaVowZjFVYmNiYU9mUld0RGFqOC1PRWhRQQ?oc=5</link>
-<guid isPermaLink="false">8c454f0c72af4140d5133cdad3978ef4620ade29698bd5a0cac1a5da7e25deab</guid>
-<pubDate>Wed, 16 Dec 2026 10:00:11 +0000</pubDate>
-<category>J-HipHop・音楽</category>
-<description><![CDATA[<p><b>カテゴリー:</b> J-HipHop・音楽</p><p>【2026年冬版】東京の注目ラッパー30選！今聴いておきたいHIPHOPアーティスト スラムフッドスター</p><p><b>ソース:</b> スラムフッドスター</p>]]></description>
-</item><item>
-<title>Insta360、好きな写真を持ち歩けるデジタルフォトカード。「充電は数カ月に1度」</title>
-<link>https://av.watch.impress.co.jp/docs/news/2165423.html</link>
-<guid isPermaLink="false">c0723eee1f2c43cf34ef074630611b4ef1f64161092d1e1f454c105641b727f7</guid>
-<pubDate>Wed, 16 Dec 2026 10:00:00 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>Insta360は、お気に入りの写真を身近な場所で楽しめる、携帯型のE-inkデジタルフォトカード兼デジタルフォトフレーム「Toast」を発売した。価格は13,400円。</p><p><b>ソース:</b> AV Watch</p>]]></description>
-</item><item>
-<title>猫又となって江戸の町で自由な暮らしを楽しむADV「コンソールアーカイブス 猫侍」，12月17日配信。150種類を超えるイベントを収録</title>
-<link>https://www.4gamer.net/games/067/G106775/20261216034/</link>
-<guid isPermaLink="false">3cc8c3852e954ba1ac0b07e66145110d805e1af8f1e25d688e04a602261a8532</guid>
-<pubDate>Wed, 16 Dec 2026 10:00:00 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>ハムスターは本日，「コンソールアーカイブス猫侍」を2026年12月17日に配信すると発表した。本作は，1999年にヒューマンが発売したアドベンチャーゲーム「猫侍」の復刻版だ。プレイヤーは剣客集団を離れた猫又となり，さまざまなキャラクターと交流しながら江戸での生活を楽しめる。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>車内エンタメがグレードアップ！ 動画も音楽も楽しめるAIボックスが便利すぎ</title>
-<link>https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xWkRPOUxjZlMwSHNWUlY1XzJJY1F1UHRUVkthc0NKU09ZTi1Pc0pwekF2WXRmdWd5VjM3VWVGU1BsZTZCYmpWVW9n?oc=5</link>
-<guid isPermaLink="false">3a168d8b6a68eb3a9826a4741b250fa33fc80479b4b5a2dbb84d8cd14a7d2dca</guid>
-<pubDate>Wed, 16 Dec 2026 10:00:00 +0000</pubDate>
-<category>QOL・生活改善</category>
-<description><![CDATA[<p><b>カテゴリー:</b> QOL・生活改善</p><p>車内エンタメがグレードアップ！ 動画も音楽も楽しめるAIボックスが便利すぎ ベストカーWeb</p><p><b>ソース:</b> ベストカーWeb</p>]]></description>
-</item><item>
-<title>AmazonでVポイントが利用可能に 三井住友カード決済なら最大1.6％還元</title>
-<link>https://www.itmedia.co.jp/mobile/articles/2612/16/news102.html</link>
-<guid isPermaLink="false">563725b9ba34357252f8900696ef310528d36c413d3796d59420a7ee33ddc0a8</guid>
-<pubDate>Wed, 16 Dec 2026 09:59:00 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>アマゾンジャパン、Vポイントマーケティング、三井住友カードは12月16日にAmazon.co.jpでVポイントサービスの提供を開始した。AmazonアカウントとV会員番号を連携すると1ポイント＝1円相当で利用できる。対象の三井住友カードやOliveフレキシブルペイの決済では通常のポイントに0.6％分が上乗せされる。</p><p><b>ソース:</b> ITmedia Mobile</p>]]></description>
-</item><item>
-<title>エヌビディア フアンCEOさらに多くの女性と関係の報道</title>
-<link>https://news.web.nhk/newsweb/na/nd-20261216de92657</link>
-<guid isPermaLink="false">7854cf174528a64b3aeee1c03e96d613fed969540d05a96faf1a268e9de86041</guid>
-<pubDate>Wed, 16 Dec 2026 09:52:00 +0000</pubDate>
-<category>国内重要ニュース</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 国内重要ニュース</p><p>アメリカの有力紙、「ニューヨーク・タイムズ」は、半導体大手「エヌビディア」のジェンスン・フアンCEOがこれまで明らかにしていた以外に複数の外国人女性と親密な関係にあったことを認めたと報じました。 連…</p><p><b>ソース:</b> NHK 国内</p>]]></description>
-</item><item>
-<title>岡山のインディーズレーベル「アンダードックレコーズ」、AIで楽曲制作</title>
-<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NQVdEVG5NQnN6eVlWUTA5TjRLRG93dlJMN09WMDJOWU4wRV8yN0tXdjBQWWFjQVpYeFJlWTVDeFBKd3B3RnNwNU9jWG9zZEpVZmQw?oc=5</link>
-<guid isPermaLink="false">cbeaf5b7bb1691550713a723b89781e0f614c1e9507347b131eda5bf8ddfeb3e</guid>
-<pubDate>Wed, 16 Dec 2026 09:48:59 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>岡山のインディーズレーベル「アンダードックレコーズ」、AIで楽曲制作 岡山経済新聞</p><p><b>ソース:</b> 岡山経済新聞</p>]]></description>
-</item><item>
-<title>横スクロールのゾンビサバイバル「イントゥ・ザ・デッド：ダーケスト・デイズ」，Switch2/PS5版の発売日が2027年3月12日に決定</title>
-<link>https://www.4gamer.net/games/034/G103463/20261216035/</link>
-<guid isPermaLink="false">99a8b8322efce0025a127f4ab5212b5ebac8ce848ee24e1d4441461bcf1b2f65</guid>
-<pubDate>Wed, 16 Dec 2026 09:47:50 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>スパイク・チュンソフトは本日，「イントゥ・ザ・デッド：ダーケスト・デイズ」（Switch2/PS5）の発売日が2027年3月12日に決定したと発表した。本作は，ゾンビであふれかえった街からの脱出を目指す，横スクロールのサバイバルゲームだ。プレイヤーは，街に取り残された生存者たちを操作する。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>1bit量子化版DeepSeek-V4.1-Flash-1214は64GBメモリで動作</title>
-<link>https://pc.watch.impress.co.jp/docs/news/2165435.html</link>
-<guid isPermaLink="false">7ba01494687ed63cb2f703e532efb87a5ecb99eccfa860c6fe0a1f1aba4230d7</guid>
-<pubDate>Wed, 16 Dec 2026 09:46:17 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>64GBメモリのマシンでも実行できる「DeepSeek-V4.1-Flash-1214」の量子化モデルが登場した。Unslothが12月15日に公開したオープンウェイト(モデルの重み)のモデルで、メモリとストレージの併用によりメモリ使用量を抑えている。GGUF版モデルはHugging Faceから入手できる。ライセンスはMITライセンスで、無償で利用でき、商用利用も可能となっている。</p><p><b>ソース:</b> PC Watch</p>]]></description>
-</item><item>
-<title>Y!mobile、認定中古「iPhone 13（128GB）」がMNPで1万4800円に【スマホお得情報】</title>
-<link>https://www.itmedia.co.jp/mobile/articles/2612/16/news099.html</link>
-<guid isPermaLink="false">a5cbd4c7969289cc1c316a75942648eac5ce07a321416f61f5800958eb6e2dfd</guid>
-<pubDate>Wed, 16 Dec 2026 09:44:00 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>ソフトバンクは、Y!mobileオンラインストアでソフトバンク認定中古品「iPhone 13（128GB）」を安価に販売中。MNPかつ「シンプル3 M／L」で契約すると通常3万6720円のところ1万4800円になる。</p><p><b>ソース:</b> ITmedia Mobile</p>]]></description>
-</item><item>
-<title>アン・ボヒョン、『神の宝珠』で新境地「血と汗と涙、さらには鼻水まで流すほど全力」 イ・ソンミン&amp;スヒョンも語る作品の魅力</title>
-<link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XVFNybTIwU3ItWmVseUd2VEZDcm56a3NUMWp0M1dxZnN4bHVrRG1uLWowNzAtMHJfSmJNbWludXhNVEhuQTVyT3dkSDBTZlhKaGtHOEpMQ0doTms?oc=5</link>
-<guid isPermaLink="false">2598511d2f2a7d1eaca162cda5a4995a94a9e7feace8dc28375e38bfdede4590</guid>
-<pubDate>Wed, 16 Dec 2026 09:20:40 +0000</pubDate>
-<category>オリジナルドラマ</category>
-<description><![CDATA[<p><b>カテゴリー:</b> オリジナルドラマ</p><p>アン・ボヒョン、『神の宝珠』で新境地「血と汗と涙、さらには鼻水まで流すほど全力」 イ・ソンミン&amp;スヒョンも語る作品の魅力 オリコンニュース</p><p><b>ソース:</b> オリコンニュース</p>]]></description>
-</item><item>
-<title>令和8年度第2回浜松市文化財保護審議会</title>
-<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXA4VTJUNHZRTHMwbzRHOFo4UUdlc2plaEo0QnJvT1Q1cVZ3R3JvTUxfVHQxTlU0R3VjRTFLTVFvTHRPSnNmdFdpUWtjbDNrcVhXS3haYjBNSThlbGx6VzUxZmo4OFRwMm1lelJsOXpCcmh5OEU4YzVzSjRvRUYwZXQ1ZWZOQ1hH?oc=5</link>
-<guid isPermaLink="false">31d89fbbedf06063361dc01c832a8378ee06bfcb3951be96202640217a57e2ad</guid>
-<pubDate>Wed, 16 Dec 2026 09:18:38 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>令和8年度第2回浜松市文化財保護審議会 浜松市公式ホームページ</p><p><b>ソース:</b> 浜松市公式ホームページ</p>]]></description>
-</item><item>
-<title>路頭に迷わないように，東欧出身の少女はアイドルとしての成功を目指す。アイドル文化の裏側や歪んだ人間関係を描くサイコホラー「エヴィ・アルバ」発表，アナウンストレイラーを公開</title>
-<link>https://www.4gamer.net/games/067/G106782/20261216033/</link>
-<guid isPermaLink="false">b4f0e94d6dc08524ed5e6f848a8d524668ade708523b1f48d3ccd100676d5ed1</guid>
-<pubDate>Wed, 16 Dec 2026 09:17:50 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>カナダの個人開発者DenisMorozov氏は本日，PC向けサイコホラー「エヴィ・アルバ」を発表した。日本へ逃れてきた東欧出身の少女が，生計を立てるためにアイドルとしての成功を目指す。2027年5月13日に発売予定だ。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>陸自「私的訓練」１７日国会質疑</title>
-<link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qZlVCM21Wb244cm1TdXdQYUl5QWNObjM2clJ0UkptTnRBWUl5d2dJUXk5NFZXa1A5T1dnWlZzZEgycDI0VkJVSHNvLXFNRlpTbU1hN25vZw?oc=5</link>
-<guid isPermaLink="false">1c464651e03e9ebf4254d5516caa23417e11456cae32e98624868df69be7784e</guid>
-<pubDate>Wed, 16 Dec 2026 09:04:51 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>陸自「私的訓練」１７日国会質疑 浜松経済新聞</p><p><b>ソース:</b> 浜松経済新聞</p>]]></description>
-</item><item>
-<title>小沢氏に近い立民参院議員5人が離党届提出 新党設立へ調整</title>
-<link>https://news.web.nhk/newsweb/na/nd-20261216de92610</link>
-<guid isPermaLink="false">3c1164e3628fc7cdb34f5b4aa446cb49ab4e6f5a5dbb0b3eacbc3003646174ce</guid>
-<pubDate>Wed, 16 Dec 2026 09:01:00 +0000</pubDate>
-<category>国内重要ニュース</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 国内重要ニュース</p><p>立憲民主党の羽田次郎氏ら党所属の参議院議員5人が16日、離党届を提出しました。羽田氏らは小沢一郎元衆議院議員に近く、新党を設立する方向で調整を進めることにしています。</p><p><b>ソース:</b> NHK 国内</p>]]></description>
-</item><item>
-<title>タイヤ型の自機を操り，敵が待ち受けるコースを突破せよ。「アーケードアーカイブス2 ラジカルラジアル」，12月17日に配信</title>
-<link>https://www.4gamer.net/games/067/G106771/20261216031/</link>
-<guid isPermaLink="false">abe961770ae68b888ff63de7920dcdcce8cc6c439e93ac27829dc2a43aaadcc8</guid>
-<pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>ハムスターは本日，「アーケードアーカイブス2ラジカルラジアル」を2026年12月17日に配信すると発表した。「ラジカルラジアル」は，1983年にニチブツが発売したアクションシューティングゲームだ。タイヤ型の自機を操り，敵が待ち受けるコースを突破していく。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>出力トークンは0円！判定特化AI「Gemini Decision 2」登場</title>
-<link>https://pc.watch.impress.co.jp/docs/news/2165421.html</link>
-<guid isPermaLink="false">21a1c6b13b3cef9c17306a63d79365156fe151211f05f301527d25302c8d11f2</guid>
-<pubDate>Wed, 16 Dec 2026 08:54:12 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Googleは15日、意思決定に特化したAIモデル「Gemini Decision 2」の提供を開始した。Google AI StudioのGemini Decisions APIや、Google Cloudの「Gemini for business」のパブリックプレビューで利用できる。料金は入力100万トークンあたり0.10ドル(約16円、1ドル=約162円換算)、出力トークンは無料。</p><p><b>ソース:</b> PC Watch</p>]]></description>
-</item><item>
-<title>「目標は完熟したものを」浜松で4月からパパイヤを栽培 今年は青パパイヤを収穫</title>
-<link>https://news.google.com/rss/articles/CBMiY0FVX3lxTFB4dnBvS3llUFFKNkVTYVNwbXJsUzZsVndyQ0pCejdkbmdlSGQxS1FrZXJUbmtpRjMyRUo4R0IzWXFjNUk4c2dyc08tZGE2NXJpUVRfeUR2V3hhWWNyd0h6a3ItTQ?oc=5</link>
-<guid isPermaLink="false">412cb2e28ad637ce4b5c6c46eaabbd9d466ceb42ef3a42929be1cec06983e2fa</guid>
-<pubDate>Wed, 16 Dec 2026 08:50:00 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>「目標は完熟したものを」浜松で4月からパパイヤを栽培 今年は青パパイヤを収穫 テレビ静岡</p><p><b>ソース:</b> テレビ静岡</p>]]></description>
-</item><item>
-<title>楽天モバイル、SIM再発行の本人確認方法をワンタイムパスワードから本人確認書類に変更</title>
-<link>https://www.itmedia.co.jp/mobile/articles/2612/16/news097.html</link>
-<guid isPermaLink="false">126955c30d78f9731fa5e50cc4943201c9faf376d96bd5be5dd8b361bb6ede34</guid>
-<pubDate>Wed, 16 Dec 2026 08:42:00 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>楽天モバイルは12月16日以降順次、SIM再発行の申し込みにおける本人確認方法をワンタイムパスワードから本人確認書類へ変更する。対象はSIMカードやeSIMの再発行手続き全般となる。日本国籍のユーザーはマイナンバーカードや運転免許証をICチップ読み取りで認証する必要がある。</p><p><b>ソース:</b> ITmedia Mobile</p>]]></description>
-</item><item>
-<title>＜画像17 / 20＞一度は拝みたい名品が京都国立博物館に集結！特別展「皇室の名宝」に潜入</title>
-<link>https://news.google.com/rss/articles/CBMif0FVX3lxTFA0d2ZKRXhPeEF3Ty1WTWhfdy1tT3RyLUgzX1JNWnZkOVJQbkc5VzFQRWtrYXlqLTJmTlo1ZFQ2UmJ1S3hUNmFLcVRvcFRSNVdhTmR1bTlBV3Z1Q0dra2xTbEVfUndjZXB6MTdza1dNLXdOT3pDT2RlRTZHYTUweU0?oc=5</link>
-<guid isPermaLink="false">cc967ce6a8d9bf947f7b63d3564d58b059cf97083ab830423144699db1448a21</guid>
-<pubDate>Wed, 16 Dec 2026 08:32:52 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>＜画像17 / 20＞一度は拝みたい名品が京都国立博物館に集結！特別展「皇室の名宝」に潜入 ウォーカープラス</p><p><b>ソース:</b> ウォーカープラス</p>]]></description>
-</item><item>
-<title>エージェンティックAIの普及でCPU需要が急増。Intelが語る2026年のCPUとGPUの役割分担</title>
-<link>https://www.4gamer.net/games/067/G106784/20261216032/</link>
-<guid isPermaLink="false">ccb1a86ab94f64a13835da1c1259966240e5e43fe53f377f2b3e032fefae71c8</guid>
-<pubDate>Wed, 16 Dec 2026 08:19:31 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>2026年12月16日，Intelは，報道関係者向けの事業説明会を開催した。説明会では，同社の2026年を振り返るとともに，AIの進化に伴う市場環境の変化や，2027年に向けた製品展開などを説明した。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>ヨハネやユダが食べたのは…うなぎ！？ 19日、浜松市で「最後の晩餐」テーマに講演会</title>
-<link>https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5T0dqdzMwdmh0d01ndmNpb2dQdU14SUs1OWduRTlQTlc1TktpUWxtYXRvZ2daaE53MHNUWGJRVE84Q091TUNpeWlnTQ?oc=5</link>
-<guid isPermaLink="false">60b17aab00969384c6ee157a8303cd19725e1b0b7b39c48d8a908c1bd64f9e90</guid>
-<pubDate>Wed, 16 Dec 2026 08:15:54 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>ヨハネやユダが食べたのは…うなぎ！？ 19日、浜松市で「最後の晩餐」テーマに講演会 47NEWS</p><p><b>ソース:</b> 47NEWS</p>]]></description>
-</item><item>
-<title>1人が買えば4人まで一緒に遊べる。協力型パズルADV「You&#x27;re Nuts! - ユー・アー・ナッツ！」，配信開始</title>
-<link>https://www.4gamer.net/games/067/G106745/20261216030/</link>
-<guid isPermaLink="false">b271881c2c4e568ec5af49c6050739ddec4509d9bba3591f0852cbc5f338d710</guid>
-<pubDate>Wed, 16 Dec 2026 08:14:39 +0000</pubDate>
-<category>映画・動画配信</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 映画・動画配信</p><p>EPGamesは本日（2026年12月16日），新作タイトル「You&#x27;reNuts!-ユー・アー・ナッツ！」をリリースした。本作は，廃工場の奥深くにある出口を探し出すため，パズルでロックされた扉を開けながら進んでいく最大4人協力型のパズルアドベンチャーゲームだ。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>浜松・肴町に居酒屋「地魚と焼鳥 和心」 異色の若手2人が共同経営</title>
-<link>https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yQnZqSnVCT1BRSHJ3bnJaOHI2V1Z4STRtV1lYUmdJNHFnSVJlbDB0b2JBN1JMemVocnN6UUNtb3U4OWhiZWRsaVlHamRWRkZaS3ZHZHZn?oc=5</link>
-<guid isPermaLink="false">79476d6b103b31b59fe6ca481f8ecbf919a71b47eb8ed8698d3854525eb6808f</guid>
-<pubDate>Wed, 16 Dec 2026 08:06:22 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>浜松・肴町に居酒屋「地魚と焼鳥 和心」 異色の若手2人が共同経営 浜松経済新聞</p><p><b>ソース:</b> 浜松経済新聞</p>]]></description>
-</item><item>
-<title>「地魚と焼鳥 和心」店舗外観</title>
-<link>https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmQlJ6MFVSXzJVWm1NZ2xPNm43V25UR2Iwc2ZDTXZPRzZ0WUJPR0c5UVBRU0RxVmRQc0RoT2dRR0RZUGJKdlVRbXNSQXhUbUZHTk5vdnB5LTA?oc=5</link>
-<guid isPermaLink="false">ed940baeaad7d6847094d36185c78ad50b41aecf1cb9b782af6010d993e04aee</guid>
-<pubDate>Wed, 16 Dec 2026 08:06:22 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>「地魚と焼鳥 和心」店舗外観 浜松経済新聞</p><p><b>ソース:</b> 浜松経済新聞</p>]]></description>
-</item><item>
-<title>兵庫 明石 歩道のアーケード崩れる 巻き込まれた3人けが</title>
-<link>https://news.web.nhk/newsweb/na/nd-20261216de92441</link>
-<guid isPermaLink="false">1d14dfd7eea841c78b19c57ffc05f01d333d7d0ffff04debe4e1ff7397229973</guid>
-<pubDate>Wed, 16 Dec 2026 08:06:00 +0000</pubDate>
-<category>国内重要ニュース</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 国内重要ニュース</p><p>16日午後、兵庫県明石市で、歩道に設置されていたアーケードが崩れ、下にいた70代から90代の3人が巻き込まれました。 3人は病院に搬送され、警察によりますとこのうち1人は骨盤を折る大けがをしたという…</p><p><b>ソース:</b> NHK 国内</p>]]></description>
-</item><item>
-<title>旬の地魚を生かした「お造り」</title>
-<link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aNU1fVk5kbHkzRWY3T1lWMnluamVVdmJ0a0tyYXI1bGxBdEVNZGhTN0Jvc0VDZ2syeXowOFg0bmotUTNTUm9CUlVGSkM1dnU3YjBaY3dPQmE?oc=5</link>
-<guid isPermaLink="false">7b07b5a06d6729553187b82552f8a42f379195f07e7f25d73939bc365069cdf3</guid>
-<pubDate>Wed, 16 Dec 2026 08:05:26 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>旬の地魚を生かした「お造り」 浜松経済新聞</p><p><b>ソース:</b> 浜松経済新聞</p>]]></description>
-</item><item>
-<title>指輪をかざして決済できる「TaP RING」発売 au PAY プリペイドカードと連携、Pontaポイント還元も</title>
-<link>https://www.itmedia.co.jp/mobile/articles/2612/16/news094.html</link>
-<guid isPermaLink="false">98781ea788946800b5bb920a5994ee060fae3b8b73d04ca6046fb1283b00712e</guid>
-<pubDate>Wed, 16 Dec 2026 08:03:00 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>auフィナンシャルサービスは、決済リング「TaP RING」を販売開始。au PAY プリペイドカードと連携し、国内外のMastercardタッチ決済で支払いできる。チャージした残高の支払いに応じて200円ごとに1Pontaポイントがたまる。</p><p><b>ソース:</b> ITmedia Mobile</p>]]></description>
-</item><item>
-<title>さまざまな味が楽しめる「つくね5本盛り」</title>
-<link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VNTdNbFF1SVkzTHB3VmxCbkVLN0FIYkdHNFN4UXd3c09NQWtPNWlBUkNoSy01TGJUYVdKZ3VCdHU4MTJwOFdKWjdxNXNiQ3lxMjJjdnRZcTM?oc=5</link>
-<guid isPermaLink="false">441ce61d6d529f92320c35ab8d00b250ac97edce54880601259c4c1daca697bc</guid>
-<pubDate>Wed, 16 Dec 2026 08:01:56 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>さまざまな味が楽しめる「つくね5本盛り」 浜松経済新聞</p><p><b>ソース:</b> 浜松経済新聞</p>]]></description>
-</item><item>
-<title>ムクドリの舞い</title>
-<link>https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ncUR5NXBrcmNRZXlaZUZGdks3a3lOcmNoaHBjb1hrelZtUzNKUGszclk2aWpMZmljdU9TVVNtZ0V3bFNUdU5YRGk0SzBuZDVjTWh4a1hDYw?oc=5</link>
-<guid isPermaLink="false">a3933ad244a185a5609ae0fee4d34b43107297d573b9d2dc6394530bbd439210</guid>
-<pubDate>Wed, 16 Dec 2026 08:01:50 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>ムクドリの舞い 浜松経済新聞</p><p><b>ソース:</b> 浜松経済新聞</p>]]></description>
-</item><item>
-<title>＜画像1 / 3＞静岡県浜松市の自衛隊浜松基地で「エアフェスタ浜松2018」開催</title>
-<link>https://news.google.com/rss/articles/CBMiakFVX3lxTE05a3BSdldYRVNWdHVTMFJsV2dvTERETHVna1lzSGdIN3I5ME5mTmJvblpfTzVBVG0yVXFhc2szOThwUzdmZjR2UEE0SGt0OThKYTBJazRUZ3VBcVZsWVRQTmtEOF9QYThPYWc?oc=5</link>
-<guid isPermaLink="false">b1a7a5cb9cc9a6949e338a0af01fd50b68ad26e37f844fe3d1fa37db36d2163a</guid>
-<pubDate>Wed, 16 Dec 2026 08:00:17 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>＜画像1 / 3＞静岡県浜松市の自衛隊浜松基地で「エアフェスタ浜松2018」開催 ウォーカープラス</p><p><b>ソース:</b> ウォーカープラス</p>]]></description>
-</item><item>
-<title>山田マン、21年ぶりのソロアルバム『Good Vibes』から「Hardcore Hip Hop」MV公開</title>
-<link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE40X1hpelFLN3U5SDJmNlhFdTN5bWk2UnZVd0EtbVdiaThyamJua2dMQ211bVE5aXZ3ZzdDbnRtRmNRX29Tb1hWLVZaZzFRbWRuM19vbkdrX01UQQ?oc=5</link>
-<guid isPermaLink="false">c7e10cbdf4d900e2399f75456e186a3c54481ac4894e3cd531bf0b27bfa6a2fb</guid>
-<pubDate>Wed, 16 Dec 2026 08:00:14 +0000</pubDate>
-<category>J-HipHop・音楽</category>
-<description><![CDATA[<p><b>カテゴリー:</b> J-HipHop・音楽</p><p>山田マン、21年ぶりのソロアルバム『Good Vibes』から「Hardcore Hip Hop」MV公開 スラムフッドスター</p><p><b>ソース:</b> スラムフッドスター</p>]]></description>
-</item><item>
-<title>藤真拓哉氏がキャラクターデザインを手掛ける学園群像劇ADV「ディスディスディスカッション」，2027年1月28日に発売決定</title>
-<link>https://www.4gamer.net/games/047/G104774/20261215030/</link>
-<guid isPermaLink="false">50e85160da435328f05373ba6b22614f930ecc2477598dff748996e565bfbada</guid>
-<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>ブシロードとフロントウイングラボは本日，学園群像劇ADV「ディスディスディスカッション」を2027年1月28日に発売すると発表した。価格は3800円（税込）。本作がマスターアップを迎えたことや，エンディングテーマがやないも。さんの「青い風」に決定したことも明らかにされた。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>1994年にナムコが発売したレースゲーム「リッジレーサー2」，アケアカで12月17日に配信。アケアカ2版は最大4人プレイに対応</title>
-<link>https://www.4gamer.net/games/067/G106765/20261216027/</link>
-<guid isPermaLink="false">9d36744c0cabf3411e4aeddc245527f1413b78a74ac6d0dc2b1cb634e16eaaa6</guid>
-<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>ハムスターは本日，「アーケードアーカイブス2リッジレーサー2」と「アーケードアーカイブスリッジレーサー2」を2026年12月17日に配信すると発表した。1994年にナムコが発売したレースゲームで，前作から車の性能が向上し，夕暮れや夜の演出も追加された。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>「東京コミコン2026」レポート。10周年を迎えた会場では「スター・ウォーズ」が大人気。ゲーム関連ブースの出展も</title>
-<link>https://www.4gamer.net/games/991/G999110/20261216016/</link>
-<guid isPermaLink="false">1b0a58ddf4539ae1d470a88406a3ec9ef8144394b4ce81de49846f89a39ca1b8</guid>
-<pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-<category>映画・動画配信</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 映画・動画配信</p><p>「東京コミコン2026」が2026年12月11日から13日まで幕張メッセで開催された。10周年を迎えた今回，「スター・ウォーズ」をはじめとする映画や漫画，ゲーム関連の展示・出展で賑わった会場の模様をお届けする。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>CIO、Amazonで「今年最後のセール」。モバイルバッテリなど最大半額</title>
-<link>https://av.watch.impress.co.jp/docs/news/2165383.html</link>
-<guid isPermaLink="false">5b71306c3f4c3d6fa2cf8f087776d1fb85af2f56e078266d3d4d5fdc94f3010a</guid>
-<pubDate>Wed, 16 Dec 2026 07:56:37 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>CIOは「今年最後のセール」を謳うクリスマスSALEを、Amazonで2月19日23時59分まで開催している。期間中はスマートフォンやApple Watchのワイヤレス充電に対応したモバイルバッテリーなどを最大50% OFFで販売。またサブブランド「CIO Mate」製品も最大21% OFFのセールを行なっている。</p><p><b>ソース:</b> AV Watch</p>]]></description>
-</item><item>
-<title>AI時代のセキュリティと半導体ニーズに応え続けるインテル</title>
-<link>https://pc.watch.impress.co.jp/docs/news/2165378.html</link>
-<guid isPermaLink="false">3db67a98ac0fc2f23d63ea71287bc8e5f24e6c532ccc61bae112f36bbc905586</guid>
-<pubDate>Wed, 16 Dec 2026 07:49:54 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>「今年はAIで始まり、どうやらAIで終わりそうだ」――インテルの代表取締役社長の大野誠氏は12月16日、報道関係者向けのラウンドテーブルの冒頭で、2026年をこう振り返った。インテルは今年、日本での事業開始から50年の節目を迎えたが、実は米Intelは創業当初、メモリを手掛ける企業だった。それが日本の企業をきっかけにマイクロプロセッサを作る会社へと変貌を遂げ、今や多くの日本のサプライヤーに支えられている。そのため、今後の50年も、日本は重要かつ戦略的な拠点であり続けると述べ、…</p><p><b>ソース:</b> PC Watch</p>]]></description>
-</item><item>
-<title>手探りでも見つかる“定位置設計”のショルダーバッグ発売 視覚障がい者と共創、エレコムから</title>
-<link>https://www.itmedia.co.jp/mobile/articles/2612/16/news091.html</link>
-<guid isPermaLink="false">fbbae35d04fd9e06fd366971180a30552b8819e08d48a87ccaf0b3965b6a0ff8</guid>
-<pubDate>Wed, 16 Dec 2026 07:34:00 +0000</pubDate>
-<category>オリジナルドラマ</category>
-<description><![CDATA[<p><b>カテゴリー:</b> オリジナルドラマ</p><p>エレコムは、12月下旬から「MNL」シリーズのショルダーバッグ2製品を発売。視覚障がい者と共創し、手探りでも何があるかを迷わず見つけられる「定位置設計」を追求したという。価格は6180～6480円。</p><p><b>ソース:</b> ITmedia Mobile</p>]]></description>
-</item><item>
-<title>最大128GB、PALITがNVIDIA RTX Spark N1XミニPCを発表</title>
-<link>https://pc.watch.impress.co.jp/docs/news/2165369.html</link>
-<guid isPermaLink="false">b1b2efd5eb24e54426029875295c6520afbdc5073b76fb350d673f15a6f18036</guid>
-<pubDate>Wed, 16 Dec 2026 07:12:54 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>PALITは、NVIDIA RTX Spark N1Xスーパーチップを搭載した同社初のミニPCを発表した。今後展開予定のラインアップにおけるフラグシップモデルに位置付けられる。発売日や価格、ストレージ、インターフェイス、本体サイズ、重量などの詳細仕様は明らかにされていない。</p><p><b>ソース:</b> PC Watch</p>]]></description>
-</item><item>
-<title>NPO法人エティック、休眠預金活用事業として、平時の地域課題解決と有事の復旧・復興を担う地域の主体の育成に取り組む企業・団体の募集を開始。19日には静岡県浜松市で地域団体と企業によるイベントを開催</title>
-<link>https://news.google.com/rss/articles/CBMiV0FVX3lxTFBUUEJKcGRlVmNIeEdmblE5S3d1ZFVDWFpPTTMwMXQ0YThEOXZoTDVVN1cxeEtVWlo2MGRaSEt4S3N3cTNDZ3hXTlU5ckFDT3VzdWVYNlNmQQ?oc=5</link>
-<guid isPermaLink="false">437a5786217ad10003067ae9d920a50daa5c5538839cedd5e341751b67e3e988</guid>
-<pubDate>Wed, 16 Dec 2026 07:04:29 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>NPO法人エティック、休眠預金活用事業として、平時の地域課題解決と有事の復旧・復興を担う地域の主体の育成に取り組む企業・団体の募集を開始。19日には静岡県浜松市で地域団体と企業によるイベントを開催 浜松経済新聞</p><p><b>ソース:</b> 浜松経済新聞</p>]]></description>
-</item><item>
-<title>AmazonにてVポイントサービスの提供を開始</title>
-<link>https://news.google.com/rss/articles/CBMibEFVX3lxTE9HYnk5S3JWUlMzTUF2OHphcFNKNExFTHZJa1BlOUNwZTZ1dGg1SG1wdEp5WXRvalBUaS1KcndtV1JrNnlLa3k5QTJOdzQxaHhFOXlEeFBlQmtyWnpjS1BQVlE1R3dxUWlnTG0ycw?oc=5</link>
-<guid isPermaLink="false">c8bef50fcc902d11de64f0a1a7775e81eb5fa7b0436a7b60909b9904b83eea00</guid>
-<pubDate>Wed, 16 Dec 2026 06:59:58 +0000</pubDate>
-<category>映画・動画配信</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 映画・動画配信</p><p>AmazonにてVポイントサービスの提供を開始 About Amazon Japan</p><p><b>ソース:</b> About Amazon Japan</p>]]></description>
-</item><item>
-<title>「ストリートファイター6」×「名探偵プリキュア！」という異色のコラボ，開催告知トレイラーを公開。全4話のフルボイスストーリーを12月17日から順次配信</title>
-<link>https://www.4gamer.net/games/635/G063504/20261216026/</link>
-<guid isPermaLink="false">44276571c66433c2f3e0e847de185bbdbeef3e98ee2165b46122da79152d46f4</guid>
-<pubDate>Wed, 16 Dec 2026 06:59:44 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>カプコンは本日，「ストリートファイター6」とTVアニメ「名探偵プリキュア！」のコラボイベント開催告知トレイラーを公開した。12月17日から，全4話のフルボイスストーリーを約10日おきに1話ずつ配信する予定だ。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>ジュビロ・小川大貴さんがプレゼンター 聖隷浜松病院にXマス訪問、入院中の子に笑顔</title>
-<link>https://news.google.com/rss/articles/CBMiS0FVX3lxTE5zZWQwRTI2djBwaVZvTkxJUk1NOVlmLWRGSWZENXVRdTgzZ3RJTGF5UXY3dDlSdWRVTWJPQUR1cVpPX1gzUmw0YnhvYw?oc=5</link>
-<guid isPermaLink="false">8a3f93025a209cb1851807db97ce2d5c86d6a4a8647545e85d5bbb41cfa84cfe</guid>
-<pubDate>Wed, 16 Dec 2026 06:46:14 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>ジュビロ・小川大貴さんがプレゼンター 聖隷浜松病院にXマス訪問、入院中の子に笑顔 47NEWS</p><p><b>ソース:</b> 47NEWS</p>]]></description>
-</item><item>
-<title>「リズム天国」シリーズの楽曲6曲がサブスク解禁。「か〜もね！」の合いの手でおなじみのあの曲も</title>
-<link>https://www.4gamer.net/games/132/G013280/20261216023/</link>
-<guid isPermaLink="false">744c8dc8b5a374c5a7592ddcfda4081c83aab7c56463d0bb167fbfa11f1c23c3</guid>
-<pubDate>Wed, 16 Dec 2026 06:42:16 +0000</pubDate>
-<category>オリジナルドラマ</category>
-<description><![CDATA[<p><b>カテゴリー:</b> オリジナルドラマ</p><p>作曲家のつんく♂氏が代表取締役社長を務めるTNXは本日（2026年12月16日），創立20周年を記念したサブスク解禁企画の第3弾として，12月18日より計198曲のストリーミング配信を開始すると発表した。このうち，6曲は「リズム天国」シリーズの楽曲となっている。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>窓辺の小さな菓子工房でかわいいクッキー缶を作る。のんびり遊べるゲーム「Crumb ＆ Ribbon」，体験版をSteamで公開</title>
-<link>https://www.4gamer.net/games/067/G106756/20261216025/</link>
-<guid isPermaLink="false">ee712345eba86ef29c7e94c647e0100b76305dc0c62e65d33c2ca1a3cf5f753b</guid>
-<pubDate>Wed, 16 Dec 2026 06:39:07 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>PetiteFleurStudioは本日，PC用ソフト「Crumb＆Ribbon」の体験版をSteamで公開した。本作は，窓辺の小さな菓子工房で，かわいいクッキー缶を作る，のんびり遊べるゲームだ。正式版のリリース日は2027年1月13日。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>「EGGコンソール ウィンターセール 2026」が本日スタート。「夢幻の心臓III」「レイドック2 LAST ATTACK」など11作品が25％オフに</title>
-<link>https://www.4gamer.net/games/973/G097391/20261216024/</link>
-<guid isPermaLink="false">e363b3928f438223157ee281a434602a81e088e2798f43b6910303299db10f6a</guid>
-<pubDate>Wed, 16 Dec 2026 06:36:43 +0000</pubDate>
-<category>オリジナルドラマ</category>
-<description><![CDATA[<p><b>カテゴリー:</b> オリジナルドラマ</p><p>D4エンタープライズは本日，Switch向けレトロゲーム復刻シリーズ「EGGコンソール」のウィンターセールを開始した。2027年1月11日まで，「夢幻の心臓III」「ディープダンジョン魔洞戦記」「レイドック2LASTATTACK」など11作品を25％オフで購入できる。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>【インスタストーリーズ素材配布】手書きNEW文字＆吹き出し｜背景透過PNG素材13点セット｜ユユマル_イラストとSNS運用</title>
-<link>https://news.google.com/rss/articles/CBMiO0FVX3lxTFBkMzZNMnJ5QWdSRFp2bFpJbHVjd245b2tvQW9XYVRsS09qWW9KQTNKNGFBM0RYcHNob3hB?oc=5</link>
-<guid isPermaLink="false">e294f9bb8d786385bd59d0081610a1f91efa84ada3e29004658a10a4473345a0</guid>
-<pubDate>Wed, 16 Dec 2026 06:14:56 +0000</pubDate>
-<category>QOL・生活改善</category>
-<description><![CDATA[<p><b>カテゴリー:</b> QOL・生活改善</p><p>【インスタストーリーズ素材配布】手書きNEW文字＆吹き出し｜背景透過PNG素材13点セット｜ユユマル_イラストとSNS運用 Howl.Link</p><p><b>ソース:</b> Howl.Link</p>]]></description>
-</item><item>
-<title>Google、鼻歌から曲を作れる音楽生成モデル「Lyria 4」。部分編集も可能に</title>
-<link>https://pc.watch.impress.co.jp/docs/news/2165336.html</link>
-<guid isPermaLink="false">4dfcf52c3106b6bc0790ebf0b6853a3741e1b4e725978d06b4dc4d316cbe318a</guid>
-<pubDate>Wed, 16 Dec 2026 06:14:41 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Google DeepMindは12月15日、音楽生成モデル「Lyria 4」を発表した。Google Flow Music、Gemini API、Google AI Studioに順次提供中。対象のGoogle AI Ultra加入者向けGeminiアプリでも利用できるが、編集機能は後日対応予定となっている。</p><p><b>ソース:</b> PC Watch</p>]]></description>
-</item><item>
-<title>伝統の染色美を実感</title>
-<link>https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyTkZzVjNYVS1pNUNaM01jMGNjWVUtbDROandxZXZINTcwTy1ycndXRUZmOV85MTA0MU9rd2FITlpVMkhyLWZjcFpHNWxRdmpPOXFieENrOA?oc=5</link>
-<guid isPermaLink="false">b1909ff93cf4b930630eadd8cc832a5b2b96eedfdd4c9d52543872451fd7dfb4</guid>
-<pubDate>Wed, 16 Dec 2026 06:06:22 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>伝統の染色美を実感 浜松経済新聞</p><p><b>ソース:</b> 浜松経済新聞</p>]]></description>
-</item><item>
-<title>「VIVANT」第2シーズンがU-NEXTサービス開始以来最多の視聴者数に</title>
-<link>https://av.watch.impress.co.jp/docs/news/2165326.html</link>
-<guid isPermaLink="false">e973063fce6c024ca9e167a14a105355f4b7a1c36b82eefa07fcd9c59cfd9096</guid>
-<pubDate>Wed, 16 Dec 2026 06:04:50 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>U-NEXTは12月16日、「2026年 U-NEXT年間人気作品ランキング」を発表。TBS日曜劇場「VIVANT」第2シーズンが、2007年のサービス開始以来、国内外すべての映像作品の中で最多となる視聴者数を記録した。</p><p><b>ソース:</b> AV Watch</p>]]></description>
-</item><item>
-<title>新UIに合わせて。Android「Android Auto」テーマ設定新設</title>
-<link>https://news.google.com/rss/articles/CBMid0FVX3lxTE5xREU1aDBSWW9Gc0lDTmQ3MGhBWm55ZXpqXzRieHh1ZFJ5cDhFNFQ1S00wN3o2cU5yaWx0WjBGaEx4ZEZwYnJKN0UtZHJVbUluLWtOTXF0d1FYUkJEMjRxMXdDMWpYN3dkN2I4dXNqbG1EdFhIZWQw?oc=5</link>
-<guid isPermaLink="false">415df7682fa732481f3c2fc25076cba253264ea8125ff4a9ab86e3daf54a7d2f</guid>
-<pubDate>Wed, 16 Dec 2026 06:01:03 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>新UIに合わせて。Android「Android Auto」テーマ設定新設 Jetstream</p><p><b>ソース:</b> Jetstream</p>]]></description>
-</item><item>
-<title>ハンマーやドリルで壁を破壊し，謎の空間からの脱出を目指す「壁を壊すゲーム」，体験版をSteamで配信開始</title>
-<link>https://www.4gamer.net/games/067/G106752/20261216021/</link>
-<guid isPermaLink="false">66b5095122e5e06be8bcb33f1fea62cd29c1965ddde65165aead87b3b62f3195</guid>
-<pubDate>Wed, 16 Dec 2026 05:53:29 +0000</pubDate>
-<category>映画・動画配信</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 映画・動画配信</p><p>PoldenPublishingは本日，EVLLGamesが開発する「壁を壊すゲーム」の体験版をSteamで配信開始した。扉のない部屋に閉じ込められたプレイヤーが，壁の破壊と道具の強化を繰り返しながら，謎の空間からの脱出を目指すインクリメンタルゲームだ。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>「Garry&#x27;s Mod」後継作のサンドボックスゲーム「s&amp;box」が無料化。Steamワークショップ対応でより遊びやすく</title>
-<link>https://www.4gamer.net/games/062/G106239/20261216020/</link>
-<guid isPermaLink="false">636002c08e730a2087e9135d8e8ea6e55dc57f5aa496600605fc13f6f2611712</guid>
-<pubDate>Wed, 16 Dec 2026 05:45:53 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>FacepunchStudiosは本日（2026年12月16日），Steamで配信中の「s&amp;box」を無料化した。本作は，「Garry&#x27;sMod」を生んだGarryNewman氏が手掛けるサンドボックスゲームだ。無料化に合わせて大型アップデートも実施されており，多数の新要素が追加されている。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>3万円台で筆圧1万6千段階の液タブ、HUION「Kamvas 12(Gen 3)」</title>
-<link>https://pc.watch.impress.co.jp/docs/news/2165318.html</link>
-<guid isPermaLink="false">951bf938a163bc64cb94642a7838262456cd867720518cb73e53642f151cef66</guid>
-<pubDate>Wed, 16 Dec 2026 05:41:07 +0000</pubDate>
-<category>オリジナルドラマ</category>
-<description><![CDATA[<p><b>カテゴリー:</b> オリジナルドラマ</p><p>HUIONは12月15日、Kamvasシリーズ第3世代モデルとなる12.2型液晶ペンタブレット「Kamvas 12(Gen 3)」を発表した。公式ストアでの価格はスタンドなしが3万4,980円(10%オフ適用時3万1,482円)、スタンド付きが3万6,980円(同3万3,282円)。</p><p><b>ソース:</b> PC Watch</p>]]></description>
-</item><item>
-<title>ANYCOLORの新プロジェクト「SHICS」に所属する4人組バーチャルボーイズグループ「SKI:PHIX（スキフィックス）」がデビュー</title>
-<link>https://www.4gamer.net/games/067/G106744/20261216014/</link>
-<guid isPermaLink="false">b7d555cc11000efcda97ee447af8d02efbd7055979263f1370bed999fd06762d</guid>
-<pubDate>Wed, 16 Dec 2026 05:33:47 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>ANYCOLORの新プロジェクト「SHICS」より，4人組バーチャルボーイズグループ「SKI:PHIX（スキフィックス）」が2026年12月15日にデビューした。1stシングル「EverlightChaser」は2027年4月21日に発売予定だ。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>2026年PC Watch年末座談会を12月21日20時より生配信！</title>
-<link>https://pc.watch.impress.co.jp/docs/news/2165310.html</link>
-<guid isPermaLink="false">3af8a17c445c411091e70d8a7bf11256630967d9cc6bf217a3aba9df4e0ceb68</guid>
-<pubDate>Wed, 16 Dec 2026 05:28:59 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>今年(2026年)もPC Watch年末座談会を生配信いたします。日時は12月21日20時より。出演はライターの笠原一輝氏のほか、PC Watch編集長若杉、PC Watchデスク劉、AKIBA PC Hotline!デスク久保の4名です。</p><p><b>ソース:</b> PC Watch</p>]]></description>
-</item><item>
-<title>ものまねタレントのコロッケさんが初ゲーム実況。「カプコンTV!!特別編」で「バイオハザード RE:2」などに挑む</title>
-<link>https://www.4gamer.net/games/040/G104094/20261216017/</link>
-<guid isPermaLink="false">e943c2ad6566f55ff6acfa578bfe306c4193327eaa9d11ea81608a41b8a943bd</guid>
-<pubDate>Wed, 16 Dec 2026 05:28:16 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>カプコンは，同社の公式番組「カプコンTV!!特別編」を本日（2026年12月16日）20:00にプレミア公開する。番組では，ものまねタレントのコロッケさんが初めてのゲーム実況に挑む。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>麦わらの一味と海上レストランを経営する「ONE PIECE 海のごちそうレストラン」，PC / Switch2 / Switch版が初セールで20％オフ</title>
-<link>https://www.4gamer.net/games/015/G101562/20261216018/</link>
-<guid isPermaLink="false">a19e2a9ffe9c0cd37bda2bca35713c2b1ab920a4bf258d56737d49a7369c751e</guid>
-<pubDate>Wed, 16 Dec 2026 05:26:10 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>バンダイナムコエンターテインメントは，経営シミュレーションゲーム「ONEPIECE海のごちそうレストラン」のPC/Switch2/Switch向けダウンロード版の初セールを開始した。麦わらの一味とともに海上レストランを経営する本作を，20％オフで購入できる。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>【藤井道人監督『汝、星のごとく』】広瀬すずさん、松村北斗さんが共演。そして、静岡県人がもう一人</title>
-<link>https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LTFQxUzJBS01kd3k5aUNGdE92Tnk2NVFiWmFFY3VLbm8xajQzSllSeFhVWnhsOXFLRGhTUXdSYkJrOGloenZxYVg0V21MbWFmTkpQeVNTbE5IQnctZW9B?oc=5</link>
-<guid isPermaLink="false">ae06e14553924cef03c61befd3483aecfefe2972f280e032c9a311c6682139f9</guid>
-<pubDate>Wed, 16 Dec 2026 05:02:00 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>【藤井道人監督『汝、星のごとく』】広瀬すずさん、松村北斗さんが共演。そして、静岡県人がもう一人 アットエス</p><p><b>ソース:</b> アットエス</p>]]></description>
-</item><item>
-<title>古いBluetoothイヤホンの音質が大幅に向上するかも！ Android 18にうれしい改良</title>
-<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oVkw5TkhsbXUtYUNJMXNvUmpacXZCRDdNUGNOTlczanhRQkVkZEZFUExXLWp6U0paSFUzOVJDbjR3andwSG5tTDhaMEZHbWlOR3JGeWVkVmJMWjM0OTFrSkhJVGlXaTg?oc=5</link>
-<guid isPermaLink="false">67b23e423165ef3cd0823c8a9d2496f8b2b91194dcf36028d3313ad61212ce8f</guid>
-<pubDate>Wed, 16 Dec 2026 05:01:42 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>古いBluetoothイヤホンの音質が大幅に向上するかも！ Android 18にうれしい改良 Samsung Magazine</p><p><b>ソース:</b> Samsung Magazine</p>]]></description>
-</item><item>
-<title>電源タップや電源ケーブル、仮想アースを集めた入門キット。季刊・オーディオアクセサリー誌×光城精工コラボ</title>
-<link>https://av.watch.impress.co.jp/docs/news/2165267.html</link>
-<guid isPermaLink="false">6059295c2026f5f0959271573783c2c02e2523c257a18660f2333e488c77fa99</guid>
-<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>音元出版は、ピュアオーディオの専門誌「季刊・オーディオアクセサリー」創刊50周年を記念し、クリーン電源・電源タップ・仮想アースなどを展開する光城精工と特別コラボ。オーディオの電源環境を改善する入門キット「KOJO TECHNOLOGYジョンがる入門セット」を2027年1月15日に発売する。価格は50,050円。限定100セットの先行発売。</p><p><b>ソース:</b> AV Watch</p>]]></description>
-</item><item>
-<title>DJ HAZIME、PUSHIMとWILYWNKAを迎えた新曲「Be Alright (feat. PUSHIM &amp; WILYWNKA)」をリリース ＆ MVも公開。</title>
-<link>https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BMVZfVkR3blVWaTh2MHp0aVk5ZWtWN2JwT2JLeUVFMDFtYjhmaHJ4c2JLQzJvdHZBYTVfYi1CSS14Ylh0REdMSVoxRGtQQlNlRk1HZg?oc=5</link>
-<guid isPermaLink="false">2752ae90da4995c628e6eaa21df646f5376577f2a8e43bd3aee3796378d6be54</guid>
-<pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
-<category>J-HipHop・音楽</category>
-<description><![CDATA[<p><b>カテゴリー:</b> J-HipHop・音楽</p><p>DJ HAZIME、PUSHIMとWILYWNKAを迎えた新曲「Be Alright (feat. PUSHIM &amp; WILYWNKA)」をリリース ＆ MVも公開。 ABEMA TIMES</p><p><b>ソース:</b> ABEMA TIMES</p>]]></description>
-</item><item>
-<title>敵にも味方にもなり得る3人の主要キャラクター。ケン・レヴィン氏の新作FPS「Judas」の最新トレイラーを開発者が解説</title>
-<link>https://www.4gamer.net/games/673/G067381/20261216015/</link>
-<guid isPermaLink="false">66b77d22193347f065fd02347168d3817422b386cf400d5f83737556f30e946e</guid>
-<pubDate>Wed, 16 Dec 2026 04:33:10 +0000</pubDate>
-<category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>GhostStoryGamesは，2027年発売予定の新作FPS「Judas」の開発ログ第3弾を公開した。最新トレイラーをもとに，プレイヤーの行動によって3人の主要キャラクターが敵にも味方にもなり，戦闘や物語を左右する「VillainySystem」を解説している。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>「ペルソナ4 リバイバル」，稲羽市で出会う4人と1匹のキャラクターを紹介。主人公たちが衣装を替えて戦う映像の第1弾も公開</title>
-<link>https://www.4gamer.net/games/918/G091829/20261216013/</link>
-<guid isPermaLink="false">96578e66bf5f535913898dbb4c03deceba11ce1048941855ceae0184c1d11a02</guid>
-<pubDate>Wed, 16 Dec 2026 04:26:51 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>アトラスは本日，「ペルソナ4リバイバル」（PC/PS5/XBOXSeriesX|S/Switch2）の第7弾となる新情報を公開した。今回は，稲羽市で主人公が出会う4人と1匹のキャラクターに加え，「クエスト」と「コスチューム」が紹介されている。主人公たちが衣装を替えて戦う映像の第1弾も公開された。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>Galaxyのスマホやウォッチの購入でアクセサリーをプレゼント サムスンが「Holidayキャンペーン」</title>
-<link>https://www.itmedia.co.jp/mobile/articles/2612/16/news083.html</link>
-<guid isPermaLink="false">e807ebb45099835b0e6bf00cde7965f740fd4562f23ad702035a7c2e1b9b8f65</guid>
-<pubDate>Wed, 16 Dec 2026 04:23:00 +0000</pubDate>
-<category>ガジェット</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ガジェット</p><p>サムスン電子は、2027年1月7日まで「Samsungオンラインショップ Holidayキャンペーン」を開催。「Galaxy Z Fold8 Ultra」など対象製品を購入すると専用ケースなどのアクセサリーをプレゼントする。</p><p><b>ソース:</b> ITmedia Mobile</p>]]></description>
-</item><item>
-<title>モンスター料理を振る舞うアクションRPG「Monster Cuisine：狩って、捌いて、いただきます。」，第2回プレイテストを実施</title>
-<link>https://www.4gamer.net/games/040/G104048/20261216011/</link>
-<guid isPermaLink="false">a60816b4ff248f3d78efd417e54ec69b63adcbf843a2e09960ab08eb6605109a</guid>
-<pubDate>Wed, 16 Dec 2026 04:20:01 +0000</pubDate>
-<category>ゲーム</category>
-<description><![CDATA[<p><b>カテゴリー:</b> ゲーム</p><p>TeamMachiavelliは，日本語対応のPCゲーム「MonsterCuisine：狩って、捌いて、いただきます。」の第2回プレイテストを本日から実施する。本作は，伝説のモンスターを狩り，手に入れた素材で料理して，ファンタジー酒場で客に提供するアクションRPGだ。</p><p><b>ソース:</b> 4Gamer</p>]]></description>
-</item><item>
-<title>12月に入り静岡県西部の3市に市長かたる不審メールが企業に届く 各市は警察に相談するとともに企業や市民に注意呼びかけ（静岡）</title>
-<link>https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XWGFESTB6TVdqVWxpU3ltWHN3NlNLd2Q2YTMxTlAwNXh6WlRyOFlnSzQ3Z2VJNHlZcnJwaG5BdDVUS2dkcWNwSHFaNA?oc=5</link>
-<guid isPermaLink="false">52e15e43d154f4d78fb0049c309aebc3137d5178b04e9453b8581566bc313490</guid>
-<pubDate>Wed, 16 Dec 2026 04:19:31 +0000</pubDate>
-<category>浜松市・静岡県西部</category>
-<description><![CDATA[<p><b>カテゴリー:</b> 浜松市・静岡県西部</p><p>12月に入り静岡県西部の3市に市長かたる不審メールが企業に届く 各市は警察に相談するとともに企業や市民に注意呼びかけ（静岡） TVer</p><p><b>ソース:</b> TVer</p>]]></description>
 </item>
 </channel></rss>
