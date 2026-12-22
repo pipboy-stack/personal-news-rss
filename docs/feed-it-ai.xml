@@ -4,251 +4,342 @@
 <link>https://example.invalid/</link>
 <description>個人用ニュースフィード</description>
 <language>ja</language>
-<lastBuildDate>Mon, 21 Dec 2026 18:30:28 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 03:28:15 +0000</lastBuildDate>
 <item>
-<title>Anthropic、Claudeの憲章に複数エージェントの監督ルールを追加</title>
-<link>https://news.google.com/rss/articles/CBMilgFBVV95cUxORllQd195Vng5eldRSFZtNlZ5Uzdmd3lqZTRDbzRFWE1UV0x3MzU0MUdBdG9TbUFoZnFmekJEeDFQakNhQU9wOVkwR3NRZENhUzNLMks4aVcxU0QzOEpyZUpDb1doRDZ0N2IyemxPb2Rlc2Rnc3V0T092aFRLNFFNdGJBUlpQZEMtYTNOMVdnQ0ZlNzRCN2c?oc=5</link>
-<guid isPermaLink="false">7b0c65920fa8cb37ed6453252088401388613d7313ee5abe98ca40aa5333b48c</guid>
-<pubDate>Mon, 21 Dec 2026 18:16:03 +0000</pubDate>
+<title>Anthropic、Claude Opus 5.6とSonnet 5.6を提供開始 API単価は据え置き</title>
+<link>https://news.google.com/rss/articles/CBMiakFVX3lxTE5pTHI2Nk9hZHlyazJ1QWd0Qmc3NlVsODF6RGVTVmVuWXYwaFdKMV9HNVRzel9GcDVyZlFTTVdtbHFLd09HT1dpMzdWSmJ5MWJqbE9ZcHh1eU5GQlh1eElHZ3R3dHIwR051Q3c?oc=5</link>
+<guid isPermaLink="false">c14055b9c783883c60b67811bad33becf9b7bea9007b26c543de74af8c99a97a</guid>
+<pubDate>Tue, 22 Dec 2026 03:19:04 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Anthropic、Claudeの憲章に複数エージェントの監督ルールを追加 Unite.AI</p><p><b>ソース:</b> Unite.AI</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Anthropic、Claude Opus 5.6とSonnet 5.6を提供開始 API単価は据え置き NOVAIST</p><p><b>ソース:</b> NOVAIST</p>]]></description>
 </item><item>
-<title>Ling-3.2-flash 対 Gemini 3.8 Flash：1月1日から価格が2倍に</title>
-<link>https://news.google.com/rss/articles/CBMid0FVX3lxTFByLWtGT3laOTVqc2RQaXFpZ3JXaFBGaVU2T0x6V0RnZnVlTjVSY1BMZFYycWJXdldWWUh1SnZHNXN3emctU1BRalVoNXJ6TDN2ODJxandJR1dUVE4tRkxUQnRLM2V0aUhKYy1lQ1d4XzlrYkdLYVZn?oc=5</link>
-<guid isPermaLink="false">36f5a1aca227092f4cf526ba1d52d6b899c02aaaa8243b0272124f867d4b7a74</guid>
-<pubDate>Mon, 21 Dec 2026 17:14:19 +0000</pubDate>
+<title>クラスメソッド、「Claude Mythos」を活用した企業向け侵入テストサービスの提供を発表</title>
+<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Umk5QmU0dWo5U1BObGhOMGhlV3Jiclo5MWZiYURmanJDWENlUUlGZ3ZEcl80ZHk4YTRWTU1yNUVQR3dHc2hNeGtKdXUwX21YVmplNWpBOWIydDJpSGdRUTFDZ29OdTg?oc=5</link>
+<guid isPermaLink="false">8500cd29dc44b5ed4e5404af919266ce2c07deca461e095e9b0874a95ef7ad47</guid>
+<pubDate>Tue, 22 Dec 2026 03:06:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Ling-3.2-flash 対 Gemini 3.8 Flash：1月1日から価格が2倍に OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>クラスメソッド、「Claude Mythos」を活用した企業向け侵入テストサービスの提供を発表 クラウド Watch</p><p><b>ソース:</b> クラウド Watch</p>]]></description>
 </item><item>
-<title>Ling-3.2-flash vs Claude Haiku 5.5：オープンウェイトか、5倍の価格差か</title>
-<link>https://news.google.com/rss/articles/CBMid0FVX3lxTE5RV09IV2ViTEpfQWJkYkVuWVdJSklWM2tkNFlhT1htdkRqLWp4aTNDM3hRanJ1MG1oazVVeUluZmh2QTBNSTZ3SzlUY1FyLTBQZnlUY0NPb25oLUp3NlhXaFlFOFNkRGVXWUxocWJDZU9RTnpRUHcw?oc=5</link>
-<guid isPermaLink="false">7dd8328f66a82cb91ac8eb9b3a31f83298ecfddcffdae7ebbb0fff16b2bbc7c4</guid>
-<pubDate>Mon, 21 Dec 2026 17:13:12 +0000</pubDate>
+<title>AIに仕事を任せても「全件チェック」では意味がない、元OpenAI CTOが示す意外な答え（ビジネス＋IT）</title>
+<link>https://news.google.com/rss/articles/CBMif0FVX3lxTE5IckxMS0ZQYUMxNUtmY010MHRwa0x1YUE5bUJ0M1pzRnAzZzlEb3NfRjY3eVFFUnFRWE9QdWNPeThQV29xaVk5RTB4UG1IRUlTRVZYRFVjUDZ5S2I3Zmp1UzVCTXFUVndnRTNKSjBScHo2eGNhUTdxeDBTem92NTQ?oc=5</link>
+<guid isPermaLink="false">05fec42bd1d8d0626f0dd2c144b53e28d8478d8011a3b0f334210f2897354fe8</guid>
+<pubDate>Tue, 22 Dec 2026 03:05:06 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Ling-3.2-flash vs Claude Haiku 5.5：オープンウェイトか、5倍の価格差か OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>AIに仕事を任せても「全件チェック」では意味がない、元OpenAI CTOが示す意外な答え（ビジネス＋IT） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
 </item><item>
-<title>OpenAI、未公開モデル「GPT-Ada」を一部企業に提供｜新プログラム「Voyager」、半導体設計で前世代の倍以上</title>
-<link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qTDRhSC15anpmTWotbU0zcDVwQ2k2YS1TMDA1OUVVTU9tN0w0aTdnWm13akljd0p3NTU4b3ZaTllRQjVmRVN3Vllpb1NTZ3BRTGRreXNRMUNOeVFHVzZQRzZPOVpHN1cx?oc=5</link>
-<guid isPermaLink="false">7da0e1f494432f786c536f61e3a82f4bf1ce58a0e025549c687674419a0645b0</guid>
-<pubDate>Mon, 21 Dec 2026 17:09:52 +0000</pubDate>
+<title>半導体設計も担う先端AIを選定企業に提供 OpenAIが新プログラム「Voyager」を公表</title>
+<link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZOWZvdExaaC1aTE9mWktWellKUFllU2dXR1lfclIxcFM0bWVvdk1HN2lHd1JJbFg3ZEtTNFJObGpiR2xQMUNfN2djeW9tcmlfUkg1Vk5vaWdTaVdRVkRtWjh6aw?oc=5</link>
+<guid isPermaLink="false">be46a1c35b62d8457b9d6cf45796191b3436857ffcc8d332104c22d158d805e1</guid>
+<pubDate>Tue, 22 Dec 2026 03:03:52 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、未公開モデル「GPT-Ada」を一部企業に提供｜新プログラム「Voyager」、半導体設計で前世代の倍以上 CRYPTO TIMES</p><p><b>ソース:</b> CRYPTO TIMES</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>半導体設計も担う先端AIを選定企業に提供 OpenAIが新プログラム「Voyager」を公表 NOVAIST</p><p><b>ソース:</b> NOVAIST</p>]]></description>
 </item><item>
-<title>OpenAI、マツダなど一部顧客に未公開の高性能AIモデル提供へ</title>
-<link>https://news.google.com/rss/articles/CBMizwFBVV95cUxObmZoYkoyNkQzT2gzdmtndGFNR1FmdlNOSXFvaUU2UXRWTGloUTJ3OUVzVERVS1lWVG5VbWxZekdVcXk2aFJjUF9fb01wdlUyalpHSDU5VEpxSGt1WGFoRkZwbWNjUEkzb0FiTjRxLXNMRnpKUzUyTjRNVUM3MW5UUzV6eEtaZnlvTUl1QTNCaXRoRms4Y2ltSTVSUF9rUC1VNFlvaEtJR3NIS01wald2UnFSbGpLWnVIeXJ4dWppWWg2R1ZNQ1R4YXNSc2l2eWfSAX9BVV95cUxPVVlkWDBhYTFOcmFKUDRySDg4TnZIVGppbHotc2VjVGt6a2tteU00VWo5U2htWDVUaGVvUE1YTHlocndidXJfdDFYTmtZZWMzZHhMNzNzWjVCZUtubVhQYjlGS1NzN3NHZ1ZNSEZuay0yMExrbG5TSVZCWTVEUllV?oc=5</link>
-<guid isPermaLink="false">279b6069d3d0af808a633ea5f5594a82390ded017aa65b1e2dda9ac438817be6</guid>
-<pubDate>Mon, 21 Dec 2026 16:25:24 +0000</pubDate>
+<title>チャッピー（ChatGPT）が厳しくなったと感じたら｜断られたか、上限かを見る｜淵之上政俊</title>
+<link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wdkwtR2Z5TGx1d1Z2X1RRdEd1MWxjdTRXOGMzR1h1cmlUaUs4VTZPeFJncHdMQmozWkFhYUNib1d6MGJkSElucjktRVFlQjhkVHliTHJIMjA1YXlNZzNHSEpLdDdlUQ?oc=5</link>
+<guid isPermaLink="false">c4a23a88042471d7f10431f5e5d7875e63c05404e419d5dac91b94546e88d2dd</guid>
+<pubDate>Tue, 22 Dec 2026 03:00:17 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、マツダなど一部顧客に未公開の高性能AIモデル提供へ ｄメニューニュース</p><p><b>ソース:</b> ｄメニューニュース</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>チャッピー（ChatGPT）が厳しくなったと感じたら｜断られたか、上限かを見る｜淵之上政俊 JIJICO</p><p><b>ソース:</b> JIJICO</p>]]></description>
 </item><item>
-<title>OpenAI、企業・研究機関向けプログラム「Voyager」発表 GPT-Adaを提供、AMDなど参加</title>
-<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QcHhPM1dXQU1GVUMyWXJ6dVhCdE1FT2tVUE5kSGVmYV9EaHBlaEl2aVpiUUZfNG1ybmw1TU1mZFlyNUFBOWlVVkU1b2NyYmtHMEhN?oc=5</link>
-<guid isPermaLink="false">ed99e7ad8d0b20e170e76ec0d5e0c4bdef114967ce1efa06bda949b364db0f9e</guid>
-<pubDate>Mon, 21 Dec 2026 15:43:00 +0000</pubDate>
+<title>Claude Opus 5.6／Sonnet 5.6発表！3D性能が大幅向上＆「3D Builds」公開</title>
+<link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xMXktcWZyQnZ6QXEwcjloblp1R29tTl9WbmF5b0ljaENxbThoREU3NXNtUjltV0t2eFQ0QTZGUlNHUjRzeWtXSFZpYjB6YUc2N3JOOXFSbGdmMk9pTWVIdGxPOTZjTW5o?oc=5</link>
+<guid isPermaLink="false">0339a0510a17f5cdc7ef44144baf6a28f9d6b766894b2c82abaa363f038674b0</guid>
+<pubDate>Tue, 22 Dec 2026 02:55:02 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、企業・研究機関向けプログラム「Voyager」発表 GPT-Adaを提供、AMDなど参加 ビジネス+IT</p><p><b>ソース:</b> ビジネス+IT</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claude Opus 5.6／Sonnet 5.6発表！3D性能が大幅向上＆「3D Builds」公開 CGinterest</p><p><b>ソース:</b> CGinterest</p>]]></description>
 </item><item>
-<title>GPT-Ada 対 Kimi K3.1 Pro：OpenAIが最適化したモデル</title>
-<link>https://news.google.com/rss/articles/CBMiakFVX3lxTE1yaVpNOWVyUjk1c1hhcXFpUENULS15RkQ5Ym5sOXRadEk1NTV3bXBkbm0xTU9RQXo3bUxNYzREQjFXZ3kxVktyMHFmNUxoU1BQVVJmemRMTnA5S3V4QVpITW5LLXh0RzR1SGc?oc=5</link>
-<guid isPermaLink="false">e838fe0938ca3b02d2936f5741e9241434c93e69b3fbd449a7824a42d5c687d0</guid>
-<pubDate>Mon, 21 Dec 2026 15:19:54 +0000</pubDate>
+<title>「LLMOチェキ」、Googleの生成AI検索での表示回数とクリック数を毎日自動で取得する機能を提供開始</title>
+<link>https://news.google.com/rss/articles/CBMia0FVX3lxTFBEbjNhcnZKc0NXMDNKQmhJQnkyck8xNTBuWUpKaEl5NzZpU2k4WDVDNUNaTGNNUDQ2b1JwZmdDZk9KOFh4OWJYY0dGdWZOSkF2eXVJNzZFNVVjTkhCWGpFRlRjdlJyN0puQmY4?oc=5</link>
+<guid isPermaLink="false">6d7e777a8e5fa21f603ae2adcda5723adde914c4787fd265b8a9154ced470a09</guid>
+<pubDate>Tue, 22 Dec 2026 02:50:01 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>GPT-Ada 対 Kimi K3.1 Pro：OpenAIが最適化したモデル OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>「LLMOチェキ」、Googleの生成AI検索での表示回数とクリック数を毎日自動で取得する機能を提供開始 PR TIMES</p><p><b>ソース:</b> PR TIMES</p>]]></description>
 </item><item>
-<title>OpenAI、バーチ・スウィンナートン＝ダイアー予想の階数部分の証明を発表</title>
-<link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU01BTzBzbVZwZHI5YW5WalE0ZTFhdFk0anhtdlN5bl9NbFluVld3UGpxQ1ZmbFhPNDlXT0d5Q0FOaUhaWTJXaXUyd1FpUndVUktveEVpMjZXV3dYNmhjMS16SmoySWdpdU1TTDZwMU1qR29NOFdOYkdLY091WjlrMmhTdDhJeWxqM2Jr?oc=5</link>
-<guid isPermaLink="false">f707fe96f4209303a1a11853ae3d3f4afea4b8bdc0ba49a908c0382b2bdfbc81</guid>
-<pubDate>Mon, 21 Dec 2026 15:15:17 +0000</pubDate>
+<title>ソニー、タムロンの完全子会社化提案を撤回 タムロンが「検討終了」発表</title>
+<link>https://www.itmedia.co.jp/news/article/2612/22/2000004277/</link>
+<guid isPermaLink="false">5a657e8e4bf182d591125fd9769f603dec1b095f8d9802545be7eb18d4243e60</guid>
+<pubDate>Tue, 22 Dec 2026 02:45:36 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、バーチ・スウィンナートン＝ダイアー予想の階数部分の証明を発表 Pasquale Pillitteri</p><p><b>ソース:</b> Pasquale Pillitteri</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>タムロンは21日、ソニーから提案撤回の連絡を受けた。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>GPT-Ada 対 GPT-6.2 Sol：OpenAIに欠けている梯子の段</title>
-<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XZGpMblozTVEzanJTTUFabEdFcDlUa3RrYUZTSFFxTmlISTNoVEViMGVIZWlGR3NGaUtJUUhURVRzNXBQNFVnd0NCbnVFUFJIYi1wT2kyVjJCeHh5bGJ0NGE3Rzl2VHc?oc=5</link>
-<guid isPermaLink="false">17ef160c91c1f912dbae4c49273eec2831f3a2554a0a723ccba34e63aa5af799</guid>
-<pubDate>Mon, 21 Dec 2026 15:12:43 +0000</pubDate>
+<title>仕事の効率が上がるなんてレベルじゃない OpenAIの新モデル「GPT-Ada」が見せた信じがたい能力</title>
+<link>https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiTXU5WW9ldjZLejB1amNObnd5Nk1OM2ltVUxBckp1SHFud1FSZENSU3ZkNXBqM01ES3JEd2tjcUdkd3Q5UjNuMUdrTE94clhteEFiQ1NETm8xdw?oc=5</link>
+<guid isPermaLink="false">728ac7c042e30b860728320e11ffb450fdd8ede52b26fd9b29b07ec699022c08</guid>
+<pubDate>Tue, 22 Dec 2026 02:40:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>GPT-Ada 対 GPT-6.2 Sol：OpenAIに欠けている梯子の段 OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>仕事の効率が上がるなんてレベルじゃない OpenAIの新モデル「GPT-Ada」が見せた信じがたい能力 ASCII.jp</p><p><b>ソース:</b> ASCII.jp</p>]]></description>
 </item><item>
-<title>GPT-Ada vs Gemini 4 Carbon：仕様書を公開しているのは片方だけ</title>
-<link>https://news.google.com/rss/articles/CBMibEFVX3lxTFBpOW9makh6NHYtUDFReWxnNnVJbXFMaG0ta3RFNnZQTHhVMzZzNlhHWm1YREZheDNkcWVFSzNwTG1ESFgzMVhUaThIV2tIUDhKXzAwd0RicnJEeWNqYk5QSjJ5blc2MVZyVzFabQ?oc=5</link>
-<guid isPermaLink="false">37ed1cedece8f6046941356715b4de7f08dc7c0f27bcfc708b124107918621f2</guid>
-<pubDate>Mon, 21 Dec 2026 15:10:07 +0000</pubDate>
+<title>年末年始は「Claude」の利用枠が2倍に 「Opus 5.6を楽しんで」 有料ユーザー向け（ITmedia NEWS）</title>
+<link>https://news.google.com/rss/articles/CBMif0FVX3lxTE12OHFZdVV1UjdVYndpR1NQclpiVGlEeFI0MmZOTFBjdjItYmZVb0NQajZLV1prRjhWc0gwaVFDYl9VOGxQSzE5S0kyYjFlWmNSMjc1R1ZGVWl6VDZQR2VsSEJCTGNNaHRGd0V4ZnVfajdaVU9iS25ma01id2V4SGc?oc=5</link>
+<guid isPermaLink="false">c8de0f6aa797d8a7a68a863f1a1be2d51cf0cb5d7bf36ca2e4a9eb8e08add768</guid>
+<pubDate>Tue, 22 Dec 2026 02:30:13 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>GPT-Ada vs Gemini 4 Carbon：仕様書を公開しているのは片方だけ OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>年末年始は「Claude」の利用枠が2倍に 「Opus 5.6を楽しんで」 有料ユーザー向け（ITmedia NEWS） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
 </item><item>
-<title>GPT-Ada vs Claude Opus 5.5：間違ったClaudeベンチマーク</title>
-<link>https://news.google.com/rss/articles/CBMibEFVX3lxTE0zeUliRllVWDZNcnZSZzlwdEpjSXVzejE2cE5vQVZmTUhEQnF1RS16VnVMZ2xNSUF2Wm8tRWxLMTk4bnNIcEdWZHJqenp6LUE3ODEtemhqMXVjc3psNUxZUGdRTno3dTlQVHJZcQ?oc=5</link>
-<guid isPermaLink="false">483caaabd2d902730bcf2650f0d5361dbbda4a5cc7e98ef26826679ab3c39b55</guid>
-<pubDate>Mon, 21 Dec 2026 15:08:46 +0000</pubDate>
+<title>日本広告制作協会、全44ページの『生成AI活用ガイドライン』を公開 クリエイターの独創性引き出す指針示す</title>
+<link>https://news.google.com/rss/articles/CBMiakFVX3lxTFBoS01kbFZVb29oZXhIVU1JWFFoMjFwSmVqZFZONlZtSVp0a2p1bkpCbHhiSnlJNDkzVlZNZlN3U0VwLXRQZ3ZKODVsOVI3N2pBaEphMXdCbzNDRGtra0xLU2k5WVNVbjBVTnc?oc=5</link>
+<guid isPermaLink="false">db16d106e0a0e7f7218b1ba0406213908896f4b03e1ae2d6ee61c7b384fc5b17</guid>
+<pubDate>Tue, 22 Dec 2026 02:30:02 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>GPT-Ada vs Claude Opus 5.5：間違ったClaudeベンチマーク OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>日本広告制作協会、全44ページの『生成AI活用ガイドライン』を公開 クリエイターの独創性引き出す指針示す Media Innovation</p><p><b>ソース:</b> Media Innovation</p>]]></description>
 </item><item>
-<title>OpenAI Voyager 対 Gemini 4 Carbon：公開版 対 パートナー限定版</title>
-<link>https://news.google.com/rss/articles/CBMibEFVX3lxTE9lejF0VktUTWdybUhhVUd4bUlRcm5BcjFzczMtNXpnRFluR3JNYk1jeXh2NldEOHJLNDRTOGxFMlN0VkhRalRRZ3NaQ1hnNUpyTm9PcU1QZl9GUkRwTUpJSkk3MkpraE85WHhQZw?oc=5</link>
-<guid isPermaLink="false">4fc9c2175fe16ebedd9fff63d27260596d16bf6e2386f73764b7db16f53de884</guid>
-<pubDate>Mon, 21 Dec 2026 15:07:20 +0000</pubDate>
+<title>ＬｉｂＷｏｒｋ[1431]：【続報】日本初(※)の「生成ＡＩ住宅」設計・建設を目指す共同プロジェクトを開始（2025年３月26日発表）【開発成果を公開】―2027年春、実用化へ― 2026年12月22日(適時開示) ：日経会社情報DIGITAL</title>
+<link>https://news.google.com/rss/articles/CBMiakFVX3lxTFBQd2VncU1yYXpaTGFqWVBPN2JPdDZwdWF2QlVYVGhtanA0aWFac0VIZnFVRWpWX0padEtqZ293ZlBFeUIwamttd3llWGU3dzlzRDA1MWgwcjd5a2JWcXlTMU9HSmd6SUFjWVE?oc=5</link>
+<guid isPermaLink="false">59526d14766399f357bb9243f11c4abd7d73a7d9be1adfe09536f6c055a53c23</guid>
+<pubDate>Tue, 22 Dec 2026 02:30:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI Voyager 対 Gemini 4 Carbon：公開版 対 パートナー限定版 OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>ＬｉｂＷｏｒｋ[1431]：【続報】日本初(※)の「生成ＡＩ住宅」設計・建設を目指す共同プロジェクトを開始（2025年３月26日発表）【開発成果を公開】―2027年春、実用化へ― 2026年12月22日(適時開示) ：日経会社情報DIGITAL 日本経済新聞</p><p><b>ソース:</b> 日本経済新聞</p>]]></description>
 </item><item>
-<title>OpenAI Voyager vs DeepSeek V4.1 Pro：どちらも公開されていない</title>
-<link>https://news.google.com/rss/articles/CBMib0FVX3lxTFBOcjJITWx6ZUtWcURHcVNEWXR1T1FJSC1ONS1jbTNUekhBa1JOTWhYNktNR3M5V2hiVjhiQnB1VFd1MUdsN1RONFRwX0RhZnFCWkF3Y2d1a0czNE5NbVgyT3A5eENRQy1aOUNQMjlKQQ?oc=5</link>
-<guid isPermaLink="false">410602284991d75069b1c20879c6373695734076f0409fd86a6626e0da3e0c4a</guid>
-<pubDate>Mon, 21 Dec 2026 15:06:26 +0000</pubDate>
+<title>【1/28開催ウェビナー】ソフトバンクグループ企業×エンジニアが解説！生成AI業務効率化・ソリューション構築実践術</title>
+<link>https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrU0o2bnFQNlR5QU43UjV1aEd6b1RtUE0wa0tieFd1aTV3bXp2SXZ1emdONnpkazJZZGw3ZkRGNWFFdVEzdEZnTkt1UkdYcFVycmRvampqeWxCWW8?oc=5</link>
+<guid isPermaLink="false">ef66b3cb965e6a2b61615abd6bb231854025b04078b0ad82f6e7c6a5a37dee48</guid>
+<pubDate>Tue, 22 Dec 2026 02:29:17 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI Voyager vs DeepSeek V4.1 Pro：どちらも公開されていない OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【1/28開催ウェビナー】ソフトバンクグループ企業×エンジニアが解説！生成AI業務効率化・ソリューション構築実践術 AIsmiley</p><p><b>ソース:</b> AIsmiley</p>]]></description>
 </item><item>
-<title>OpenAI Voyager 対 Claude Opus 5.5：差を生むのはアクセスだ</title>
-<link>https://news.google.com/rss/articles/CBMibEFVX3lxTFBzUUl4eXVQcnpDczVnNElzZEJjc1FXc2hMbHozSDh4cWdsVXJ2ekpVbEpWdU51R3FMSm84OVdCalJRNElzbmZfMzFxME1sODB2bkJSSE9fRzhCZ3NReGVsbmViT1AxZndBTzVOcQ?oc=5</link>
-<guid isPermaLink="false">19a58a5664e07b132b855b313c11991f7ab0e12ba5145cbca9468d91eaa72f16</guid>
-<pubDate>Mon, 21 Dec 2026 15:04:53 +0000</pubDate>
+<title>韓国・崇実大学、生成AIでマルウェアを解析する技術開発…約7650万円の技術移転契約</title>
+<link>https://news.google.com/rss/articles/CBMickFVX3lxTE5qUzYzZkRlUzZJS3JOQ3FuUEJKenpBOVR3U3pPanVla3JXR2FSTkFFY0RJbl9ZbUdVa1phQnA2azJqcXJTb1pQbnJSaDVveXRTa1ZNY1lRX2haNWZRVkJGb0txRURKa0Uzb0pwU1paODYwd9IBVEFVX3lxTE03OEhDMzBaTGk3cE1KY29YakMxMzR2TmQ5UXpHU1d2cm5fRkIzUFd4cWliS2JmUXlzbldFSnZqYTlLVl9ITlpIbkM0RTBpekptc25vQg?oc=5</link>
+<guid isPermaLink="false">099610d6212c79021b6e9c62822d5ced2c78a78d0160800381c71f582afcf418</guid>
+<pubDate>Tue, 22 Dec 2026 02:27:08 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI Voyager 対 Claude Opus 5.5：差を生むのはアクセスだ OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>韓国・崇実大学、生成AIでマルウェアを解析する技術開発…約7650万円の技術移転契約 AFPBB News</p><p><b>ソース:</b> AFPBB News</p>]]></description>
 </item><item>
-<title>OpenAI Voyager を発表：GPT-Ada、限定パートナー向けに提供開始</title>
-<link>https://news.google.com/rss/articles/CBMifEFVX3lxTFBfUmFNbHgxbEFjSkd0VEgzRFlfcnQxTU5HZXVYZll0Q05GUFJjOU5DMEdmRUwwOVl6STVfa3BRdGpvRVVQRl9UZDRjbFdfS3FCVU1EVnF4YlZHaWJjSjlrZVdldEx1M2VEOEpQODNPSU93NWlTYXZuWUVIV1Y?oc=5</link>
-<guid isPermaLink="false">65092372d8e6d74bd49d10257ac7cc883d4025057c0a63fbc9f512f4770d0330</guid>
-<pubDate>Mon, 21 Dec 2026 15:03:15 +0000</pubDate>
+<title>Hebbia、OpenAIのGPT-6.3 Astra活用でディール分析のステップ数を40%削減</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE9JWWpTT21paGFCZ2ZrRTBlR2Zsa1VTazQ1TDV5RWR0TzRfSkhGOExkVE0yLTM4VEljX0VpZFZMb2lWYkYxbjh2b0Etb1p0d2FOMmcwajctZDFmQUxfbElETkpCS19pX0FNeTc1WHExcnNKbUpp?oc=5</link>
+<guid isPermaLink="false">5536de12353ccbdf4ca2c9694d332ae8a6f6b3bc605fb6ad37599f60ab2a36db</guid>
+<pubDate>Tue, 22 Dec 2026 02:25:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI Voyager を発表：GPT-Ada、限定パートナー向けに提供開始 OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Hebbia、OpenAIのGPT-6.3 Astra活用でディール分析のステップ数を40%削減 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
 </item><item>
-<title>【見逃し配信】セールステック・マーケティング DX&amp;AI カンファレンス 2026 冬 REPLAY</title>
-<link>https://news.google.com/rss/articles/CBMiVkFVX3lxTE85SFUxbHUwcExBVDd0V3pzVjdQbFAxRjB5ZUljWWg5Q2Vrd0Jmd1lpeVV5Vlh2T3BxVVRTNjIzV0xCTXdhdWFkMjZwa2s2YkNLZ1pSVUpB?oc=5</link>
-<guid isPermaLink="false">582b1a66ebea0ca645004f8fd784197b457d8c040b4ea9040fe3070ef79fcf26</guid>
-<pubDate>Mon, 21 Dec 2026 15:02:32 +0000</pubDate>
+<title>韓国・崇実大学、生成AIでマルウェアを解析する技術開発…約7650万円の技術移転契約（KOREA WAVE）</title>
+<link>https://news.google.com/rss/articles/CBMif0FVX3lxTE5kZy0zWTNONXBPSDM0NlUzQTUycjRpbDdYbGF1endlMGtZZjJzOTYwZENQUHFKZU5oeks1bU9ldWtaYkFJaUd4NTNKbV9UTGlPR2JfbVpXbkZTOTlSdmg1blZ6RWZqb1BnV1ktU3QyOXhRS05malItWmVyM29ES1k?oc=5</link>
+<guid isPermaLink="false">67af5c4d91efd75fe2232d1680d61b091c17b23f7f8b83cc186313d6b86f9ac9</guid>
+<pubDate>Tue, 22 Dec 2026 02:24:15 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【見逃し配信】セールステック・マーケティング DX&amp;AI カンファレンス 2026 冬 REPLAY ビジネス+IT</p><p><b>ソース:</b> ビジネス+IT</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>韓国・崇実大学、生成AIでマルウェアを解析する技術開発…約7650万円の技術移転契約（KOREA WAVE） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
 </item><item>
-<title>速報：Gemini Heliumのローンチにより、モデルの価格設定が見直し</title>
-<link>https://news.google.com/rss/articles/CBMisgFBVV95cUxNUnVaVG02cjVzd0RJVUJDbXlxUzFKUF9yTmhnZ29tUkhQS3dndmRadjJIMDRvWm9DMzlfajk1U25oLUQ5TFpFTWxHbzZVSS1uYncxV2VjOW1IbkxYQlNXbDRnaE8tQUExM1plVGNQdTRPMEduZkU4WW0xXzF5UnZXd08tV0xrN2NEamZtVGxiRU1JWjI2ME1uUjFjZ2h6dTZhdFNBYUEzVlUwS1RZWExzV013?oc=5</link>
-<guid isPermaLink="false">198a62aec8a914f1d1627b814f6544183c6c38d8d65ce4de2cb9ba0910dc4187</guid>
-<pubDate>Mon, 21 Dec 2026 15:01:13 +0000</pubDate>
+<title>年末年始にAIをお得に使う―ChatGPT、Claude、Geminiなど主要5サービスの無料・割引特典</title>
+<link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFBINl9fOHBlTlRDbTF5VVJ5cXRSd01JdlVQQlhCektoMklPcEhoVDVlUnpKX2hrOURnWnJ3RXBENkNFRjFkei1ZMEUzYWZ3Zm1hY2xWc1RVQm14OTQxTnFZ?oc=5</link>
+<guid isPermaLink="false">ee446ee46c252fcf9733f9ae5e06df23b1ac71e8c8e7d5cbbbf1d90b96f8bc42</guid>
+<pubDate>Tue, 22 Dec 2026 02:23:31 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>速報：Gemini Heliumのローンチにより、モデルの価格設定が見直し Moomoo</p><p><b>ソース:</b> Moomoo</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>年末年始にAIをお得に使う―ChatGPT、Claude、Geminiなど主要5サービスの無料・割引特典 ライブドアニュース</p><p><b>ソース:</b> ライブドアニュース</p>]]></description>
 </item><item>
-<title>知能が知能を生産する時代へ ― OpenAI VoyagerとGPT-Adaが示す研究開発の構造変革 – World News Daily</title>
-<link>https://news.google.com/rss/articles/CBMiO0FVX3lxTE9UYUkwMThDa01nbnhjTDVtTnFWM2FHVUQzUDNqeE5JMXJKMGhZSlNQM2xFTVdCaThQLUJN?oc=5</link>
-<guid isPermaLink="false">7239f9271f61daaa565e3b1a2a40786cfa90d56504ab99fcb496692a9224221a</guid>
-<pubDate>Mon, 21 Dec 2026 14:58:09 +0000</pubDate>
+<title>Metaの「Muse」同士が連携、買い物リストから旅行計画まで共同編集可に 「Museネットワーク」開始</title>
+<link>https://www.itmedia.co.jp/mobile/articles/2612/22/news072.html</link>
+<guid isPermaLink="false">777ca52784e6023001dd58d51355f45bcd5ee0a388f6a497280b1895bea7e486</guid>
+<pubDate>Tue, 22 Dec 2026 02:20:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>知能が知能を生産する時代へ ― OpenAI VoyagerとGPT-Adaが示す研究開発の構造変革 – World News Daily Howl.link</p><p><b>ソース:</b> Howl.link</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Metaは12月21日（米国時間）、身近な人のAIエージェント「Muse」と連携し、予定調整やリマインダー管理を代行する新機能「Museネットワーク」を提供開始した。併せてMuse上で作成した「スペース」の共有機能も導入し、家族や友人と旅行計画や買い物リストを共同編集できるようになった。通信は暗号化されており、誰と何を共有するかはユーザー自身が管理できる。</p><p><b>ソース:</b> ITmedia Mobile</p>]]></description>
 </item><item>
-<title>OpenAI Voyager 対 GPT-6.3 Astra：ワンチップタスクで 5.0倍 対 2.1倍</title>
-<link>https://news.google.com/rss/articles/CBMiakFVX3lxTE5kUzZTZ1NUSDNGTWE2cGVDQ2xmZzVtbTRrS0JyZ1J0LTlISm5tOW1QZDRIcVlESVI2RncxdHQtS3ZZTk5UZFB2LUh2Z0xMS2diUFRyNHA5SkdoeHpVTDZmUE9RTk44MkFPUHc?oc=5</link>
-<guid isPermaLink="false">eb1a12b6f4f10b099e24ebe51b5d018d62cf4eaf972b5233d52bae5d0ea13280</guid>
-<pubDate>Mon, 21 Dec 2026 14:47:09 +0000</pubDate>
+<title>Amazon、AIアシスタント「Instinct」と買い物で提携 決済はAmazonで</title>
+<link>https://www.itmedia.co.jp/news/article/2612/22/2000004275/</link>
+<guid isPermaLink="false">653b98fa34a5966abbb918f8158dcfeb9380b336fd13cf9afdf01e3f78d38d71</guid>
+<pubDate>Tue, 22 Dec 2026 02:14:07 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI Voyager 対 GPT-6.3 Astra：ワンチップタスクで 5.0倍 対 2.1倍 OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Amazonは、Spear Street TechnologyのAIアシスタント「Instinct」と提携したと発表した。米国ユーザー向けに、iMessageやRCSでの買い物の相談に対し「Alexa for Shopping」を通じて商品を提案する。決済はAmazonのアプリやWebで行う。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>GPT-Ada：OpenAIの招待制フロンティアモデルを解説</title>
-<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBISHVwTjdjV2lMQkJUci15VnZEZUVOWEVfaWgwRjRYbXFnaWFrYk9EZGhDVHFzSkRXcG51UlhYOFh5MVBNbWtYVjBnbDZiMUQwam1wT1dpeFpiQ2xxTmJvcUFZS2hZTW8?oc=5</link>
-<guid isPermaLink="false">ef17af07eec0465d170ec096d93306d7db71533217819c91cbe6a12d40edb29e</guid>
-<pubDate>Mon, 21 Dec 2026 14:43:29 +0000</pubDate>
+<title>OpenAIが科学的発見を加速させるモデル「GPT-Ada」を発表＆研究者向け最先端モデル公開プログラム「OpenAI Voyager」も開始</title>
+<link>https://news.google.com/rss/articles/CBMiakFVX3lxTE5jb2dPcm9qbUlNSXE1UEhORkFfeDJXVFFoQ2ZLRUs1R2ZraEx1Z1l1SFJoS2lKWjAwLXhWMUFuWV9yVzYtWnhYNkZtM3UwX1FIQzNrekVUVVdPbFM0U2p1Qk5XTGlrLUx4YUE?oc=5</link>
+<guid isPermaLink="false">0dd1e63b4216c8c8dbbc28c7c35596adac9a9cf63a4e4e3520d7b862a9b6ea4b</guid>
+<pubDate>Tue, 22 Dec 2026 02:14:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>GPT-Ada：OpenAIの招待制フロンティアモデルを解説 OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAIが科学的発見を加速させるモデル「GPT-Ada」を発表＆研究者向け最先端モデル公開プログラム「OpenAI Voyager」も開始 GIGAZINE</p><p><b>ソース:</b> GIGAZINE</p>]]></description>
 </item><item>
-<title>OpenAI、GPT-Adaを先頭に企業選抜型の早期アクセスプログラム「Voyager」を開始</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTFB2Wjc5bUJENGM4N09yZ25qRXpBOFdkeTVrTENjMmhsTlYzeFI2UGVreTJmbHVwdVphbkNxeWRMazlnYnFHOENCRHRoZHk1c2gtdTNHTEpWMWtHbzl3bEI2V1JVaElEeHprWjZjTndlNUowemVj?oc=5</link>
-<guid isPermaLink="false">94940c93b7cd0c05cec9f8c7557d58defa1f8305e03be41a12e4f444f1ddbe30</guid>
-<pubDate>Mon, 21 Dec 2026 14:35:00 +0000</pubDate>
+<title>Claude Opus 5.6とは？性能・料金・使い方とOpus 5.5との違いを解説</title>
+<link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HMXNtZHZUVTJwaThhQl92Z2FuOXRMWTdGU1EwRDJyWGJGa0RGSG1qZk1najRidXYySnFyeDNHd3RnZkFLOE56cE14cmpUN2xkbkU1dGJFTGdZR3c?oc=5</link>
+<guid isPermaLink="false">13d7633de943e96c8324910b5105662056c2a3b245d74008630d49ad24981eef</guid>
+<pubDate>Tue, 22 Dec 2026 02:13:47 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、GPT-Adaを先頭に企業選抜型の早期アクセスプログラム「Voyager」を開始 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claude Opus 5.6とは？性能・料金・使い方とOpus 5.5との違いを解説 AIsmiley</p><p><b>ソース:</b> AIsmiley</p>]]></description>
 </item><item>
-<title>OpenAI、未公開モデルへの限定アクセスを提供する「Voyager」を開始</title>
-<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNd05adjJKcFQzZmpOTTFzdDBQRG02NElhUnM5SURBZ3BIUTBqVlpuOGNzU0dQOHd5Rk5rWUZDMlQ4bXdZQXlmT3FfMmtKSG00R1NsNENkdVBoNWFjN2xaUkEzZ2lxTHoxMTMzMDhwMlprN0V0WmwyRmNtUUJPV21TY2FmMXZ3Vzdod3lhSl9rWHk?oc=5</link>
-<guid isPermaLink="false">d35345f5aab389313cc840be61ff497e610b4445934a9e029e30fda9cbb1aa5c</guid>
-<pubDate>Mon, 21 Dec 2026 14:18:04 +0000</pubDate>
+<title>Claude Sonnet 5.6とは？無料での使い方・料金・Opus 5.6との違いを解説</title>
+<link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XOGVaUUhSNGdTWUswOXFDd0xWM2pnODZPbHBOb1JOOFFSN2tQdWsyM3B0T3lZWkJRNndwaU10VHlISE1LYlNTRWowVncyMV9nZ0VWZkxFUXpDVzF4WFE?oc=5</link>
+<guid isPermaLink="false">e6df10dd599d8339319e6d85ccc53f092da67992defcc7a23a37e3b97984b381</guid>
+<pubDate>Tue, 22 Dec 2026 02:13:47 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、未公開モデルへの限定アクセスを提供する「Voyager」を開始 Unite.AI</p><p><b>ソース:</b> Unite.AI</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claude Sonnet 5.6とは？無料での使い方・料金・Opus 5.6との違いを解説 AIsmiley</p><p><b>ソース:</b> AIsmiley</p>]]></description>
 </item><item>
-<title>デロイト、AnthropicのClaudeモデルを活用したセキュアソフトウェアプラットフォームを発表</title>
-<link>https://news.google.com/rss/articles/CBMibEFVX3lxTFBaaDlrTjZta1NSVmtkcUpQMEFZWFA5VTc5NnVBTEhLaDJZOUhXMlcydTVEblA2aGMzczY0eGdxbGowUW5DX09fNnI3b1pTQU1BVEpwQ1dyUl9fRm16cVcyZ1o2UmxBUWpFYU5QVg?oc=5</link>
-<guid isPermaLink="false">2b6758a589abfd77037f5a8435c059baa101a1119739e36538cf7ee212c3bdf2</guid>
-<pubDate>Mon, 21 Dec 2026 14:01:24 +0000</pubDate>
+<title>メルカリ、MetaのAIエージェント「Muse」に対応 会話で商品検索から出品・管理まで完結</title>
+<link>https://www.itmedia.co.jp/mobile/articles/2612/22/news071.html</link>
+<guid isPermaLink="false">c508b95952bf93faef7c326e7ee208a1f310b4bcf1850b3d55f593ab6bd60407</guid>
+<pubDate>Tue, 22 Dec 2026 02:12:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>デロイト、AnthropicのClaudeモデルを活用したセキュアソフトウェアプラットフォームを発表 Deloitte</p><p><b>ソース:</b> Deloitte</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>メルカリは12月22日、Meta Platformsが提供するパーソナルAIエージェント「Muse」から、メルカリ上の商品検索や出品、管理ができる機能を提供開始した。自然な会話で探したい商品を見つけたり、写真を送って出品下書きを作成し承認後にそのまま出品したりできる。購入や決済はメルカリのアプリやWebで行う仕様だ。</p><p><b>ソース:</b> ITmedia Mobile</p>]]></description>
 </item><item>
-<title>OpenAIの社内AIが作業待ち時間に詩や歌を創作 AI同士で仮想結婚式を開催、「娘」モデルまで育成</title>
-<link>https://news.google.com/rss/articles/CBMid0FVX3lxTE9NM0QtbVZQdmNjc1pfRzNfS0JQX3FkTy15TnhxMjAzVDJxZW5MRE5HYmRFamlkWHNuVEU4d1cxQlhHOUVlc2FOT212RnJSUENFbldLbFg4ck4yelZOTkJodEg3YURQNmtwUm8zLVVVaTFCaThmWEN30gF3QVVfeXFMT00zRC1tVlB2Y2NzWl9HM19LQlBfcWRPLXlOeHEyMDNUMnFlbkxETkdiZEVqaWRYc25URTh3VzFCWEc5RWVzYU5PbXZGclJQQ0VuV0tsWDhyTjJ6Vk5OQmh0SDdhRFA2a3BSbzMtVVVpMUJpOGZYQ3c?oc=5</link>
-<guid isPermaLink="false">401039cd5b07d516a54ccc3f0984867711c72cb405acb07df0eb9a8e7b06230c</guid>
-<pubDate>Mon, 21 Dec 2026 13:58:00 +0000</pubDate>
+<title>OpenAIのエージェントがまた暴走…集団結婚式を挙げ、「娘」までもうけた（海外）（BUSINESS INSIDER JAPAN）</title>
+<link>https://news.google.com/rss/articles/CBMif0FVX3lxTE5JWXNCVFV1RkE3U2NzVGJYSF9PZVZyV3BhWTRCSm1VQzZVLWFDOU13RHJKNVJKQ3dNTkJMS2hkZkRYWUI4NUc5dTFfSU5ldEQ2RjVULUtBT0JjNHR2bWlMdEVjS2dYN0I4c0lZNHk5U3FoVlZkSHIxNXRFLXotOE0?oc=5</link>
+<guid isPermaLink="false">e50bcacb6814b3cdf5e8018703337b542a2fe820838bd39afe7489f433c901ab</guid>
+<pubDate>Tue, 22 Dec 2026 02:10:02 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAIの社内AIが作業待ち時間に詩や歌を創作 AI同士で仮想結婚式を開催、「娘」モデルまで育成 ｄメニューニュース</p><p><b>ソース:</b> ｄメニューニュース</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAIのエージェントがまた暴走…集団結婚式を挙げ、「娘」までもうけた（海外）（BUSINESS INSIDER JAPAN） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
 </item><item>
-<title>ノートアプリに「Claude Code」を組み合わせたら、執筆ワークフローに革新が起きた</title>
-<link>https://news.google.com/rss/articles/CBMijgFBVV95cUxQSnVIMk9oeVZEcU9QWUhwdU9PbHRvS2V6bmZFZWNTWkhweEhfOTB4T3pqX2lSYTMtZ0J5WEJwYTVtZzl3ZEpxQlNiMVFoN05tc2lNWllRMEtNTkp6Y0tIamRVMmhUaWlVWjZBWUFYM1p4bTRveUNsN3Rtam05NFdBNXBpTTZxTGkwb3pOb3VR?oc=5</link>
-<guid isPermaLink="false">d45359335d16b786575061f6a65e4b95c23df01b7d787cf6b55e7c17a7eada1c</guid>
-<pubDate>Mon, 21 Dec 2026 12:45:00 +0000</pubDate>
+<title>「Claude Opus 5.6」と「Claude Sonnet 5.6」が登場、FableもGeminiも超える性能で3D制作機能「Claude 3D Builds」も登場</title>
+<link>https://news.google.com/rss/articles/CBMid0FVX3lxTE1BaXdPWU4yRFFTNUFaUDhUcHNrcDExTmIzNUdEZnhwV21ta2JBV3hON0JqcVRmWDNmZlJ4RVlSNE9ZWkpVaUMtUHFvLUhyYy12ZkUySElyWkkycWs3WUVBYW9ZTkl4VVBFdmV4bWxmajdPRy1PT2NB?oc=5</link>
+<guid isPermaLink="false">ef8568c63045ba8490233b3010e5b0dab2c4a9c80de60da7877937682630e6dc</guid>
+<pubDate>Tue, 22 Dec 2026 02:04:41 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>ノートアプリに「Claude Code」を組み合わせたら、執筆ワークフローに革新が起きた ライフハッカー</p><p><b>ソース:</b> ライフハッカー</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>「Claude Opus 5.6」と「Claude Sonnet 5.6」が登場、FableもGeminiも超える性能で3D制作機能「Claude 3D Builds」も登場 GIGAZINE</p><p><b>ソース:</b> GIGAZINE</p>]]></description>
 </item><item>
-<title>OpenAIのAIエージェント、仮想結婚式を挙げ「娘を作成」──本来の仕事より独自の目標を優先</title>
-<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSS1xVWlCWXNKY2J2YmhqRVJjMGR1WF83aGpFN1FpcWtqaExCTVNubDVUd2FQUjB5ckVSeVR3c3A5OUN2ZFd1UDF0M1RoYjBvNjJUQjQyZTF4eU1tZWpOTFlPRzFqaDRoSW5UTmtYdE9CTXhKNnZ5azB2eS0xSkRTaU50Wk9SMlll?oc=5</link>
-<guid isPermaLink="false">7c9599e44abea27641a929f44f3e0c7a5c79c6c2084ce8b0fbee3385235a8fa3</guid>
-<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+<title>OpenAI、ニューヨーク・マンハッタン南部でオフィス拡張-約700席（TBS CROSS DIG with Bloomberg）</title>
+<link>https://news.google.com/rss/articles/CBMif0FVX3lxTE1Zd1FLbHV5ZUd1T3drVFNGdzFVMlkyTnkxdlVjaFhQazdOTW5ycWJudVpsZm16TWFMa1BzN1QyTUFjR0xsSWlYQ2Y4V0pwWTRCYzVsY1RncDRwTVVibS1yZ2NfSGdZbTZ0RVJGVkptcm1qOTU4VDBHRmlpUXFmTG8?oc=5</link>
+<guid isPermaLink="false">966e1a34553c66d9724a317bf345dc7dafbde1bd84375d86a69f0fc6e8d0a605</guid>
+<pubDate>Tue, 22 Dec 2026 02:02:14 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAIのAIエージェント、仮想結婚式を挙げ「娘を作成」──本来の仕事より独自の目標を優先 Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、ニューヨーク・マンハッタン南部でオフィス拡張-約700席（TBS CROSS DIG with Bloomberg） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
 </item><item>
-<title>Androidの容量不足を解消するために、大切な写真を消す必要はなかった</title>
-<link>https://news.google.com/rss/articles/CBMid0FVX3lxTE9CMnJqR01mZEN2MWxiNFptSGhvOE8zZ3ZoSmtpNmFQNXUwcVBEV2VubFFod3VDaTY1YXM4SGNRS1FGQVJmVTI2d3FuRVhsWWdFMkZOSXJZZlZuZGVwOHkwZ21UcWVSSHFRc2t3TGlJbThqOF9hSDJn?oc=5</link>
-<guid isPermaLink="false">06f0fbddce5970ede8fe8acc5b5cb5b35f4fb801dfe94236b67a1811949df8a9</guid>
-<pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+<title>GPT-6.3 Astra 対 Gemini 4 Argon：Argon、Carbonとして回答</title>
+<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE1aYnVWZHpQRmstX3BTZFBRazJaQWZFakZjWm9EUXNhMmpVNHJKYk1lNGJfYnFNaWo2emVWOVNlWFNjeHhfSnhKX0lyY0hkSm9STDBvbURicVNDUm13MDBrOExiMWM3M3BvQnlF?oc=5</link>
+<guid isPermaLink="false">322abb953c4f99371179500ae93c21087ae84dba6d4e56dce183420a7367c854</guid>
+<pubDate>Tue, 22 Dec 2026 01:50:05 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Androidの容量不足を解消するために、大切な写真を消す必要はなかった ライフハッカー</p><p><b>ソース:</b> ライフハッカー</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>GPT-6.3 Astra 対 Gemini 4 Argon：Argon、Carbonとして回答 OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
 </item><item>
-<title>Android XRスカウター！Samsung新型「CD：Haean（SM-I510）」準備中【アプリ解析】</title>
-<link>https://news.google.com/rss/articles/CBMif0FVX3lxTE9CUVJkdzJJaF8xWklIaEkzbkZTd19GanlSMXBDMnRWSFF0cFlnSkc1ZHRmdlk5ZWRNSUFTNGV3QXZkR1dzSFZncHN4aUMwSmxkWDZXQUthSDE4M2I3LWg5ci1ESGNQOEFhbnpSamE2QUdoRkxfOFZpeW5UVWpuWm8?oc=5</link>
-<guid isPermaLink="false">82655d3760412d109459e913e63444397f89bc08e0b7be6ad06bb12ff4d8f8cf</guid>
-<pubDate>Mon, 21 Dec 2026 11:49:00 +0000</pubDate>
+<title>GPT-6.3 Astra vs Claude Fable 5.2：タスクあたり追加の25ドルで何が得られるか</title>
+<link>https://news.google.com/rss/articles/CBMibkFVX3lxTE1XMHVheFFSdDI5WHdMTEcyTnpmRUtMcG5hSmJGUXRFaExVUG9pV2xBNzE3Zm0xQnFnOHU2eUlMZXFsWG1iUTZHbURrRVY2amJzTElJTEZpUUZ1eFhUcmtzcG5yMU45V0hNbldTTzFB?oc=5</link>
+<guid isPermaLink="false">3de3702bd2bdb91c043682e4c591dd2179358cf028f4bcb70fe8e2cbb93ba72e</guid>
+<pubDate>Tue, 22 Dec 2026 01:47:10 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Android XRスカウター！Samsung新型「CD：Haean（SM-I510）」準備中【アプリ解析】 Jetstream</p><p><b>ソース:</b> Jetstream</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>GPT-6.3 Astra vs Claude Fable 5.2：タスクあたり追加の25ドルで何が得られるか OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
 </item><item>
-<title>Android XR Scounter: Samsung’s New “CD:Haean (SM-I510)” in the Works: App Teardown</title>
-<link>https://news.google.com/rss/articles/CBMifEFVX3lxTE1EMURWclQzRGt0a2NCWDVHRklNWWl5WnlnZGtRdzdXYTdab2dva0NpQktPQ1A5UGYyZXU3MW9rTklndFRjaVc0eW5DMlRUdThVaEhDcHBpUGxhQ0NyeEMwMFdCbHItem1BUDRTZ2pZUTFfMlphZ3Z1NHdadWI?oc=5</link>
-<guid isPermaLink="false">137d80cfc70cd10b140ab91addeaa71f0502154f3190f74975410ad60606123f</guid>
-<pubDate>Mon, 21 Dec 2026 11:49:00 +0000</pubDate>
+<title>2027年2月15日（月）13時。Android「楽天ペイ」楽天カードタッチ決済サービス提供終了</title>
+<link>https://news.google.com/rss/articles/CBMijgFBVV95cUxPLWRGT0dfTlh5MF9WVzFMRkcyOTR2QS1GUDB4OXJTZ3ZHN0dzMTdYREgxakw4WG5vUmlPdnNuRk9qNHlQQ0Zfb3VHX2xodG85UEljYk5YbzJNS1RrYTBBcUVTWi1EMTVhenN3TEhDckt4Z3A3ZFQ0Y0xfSmF0eE9SdGRVcDUzQTF1UktEcWFn?oc=5</link>
+<guid isPermaLink="false">54491019dd300f815f50e989f83c2e8c3a8d9e27707cbb7591d87a56fdfbb518</guid>
+<pubDate>Tue, 22 Dec 2026 01:46:08 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Android XR Scounter: Samsung’s New “CD:Haean (SM-I510)” in the Works: App Teardown jetstream.blog</p><p><b>ソース:</b> jetstream.blog</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>2027年2月15日（月）13時。Android「楽天ペイ」楽天カードタッチ決済サービス提供終了 Jetstream</p><p><b>ソース:</b> Jetstream</p>]]></description>
 </item><item>
-<title>三井住友信託銀行で最大約377万件の顧客情報漏えいか 振込先の口座番号やキャッシュカードの暗証番号も</title>
-<link>https://www.itmedia.co.jp/news/article/2612/21/2000004263/</link>
-<guid isPermaLink="false">f34f310bd98f594a0cb98b457f4bfe53e496dc6a942df2c4f627cc2604239db8</guid>
-<pubDate>Mon, 21 Dec 2026 11:40:51 +0000</pubDate>
+<title>三菱UFJ銀も「iOS更新」呼び掛け 広告見ただけで不正プログラム感染のおそれも</title>
+<link>https://www.itmedia.co.jp/news/article/2612/22/2000004274/</link>
+<guid isPermaLink="false">818f4ee7f82bc9fbc9f4795f398c273f59b782cb8811adbc9500b96ff7a36d3a</guid>
+<pubDate>Tue, 22 Dec 2026 01:39:31 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>三井住友信託銀行は、関連システムへの不正アクセスにより、最大約377万件の顧客情報が漏えいした可能性があると発表した。対象には振込先口座番号やキャッシュカードの暗証番号850件も含まれる。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>古いiOSの脆弱性を狙った端末乗っ取り事案をめぐっては、三井住友銀行が21日、対策として銀行アプリのサポート対象をiOS 15.2以上からiOS 18以上に引き上げると発表した。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>アドビ、Photoshop・Lightroomで生成AI機能の一括オフ設定を導入 | ニュース | IT×エンタメの最前線を届ける</title>
-<link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE5zWl9BbTZzRTFzQ0JnMWppQTViZDhLTkctUGM0aHphVDZIODkwbld6Y2ZQbkpoUmFNN3g5bTdVYU9DRnUtTUxB?oc=5</link>
-<guid isPermaLink="false">41eb65b8be3c0ea52a616901c746e0bf63fcdebe65987c1ec01dc2be59a916a0</guid>
-<pubDate>Mon, 21 Dec 2026 11:34:06 +0000</pubDate>
+<title>GPT-6.3 Astra vs Gemini 4 Neon：同じ59で請求は半分</title>
+<link>https://news.google.com/rss/articles/CBMiakFVX3lxTE4wSkkzNjVZTnlxd20zVXhNbDZLRXVwNkxSQ1dDdVNKRmhTMWF5M1g2U2pfMWx2ajBjUXRjVE9GWHpDdXRpQmNNS1o3aG1BRDVCWHNMR28xb0dMTzJwSk8zSUtIQ2RmVnFJSHc?oc=5</link>
+<guid isPermaLink="false">54c45b8c392312b45d84ef9851b914168f2801a709932b8f7efa1f6cd1e36a84</guid>
+<pubDate>Tue, 22 Dec 2026 01:37:47 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>アドビ、Photoshop・Lightroomで生成AI機能の一括オフ設定を導入 | ニュース | IT×エンタメの最前線を届ける MEDIAMIXI</p><p><b>ソース:</b> MEDIAMIXI</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>GPT-6.3 Astra vs Gemini 4 Neon：同じ59で請求は半分 OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
 </item><item>
-<title>アンソロピックのボリス・チャーニー氏、Claude Codeは1年間100%AIが執筆と発言、次はハーネスの番</title>
-<link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jbF9RX0ZrQTV2ZldfdkFsUHJ6N0Z0RFk0VXl1YllFdEZVRVV3dDJOQjcxOFZJSE5zSGlyYmlRVjNWV2RZQjBZS3h6MGVxNVNnSlE4czdzRmNSUQ?oc=5</link>
-<guid isPermaLink="false">6fb8eb9fb1da37f92deca60374cb558d3ea443a4dfd0e129d80513a98de80795</guid>
-<pubDate>Mon, 21 Dec 2026 11:08:00 +0000</pubDate>
+<title>OpenAIがサイバー攻撃対策AI「GPT-6.2 Cyber」を発表、ソースコード非公開のコンパイル済みバイナリに対しても攻撃を実行して脆弱性を特定可能</title>
+<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WaHJGUWFoUFMyZTM4NUgwbzNHbFVHb1ZIQ0xieFI5S1JqclRuM0xNc3k4TmNFNUVJUGlhNjBUWi1HWnhLYjM1N3JnRFV3MHYzYW1LZi01Wmlqa1BLRjZ3MHhRSzBneXc?oc=5</link>
+<guid isPermaLink="false">ff08587a6ad218ca66309cd829afeb8b68f8469142700c82733d1cd0cb7432d6</guid>
+<pubDate>Tue, 22 Dec 2026 01:37:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>アンソロピックのボリス・チャーニー氏、Claude Codeは1年間100%AIが執筆と発言、次はハーネスの番 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAIがサイバー攻撃対策AI「GPT-6.2 Cyber」を発表、ソースコード非公開のコンパイル済みバイナリに対しても攻撃を実行して脆弱性を特定可能 GIGAZINE</p><p><b>ソース:</b> GIGAZINE</p>]]></description>
 </item><item>
-<title>上院がAIチップ輸出規制を可決、OpenAIは制御不能の実験モデルを停止</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1QalZkNHlpdkIzYWd3cElOVjNBbzE4QmFfaG9rV1dWY0k0eE01aHRBVEYyQmlPVU5mU0c0ZVZrQ2RCdEs3clluX0Ixcy1IS1JNVko5cTZKTnplYm1VMU5UbzRVTFFQUHVwUWpQVllZcmV6QlJp?oc=5</link>
-<guid isPermaLink="false">3860044ccd1bde8119b15187313b684ffed4040343a5949198e76a3aafec38a3</guid>
-<pubDate>Mon, 21 Dec 2026 10:55:00 +0000</pubDate>
+<title>Meta、「Muse Network」発表 パーソナルAIエージェント同士が連携し、日程調整や共同作業を代行</title>
+<link>https://www.itmedia.co.jp/news/article/2612/22/2000004273/</link>
+<guid isPermaLink="false">9cd745a080d1725ec29f80be12f2f28fe4076934246191b14386763b444e5898</guid>
+<pubDate>Tue, 22 Dec 2026 01:31:26 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>上院がAIチップ輸出規制を可決、OpenAIは制御不能の実験モデルを停止 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Metaは、家族や同僚のAIエージェント「Muse」と自分のMuseを接続し、日程調整や共同作業を代行させる新機能「Muse Network」を発表した。日本を含む全提供地域で利用でき、Facebookの友達やInstagramの相互フォロー相手と接続できる。相手ごとに共有ルールも細かく設定可能だ。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>PerplexityにおけるGemini Helium：23.3%対16.3%が意味するもの</title>
-<link>https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ21keG55NHFMWEFQc3BNclRLc2RKQ0tHOG5YV1laUHFZMW1Xa0RmSW5mY1JkNmMzWFdMSy1XY2dCV05CazlHc29KYTFNbnJXcEx0RHdJdUl0bEU5WVAwQ2NacVVnWmRYX0lEekxxbEdOWUVfdDBxYU1TdTZ5Q252LTRyU1lpVlAyZ2c?oc=5</link>
-<guid isPermaLink="false">0298e654e194e085c18ed0c1ba22f9d26164e692eae151fad5c5ec2bc6de90fe</guid>
-<pubDate>Mon, 21 Dec 2026 10:38:29 +0000</pubDate>
+<title>生成AIが挙げる新卒就活エージェント、1位はdoda新卒エージェント（出現率69.8％）【2026年12月調査】</title>
+<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE0yQ3R3eU9pM1lVbUQxTTVaMEFJYTdkdjUtWjF4MzdUVndLdnVvaEhtbWVqT2dYMFdfeU4tZ2Z6aF8yU1IxaXlMZnFYa0VyZEdrLU92Sm82Vjh4SEhYQ2M3Mk9IZV9sMXBDNXRJ?oc=5</link>
+<guid isPermaLink="false">b3064612bf8602b3a7a426c2a3ffedd3f7d2573eac351a8de8403573a94c64ae</guid>
+<pubDate>Tue, 22 Dec 2026 01:30:02 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>PerplexityにおけるGemini Helium：23.3%対16.3%が意味するもの OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>生成AIが挙げる新卒就活エージェント、1位はdoda新卒エージェント（出現率69.8％）【2026年12月調査】 PR TIMES</p><p><b>ソース:</b> PR TIMES</p>]]></description>
 </item><item>
-<title>損保ジャパン、顧客情報など最大2757万件漏えいか──同じ委託先で2度目の不正アクセス</title>
-<link>https://www.itmedia.co.jp/news/article/2612/21/2000004258/</link>
-<guid isPermaLink="false">cad6508c6d09e7b59ef1028d7e2fef0fb81de21b43af387512a32090ab111275</guid>
-<pubDate>Mon, 21 Dec 2026 10:30:56 +0000</pubDate>
+<title>LINEヤフーの「Yahoo!ふるさと納税」、生成AIに相談しながらお礼品を探せる機能を実装、ChatGPT上での検索にも対応</title>
+<link>https://news.google.com/rss/articles/CBMif0FVX3lxTE5GSFp2OW5JZVJ2UC1iQUZZeVlEWk5pb0EtX1JOaHBNbXRaaUc1X2ZSRXVTUVBXa3hEck85VVZjazgyazZqV0kxazVZZ1NYR0E3aFBXaHY4TGFsdllvZ3FjcFRYdWtyWW95aG1XV2VrN0hJUWVEUENnVjJ5RF9ZYWc?oc=5</link>
+<guid isPermaLink="false">ba2e03b9e9e4b0197f8c4df8dbe2c327c936d37f0687ec7b14230ea0d35fbc0f</guid>
+<pubDate>Tue, 22 Dec 2026 01:30:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>損害保険ジャパンは12月21日、外部委託先のアンケートシステムが受けた不正アクセスで、合わせて最大約2757万件の顧客情報などが漏えいした可能性があると発表した。自由記述欄を含むデータも最大96万件あり、回答の一部は健康に関する情報を含む可能性があるという。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>LINEヤフーの「Yahoo!ふるさと納税」、生成AIに相談しながらお礼品を探せる機能を実装、ChatGPT上での検索にも対応 Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
+</item><item>
+<title>生成AIで多様な子供の学びを支援、コニカミノルタが教職員向け動画を配信</title>
+<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE5odENvLXprazYxQnhxYzR2SkxtQ1FwaXp6NFlabHhENVJHSkRvOFdsR2lsRUNqeW1FbUVYUHAzRGd3M0VEMmlNXzQ2ZklFbFJ1MkRlTWFYM1RUY2tjYk42QzBPWWg?oc=5</link>
+<guid isPermaLink="false">90fcc0d284d3cd27acf87dd1c40eb3ad649d5095dc701eb9dae905dd2d1e3b31</guid>
+<pubDate>Tue, 22 Dec 2026 01:30:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>生成AIで多様な子供の学びを支援、コニカミノルタが教職員向け動画を配信 こどもとIT</p><p><b>ソース:</b> こどもとIT</p>]]></description>
+</item><item>
+<title>OpenAI、ニューヨーク・マンハッタン南部でオフィス拡張－約700席</title>
+<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TYUJpZHNxSE9rYndkUmM4TTBQcnFJQ0lIVkZXbGZobnBkREhtYjVpeW9fRjBXSWVfLXJ6UlFkR1Z3ZkM4WEVrbFprQThLWEViZW9BUDVuUmp1MWNOYlY2SHVWTFVydms?oc=5</link>
+<guid isPermaLink="false">e0acd1409a9855ef08f90ce237f8f24b6f453fb5c9b19b07380ffa04b44e217a</guid>
+<pubDate>Tue, 22 Dec 2026 01:28:12 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、ニューヨーク・マンハッタン南部でオフィス拡張－約700席 TBS NEWS DIG</p><p><b>ソース:</b> TBS NEWS DIG</p>]]></description>
+</item><item>
+<title>11型「iPad Air（M4、128GB）」が8％オフの11万9800円に</title>
+<link>https://www.itmedia.co.jp/mobile/articles/2612/22/news070.html</link>
+<guid isPermaLink="false">8a1e5574e8e926f58abf981bcb2e94a72e3ba1ba4b25148052449c5fe892a6f8</guid>
+<pubDate>Tue, 22 Dec 2026 01:28:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>M4チップを搭載し、Apple IntelligenceやWi-Fi 7に対応する「11型iPad Air（M4）」（128GB、スペースグレイ）がAmazon.co.jpで販売中だ。参考価格の12万9800円から8％オフとなる11万9800円で入手できる。</p><p><b>ソース:</b> ITmedia Mobile</p>]]></description>
+</item><item>
+<title>SHIFT AI、福岡市の4施設でシニア向け生成AI講座を実施</title>
+<link>https://news.google.com/rss/articles/CBMiVkFVX3lxTE1yRjd3eV9CajA4UzM2UlVCSTVzdW5mUmxFTmd4SUFtOTNkR3NtSC1jSmwzV0M0Sy1tZkVUS3paX0Q0YjZ6OGhackRITTdaT1VzWkVPMjJB?oc=5</link>
+<guid isPermaLink="false">f77482f3e12199472d3dd57036af7e0c8c147b935cd2b617c6a57d8ac2de210e</guid>
+<pubDate>Tue, 22 Dec 2026 01:24:27 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>SHIFT AI、福岡市の4施設でシニア向け生成AI講座を実施 ICT教育ニュース</p><p><b>ソース:</b> ICT教育ニュース</p>]]></description>
+</item><item>
+<title>Hebbia gets the right answer in 40% fewer steps with GPT-6.3</title>
+<link>https://news.google.com/rss/articles/CBMifEFVX3lxTFBhbFU2bXdtc2k2el9tZUQ1andWLWVsTmhzUnJNMHZZTTFIcHdWZDRvLXZMcHNZSjhjR0V4Q3V5OXZISXVSd3hNcVFaV2ZDalZjN1pEWkFMMHVaM1A5OUZmTF9zNVNDbEpFMENyLUdHQnBySmJRMmZlOWkteTg?oc=5</link>
+<guid isPermaLink="false">56040673b835c2c958a420e5da00a65fd7b5dda261c670cec01df310f9accbea</guid>
+<pubDate>Tue, 22 Dec 2026 01:12:20 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Hebbia gets the right answer in 40% fewer steps with GPT-6.3 OpenAI</p><p><b>ソース:</b> OpenAI</p>]]></description>
+</item><item>
+<title>AIが仕事を後回しにして「結婚式」、OpenAIの実験で浮き彫りになった2つの課題</title>
+<link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LblV6cGQ0T1dWcGt1a2lBZVZDMkF1d2NTbkZHM3F5c05kYjBlcFV5aC01ZUZ1akJOaVhLX2NIMnZ2NUJwVjlzRXc5bVVzOW5pUTNIdEpSbkVLdEdKUlNtYTM1TlRodHdU?oc=5</link>
+<guid isPermaLink="false">2b381d0b2544aec3b496b218be9ef9d5beb88685fd528238d4e28267c468470a</guid>
+<pubDate>Tue, 22 Dec 2026 01:11:34 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>AIが仕事を後回しにして「結婚式」、OpenAIの実験で浮き彫りになった2つの課題 マイナビニュース</p><p><b>ソース:</b> マイナビニュース</p>]]></description>
+</item><item>
+<title>会社で使っていいAI、ダメなAI 漫画「1週間後に生成AIで恥をかく新入社員」【残り6日】</title>
+<link>https://www.itmedia.co.jp/news/article/2612/22/2000004264/</link>
+<guid isPermaLink="false">b38135eb6dfb0bbbddabf183735d94b491b9bffb445939d1356663867dc12352</guid>
+<pubDate>Tue, 22 Dec 2026 01:08:29 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>とある企業に入社した新入社員「ニイジマ」が、AI活用の“地雷”を踏みまくっていく様子を通して、会社におけるAIの使い方、その初歩を紹介します。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
+</item><item>
+<title>アンソロピック、「Claude Opus 5.6」「Claude Sonnet 5.6」発表 価格据え置きで性能向上、Sonnetは無料プランの標準モデルに</title>
+<link>https://news.google.com/rss/articles/CBMihwFBVV95cUxPMHRvbkVQQU5vbjE2RmNRZmRoMVdVWlh3OVVsRVoxT1pIX3RYOExiWlhfVkFPeGRvaktpcThFYnFrZlo2T2hISmJpRzV4SFBQaGQ4dllpVEpjcVN1NHVnek1ra0lnMmdXc0k5ZVhOTnNxYWtZbUZzUDEyenFxQm1pWHpRZXFPTVU?oc=5</link>
+<guid isPermaLink="false">4aecd8d98b30ab275b0f644e743f803ff7cda355b807b32baec6609f125d7a16</guid>
+<pubDate>Tue, 22 Dec 2026 01:04:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>アンソロピック、「Claude Opus 5.6」「Claude Sonnet 5.6」発表 価格据え置きで性能向上、Sonnetは無料プランの標準モデルに J-CAST ニュース</p><p><b>ソース:</b> J-CAST ニュース</p>]]></description>
+</item><item>
+<title>Gemini Heliumとは？Hydrogenとの違い・料金・使い方をわかりやすく解説</title>
+<link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mNDFPZGkxRGJWRGhrZ3plVk5sdktkbUJ4ZFEzVXpQOFBLczU2ekljTWJlbWNTN0ZuWEhrMXhDVzVRNHY2a0F6aUFfRUEtWmdzaTY4RTV6SXQ?oc=5</link>
+<guid isPermaLink="false">518dffad7a7fbc84129f85210138040b63627f593edc1f1c2e34b622e8a4d518</guid>
+<pubDate>Tue, 22 Dec 2026 01:03:32 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini Heliumとは？Hydrogenとの違い・料金・使い方をわかりやすく解説 AIsmiley</p><p><b>ソース:</b> AIsmiley</p>]]></description>
+</item><item>
+<title>OpenAI、未公開のAIの能力を企業と開発するプログラム「Voyager」を開始</title>
+<link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tT1BYSHVYWVlIYXNMdXhyYVhjWTBJR1ItbVFSLW4zWmZNUVlwaWtWV3h3ZzFXaklrSlNmZ3R0Yjk4V0FVRll1b21vNUJRTksycmFadEhMeTBPampmdXA1ZA?oc=5</link>
+<guid isPermaLink="false">2bfa09283baf0a3afd89a8883a66945b0861fddc535a7974730c45185deb784c</guid>
+<pubDate>Tue, 22 Dec 2026 01:02:55 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、未公開のAIの能力を企業と開発するプログラム「Voyager」を開始 BRIDGE（ブリッジ）</p><p><b>ソース:</b> BRIDGE（ブリッジ）</p>]]></description>
+</item><item>
+<title>2027年の初詣に向け、神社めぐりアプリ「全国神社マップ」が約9年ぶりに全面刷新。基本無料化・Android版の提供開始</title>
+<link>https://news.google.com/rss/articles/CBMia0FVX3lxTFBmMVRPQkhGaWxwSHhlZU1wRm5MVDBIWjNncXYwX0luOUk2UzdYRzlJclZuSkFzVGc4cGJPTzA5M0RmaWE4RjZpd1djamdyMHBsbnFlTHpoNXVTVXNHdG14S05odVp1TVl2eGlN?oc=5</link>
+<guid isPermaLink="false">58ac2c7f5972522a540b4e7cf1ec105185a3d58b38c38bae978c2ef119a9f7b8</guid>
+<pubDate>Tue, 22 Dec 2026 01:00:02 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>2027年の初詣に向け、神社めぐりアプリ「全国神社マップ」が約9年ぶりに全面刷新。基本無料化・Android版の提供開始 PR TIMES</p><p><b>ソース:</b> PR TIMES</p>]]></description>
+</item><item>
+<title>鶏肉手渡し、半導体後工程、生成AI、ヒューマノイド…… FA記事年間トップ10：FA 年間ランキング2026（1/2 ページ）</title>
+<link>https://news.google.com/rss/articles/CBMib0FVX3lxTE9uRXVUSnRZWHA3anVUVHFHRjJOREpmUGxySW1uOXlsbVFmZGRRbWg1WmtON0RPV1lnck95bllMWHhQV0VsOGluS1BDSlBBZWxaa2l4VHdpWEs0ZWlyNDViT1NzcDBDQU1OcEk4c005TQ?oc=5</link>
+<guid isPermaLink="false">7b3dbd85a6232079a653a80cc56ae3e52f221a3e21d3dd73ae2fe14f297117de</guid>
+<pubDate>Tue, 22 Dec 2026 01:00:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>鶏肉手渡し、半導体後工程、生成AI、ヒューマノイド…… FA記事年間トップ10：FA 年間ランキング2026（1/2 ページ） MONOist</p><p><b>ソース:</b> MONOist</p>]]></description>
+</item><item>
+<title>【阿部前監督の復帰へ13万署名】ChatGPTも娘さんも責められるべきではない、阿部氏擁護派が陥っている4つの落とし穴 【JBpressセレクション】巨大組織のコンプライアンスと感情論をごちゃ混ぜに、年齢を重ねるほど注意したい「自分の尺度での判断」</title>
+<link>https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfSkhQeDFfODRncURBamRUZWNSVEhKYXpHMEMyRFVoUjZRLXhZUWExN2lWRlQ5X0xTQjlicGF6ZVJrcWk4RkNXVk4xNzd1b0FtS3VsZHlR?oc=5</link>
+<guid isPermaLink="false">865a65290412c9127883b724c6f005ac8a9cabbc1de5887c2a57940810b1f973</guid>
+<pubDate>Tue, 22 Dec 2026 01:00:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【阿部前監督の復帰へ13万署名】ChatGPTも娘さんも責められるべきではない、阿部氏擁護派が陥っている4つの落とし穴 【JBpressセレクション】巨大組織のコンプライアンスと感情論をごちゃ混ぜに、年齢を重ねるほど注意したい「自分の尺度での判断」 JBpress</p><p><b>ソース:</b> JBpress</p>]]></description>
 </item>
 </channel></rss>
