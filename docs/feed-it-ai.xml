@@ -4,272 +4,321 @@
 <link>https://example.invalid/</link>
 <description>個人用ニュースフィード</description>
 <language>ja</language>
-<lastBuildDate>Tue, 29 Dec 2026 16:54:20 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 02:56:09 +0000</lastBuildDate>
 <item>
-<title>米Google、生成AI「ジェミニ」のコード流出 サイバー攻撃で</title>
-<link>https://news.google.com/rss/articles/CBMibEFVX3lxTE43SHRob1FtUVAzLUhRZVZ1TXlTaER1TndKVEVhaEFFYjJXRUtmXzcxVVlwbjlMeEVReDVhR1NLUGR5R19iMHN2d184eFpESVFRTGFIQ1ZvbnlJT0o4Nng0cUhfSDJiQ08wcDhQMQ?oc=5</link>
-<guid isPermaLink="false">806dbf6ac9afe017806c35e56a8ce7a9e2c383baa16d932625a9c3fd5b1c3208</guid>
-<pubDate>Tue, 29 Dec 2026 16:36:16 +0000</pubDate>
+<title>OpenAIとAnthropicの元研究者7名が宣誓供述書でAI安全審査の形骸化を証言 — CEOが安全対策を「安全ピンとガムテープ」と認識</title>
+<link>https://news.google.com/rss/articles/CBMibkFVX3lxTE9HQU9xYnJIczZsUURjS0x2ajBWQTc2QW1ZNHlSMG5ibXpubkZtcjNtaWJIU2RRMk1fbjhzXzRaUzVfNDFlbE1DNFZIa1c1S0hnYjVrb0sydFB5MmJEcWstTnRXclU4X0ZIcW52ak53?oc=5</link>
+<guid isPermaLink="false">fbf20885c8bde92330e0081f5d684ed35973876894fc341f72813d67548d19c9</guid>
+<pubDate>Wed, 30 Dec 2026 02:36:06 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>米Google、生成AI「ジェミニ」のコード流出 サイバー攻撃で 日本経済新聞</p><p><b>ソース:</b> 日本経済新聞</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAIとAnthropicの元研究者7名が宣誓供述書でAI安全審査の形骸化を証言 — CEOが安全対策を「安全ピンとガムテープ」と認識 ai.freelance-job.com</p><p><b>ソース:</b> ai.freelance-job.com</p>]]></description>
 </item><item>
-<title>Gemini 4 CarbonとHydrogenのコード窃取、Googleが不正侵入を確認</title>
-<link>https://news.google.com/rss/articles/CBMif0FVX3lxTE9NcWh4cXgtU1RLMEhvZ09kTXEtQmJCX2JQS3MxVEJUUEhtVUNlTF8zek1MMW44UE5ZWmUxUXF0RzJsYm1TaVZpZVA3My1NZnRudDdrQ2xOY1ZVb05udnNNYWJDUzVacTR3Q3V1NGpRZGRuRHJNUHhTSXlieWdEeFk?oc=5</link>
-<guid isPermaLink="false">68be92907a7fa1ed83782c06b885e2d62b11730d7861f3ba77ac5321194701bc</guid>
-<pubDate>Tue, 29 Dec 2026 16:21:39 +0000</pubDate>
+<title>365バイトのコードでロボットのペン回しを実現、OpenAI研究員の翁家翌氏が「ヒューリスティック学習」路線を検証</title>
+<link>https://news.google.com/rss/articles/CBMidEFVX3lxTFBjeWRMdzB0WENiNjVxa3RIUE1JRGN2TmdlaXlBMUJ6VjdYTWlMZzNaTDVCc0VIMElSZmFaVGx1VF81TE5Ua1pTenNXNW9MZnpYdTczMWJFU193dkc1OUpaV1JpajNEMlNaYmNXem5MNUFIZ1Bp?oc=5</link>
+<guid isPermaLink="false">4500e7e962507beba54106069f941a0b3d7284395f71cb27d97a2cebac711e78</guid>
+<pubDate>Wed, 30 Dec 2026 02:05:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini 4 CarbonとHydrogenのコード窃取、Googleが不正侵入を確認 Pasquale Pillitteri</p><p><b>ソース:</b> Pasquale Pillitteri</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>365バイトのコードでロボットのペン回しを実現、OpenAI研究員の翁家翌氏が「ヒューリスティック学習」路線を検証 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
 </item><item>
-<title>アンソロピック株、AI支出が明暗を分けアルファベットを上回る</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE9SNkNUTkVQSUxDQzB3a3czWkxSXzZQMWhaWnFZNVBjN0w5aWxCeFdQVkdSNWMxZkJmMU1LUmVtQkNWbUU1N2hKaWlVT2toNDdVWnFNYWRseHQ4endhWWphcXhtd1NjdUx3WnRpMTVlMF9lNDFt?oc=5</link>
-<guid isPermaLink="false">f951df8865a29f3bf97eb39f474a8700696cfb59f6429cc764d23450bc2b7fe9</guid>
-<pubDate>Tue, 29 Dec 2026 16:05:00 +0000</pubDate>
+<title>音声つき動画生成AI「MAGI-2」の重みが公開！有志ノードで家庭用GPUでも動作</title>
+<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UVW5mcl9fWHA1RWJkdHo3Z0d0cmVnb2dhWk1xTXdHX0wzTVBfeHp6S3FhQzF3NGx2QlNoVUpZci1sUjdaM3RZVDFaTTktNFNDbXlN?oc=5</link>
+<guid isPermaLink="false">e34cede77ccb4665927b936f2f530fdef21179fdf085c6e2b698ed3f64eef14f</guid>
+<pubDate>Wed, 30 Dec 2026 02:00:58 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>アンソロピック株、AI支出が明暗を分けアルファベットを上回る BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>音声つき動画生成AI「MAGI-2」の重みが公開！有志ノードで家庭用GPUでも動作 CGinterest</p><p><b>ソース:</b> CGinterest</p>]]></description>
 </item><item>
-<title>ChatGPTはAppleにとって新たな悩みの種となっている。</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE9mbndSbzVmTFZoWnFqSzEyamNlWS1iblJUUTZxVkRfblRlajlVRGpQR3NZQ2NEbW5INkx3RnZvM3Iybk54cFZwNktFUVc1Z2taLWFiY1JFZzRfeUVaa0ZIcXVGUFRXM3JnMjlxbjNrbkptaDdz?oc=5</link>
-<guid isPermaLink="false">94681341bcfd9d0d848feaedf9fdc68da097b93aeea723d6d599be6ee83c6e6a</guid>
-<pubDate>Tue, 29 Dec 2026 15:57:01 +0000</pubDate>
+<title>生成ＡＩジェミニのコード盗難</title>
+<link>https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ybUx0WUk4Q01KcFVqU3NhQjJXWFpnUHBjOFRLYnU3VjBwcklwdXJfT2c3dUs4N2Z5RC1Ha0JVNEZJNlJfd1NCbVVNNkRCczJPN3RkM2VNMFE0Zw?oc=5</link>
+<guid isPermaLink="false">19a7600f8e4190d1eec8c767a7d49ec7f75e00e55aa92c105b65520aeb7698bf</guid>
+<pubDate>Wed, 30 Dec 2026 02:00:43 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>ChatGPTはAppleにとって新たな悩みの種となっている。 Vietnam.vn</p><p><b>ソース:</b> Vietnam.vn</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>生成ＡＩジェミニのコード盗難 中国新聞デジタル</p><p><b>ソース:</b> 中国新聞デジタル</p>]]></description>
 </item><item>
-<title>🚨【速報】Google、クリスマス期間中にハッカーがGemini AIモデル2 つからコードを窃取したことを確認</title>
-<link>https://news.google.com/rss/articles/CBMirAFBVV95cUxPUUViVkZTdVRHVFNkdU1YWDN1V3NOUlVuNy0ySTdLQUNRcEx1emRibWk4Z1BoLVVEdjJvdzNaR3M5RTgwWkJTTWF0YlRCWGZTdDd1NktGczJRNUtqbE11YnFkbzk5QUNYeHNCSHVhaDh1cmNyMXRjb2k4V3BvbENGTVd1cDg2Q2RucDl4dVc1U2d4MHNvMkhPZDZPVVFTeV9odFdIUEQtM2Z2ODBP?oc=5</link>
-<guid isPermaLink="false">fb0f44ef033dbbcbedc9f3724d03bb9eb1da77f16db1564eaaf431deb6041d9f</guid>
-<pubDate>Tue, 29 Dec 2026 15:56:23 +0000</pubDate>
+<title>グーグル、最新AI「Gemini 4」のコード流出 マスクらAI企業トップ5人が2月に米議会の公聴会へ</title>
+<link>https://news.google.com/rss/articles/CBMif0FVX3lxTFBjekxTajdOTGMyaG5PM3c4SUxxdlZzTjFHcmpHVjREcWNRQkRUM2NSelQ3cEFzeXJWdWZoYm5pQ2hlV1hXSm1ucExjR1VabGZONW51cFRVdnZzZUdfS1lTS21DbnVwX2RHc3lzSWtKWmUxX1BXNy1YcjFId0ZOX00?oc=5</link>
+<guid isPermaLink="false">f2991fe77357bd105360d31724848c7a00059ca2782cb8e068c7863b65261c50</guid>
+<pubDate>Wed, 30 Dec 2026 02:00:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>🚨【速報】Google、クリスマス期間中にハッカーがGemini AIモデル2 つからコードを窃取したことを確認 Moomoo</p><p><b>ソース:</b> Moomoo</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグル、最新AI「Gemini 4」のコード流出 マスクらAI企業トップ5人が2月に米議会の公聴会へ Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
 </item><item>
-<title>グーグルのシステムにハッカー侵入、AIモデル「Gemini」のコード盗む</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1iaTBkMWFhTEVEckIwb3MxNUw1YVFKZlI1SEdmT19CZlpvQ2Z2SlNSN0RINVkyZTUtWkVOeHVsdFBlNHRxZWVEcmZHYWJGYUk5R2RxZktCTldkaVl0VkN5Smo0M1Vwd3huYVBuQ1M5aDJiOVRM?oc=5</link>
-<guid isPermaLink="false">89905e10a269c1c3ddca592b9aa57b8cc7e5e1c180630f365161936a3a932829</guid>
-<pubDate>Tue, 29 Dec 2026 15:52:08 +0000</pubDate>
+<title>「顔に平手打ちを食らったようだった」。OpenAI会長ブレット・テイラーのキャリアを変えた、サンドバーグの助言</title>
+<link>https://news.google.com/rss/articles/CBMiggFBVV95cUxPbDNCTFVqZUUtY3B2dVk3ckMzOV9ZUXA0Z0tmRUdpZ3J2Y0YwbmtOanV0dHc2aWNiVG5hcVZqbmFTbmVXbThnc3ZJQTBrUXpmTkFadzA1amFueWx0M2Z5N0tDT3ZqbmxvakJyUUhLZjBIcUhOdXoxZVc2cW0tbG0zZnNn?oc=5</link>
+<guid isPermaLink="false">0672655c1c6f4194cb05576b582a5ee7646ea7bee545867e0c7a2ee5efee6a55</guid>
+<pubDate>Wed, 30 Dec 2026 02:00:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグルのシステムにハッカー侵入、AIモデル「Gemini」のコード盗む TBS NEWS DIG</p><p><b>ソース:</b> TBS NEWS DIG</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>「顔に平手打ちを食らったようだった」。OpenAI会長ブレット・テイラーのキャリアを変えた、サンドバーグの助言 Business Insider Japan</p><p><b>ソース:</b> Business Insider Japan</p>]]></description>
 </item><item>
-<title>グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表</title>
-<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yaG1WRGljcGR1UElnRi1SczVlNGdSTkNxckRkZlpBOUtVbkFuczMxM21wc0VvNG5NVE95MUxPbXJobUZDb0FjZXBTYmFRYklFeXJN?oc=5</link>
-<guid isPermaLink="false">ba72629c70f91f64794f7cec4481af67c8822b6f82fe370029921b022cf364a3</guid>
-<pubDate>Tue, 29 Dec 2026 15:45:00 +0000</pubDate>
+<title>Android「Gemini」Computer Use展開へ【アプリ解析】</title>
+<link>https://news.google.com/rss/articles/CBMigAFBVV95cUxPb2sybHdUSkdHS1NqbHpudkVXZjJ3ZE9nem5iZHh4bHZtZWdvUF9MRFdoWWM0aGRlYWdWOGUtNGRUeW43T21pZDR5d0NlSVh3cjBtZmtFVHlBSjd2elZGVkt0RW9oWkF1YU1WT2hIUkMybU9nVTVWRkpJd1Q4cUlTVw?oc=5</link>
+<guid isPermaLink="false">64283720d0b84f4f414dbc953aae38311e500c2294b82530b88876b71ad0ae12</guid>
+<pubDate>Wed, 30 Dec 2026 01:58:33 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグル、Geminiのテスト環境に侵入され2モデルのコードの複製を取得されたと公表 ビジネス+IT</p><p><b>ソース:</b> ビジネス+IT</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Android「Gemini」Computer Use展開へ【アプリ解析】 Jetstream</p><p><b>ソース:</b> Jetstream</p>]]></description>
 </item><item>
-<title>グーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出（ロイター）</title>
-<link>https://news.google.com/rss/articles/CBMif0FVX3lxTFA1eHVTa0x1ZGxFdXQ3OVk4VjUxZEc0TVFiT015TlJaYkg1ZV9hbGVfZXFlUkJERUhVLTRIMUNUMWhLR0ZjTGUyYTJiYlN0Q0RMNTl2akdhNk8wM05DV0FjR1hNU2lYTDU5dVpaY2gtNTZrWWhBNF82UzBTekdwOGM?oc=5</link>
-<guid isPermaLink="false">0b8b8628743c18903f813d9fe714e9b32bde61c9316b634f5724b61c161a0820</guid>
-<pubDate>Tue, 29 Dec 2026 15:31:53 +0000</pubDate>
+<title>「Gemini」2モデルのコード流出</title>
+<link>https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoclotWnZtMk5KWkstSXRsY29oWWpyMFlaSTduZXMySVNva294SnM4QXAycnh4TmVjUmM1enBDOUJFMVpwcWFZRGFvT2Z6NzFq?oc=5</link>
+<guid isPermaLink="false">93c526c8774d980f98c9d825c0281cc6ed2dd04f5e6e1073a84974535f6a967c</guid>
+<pubDate>Wed, 30 Dec 2026 01:53:17 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出（ロイター） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>「Gemini」2モデルのコード流出 Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
 </item><item>
-<title>グーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出</title>
+<title>Googleにサイバー攻撃、Gemini 4の2モデルからコード流出 AlphabetがSECに「重大なインシデント」として開示</title>
+<link>https://news.google.com/rss/articles/CBMiogFBVV95cUxOLVEtNTdESW0wZmJ0Mi1CdDNrTjR2c21sQWU4VDQzUlI3WnZNaFJYSUczQzgzU21IWFBGNldQODZxdllKOE1wNUVwRVg0Uk5Gd3ZQc1NBNUdaWjVWV05MdHpEaUtYX2p5TEQtTHN3VEUweGpXV1hySzBkclZ6QUIwUmp4bXh3eW1yZVRxX3VidkQyZnBhVTluT0hOU0FrNlRLaXc?oc=5</link>
+<guid isPermaLink="false">82acb5f9c293a2814a39f1a96298b99cc2242ec6bb8284ebcb94f951701b46c6</guid>
+<pubDate>Wed, 30 Dec 2026 01:52:43 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Googleにサイバー攻撃、Gemini 4の2モデルからコード流出 AlphabetがSECに「重大なインシデント」として開示 合同会社ロケットボーイズ</p><p><b>ソース:</b> 合同会社ロケットボーイズ</p>]]></description>
+</item><item>
+<title>グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で | ロイター</title>
 <link>https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjk3WWhQaVNIZlRyTVNOVktjT1c5WEthREQzVGlTd3hzQUl5c1hvRG5fdlU4ODNkN1dzNVJKSzU4VU0xU2ZycW9qbXFQY2RFaHlDQVB5TjNMbXJTMkFYa3ZYMVBFaUJaRzh2SlRQRWdIQUo3WFNYaVNRZl8zblcyYjE2NFh3OHFBWU56M3h3?oc=5</link>
-<guid isPermaLink="false">acd3c401c7b94e73358dd3d570aa9aa12cbf4b14be338da4fbb50e5008ddf8a8</guid>
-<pubDate>Tue, 29 Dec 2026 15:24:55 +0000</pubDate>
+<guid isPermaLink="false">fa886d44778b1ab596ff8c649cd2dd88e2b0b18be6def497078922de35dfa277</guid>
+<pubDate>Wed, 30 Dec 2026 01:51:08 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出 Reuters</p><p><b>ソース:</b> Reuters</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグル、生成ＡＩ「ジェミニ」のコード流出 不正侵入で | ロイター Reuters</p><p><b>ソース:</b> Reuters</p>]]></description>
 </item><item>
-<title>アンソロピック、Claudeデスクトップ版に非公開の追跡機能発覚で批判―端末設定やキー操作を調査</title>
-<link>https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oNTNrcm1LX3l0VjFNV0N1dFU0TWc4dHR4eEpiRWtnTEVPeDVyd1M4VFJQV25LR08wZVhJNXc3RGdxUVMtS0xmR3JjLXZuT1VIUUtWTjlrSWZyV0J1NldPOW05NNIBaEFVX3lxTE5uYzI4cTkwQ2xzeENBbWN0NXg4V1VfMzVTV3Btelo0Rmh6SG9pM19MSkdremZ4V1FiM1NTZTFMUnBiMnV3d3BOR3ZLOUtrdG1mcm9CWHgtNEMzbmJWclprZHoxaGxXY2JR?oc=5</link>
-<guid isPermaLink="false">32baeaae54466a26c1aab36740751a0496f2febb79462b9f9fc2c240a350c34a</guid>
-<pubDate>Tue, 29 Dec 2026 15:17:17 +0000</pubDate>
+<title>【生成AI利用の線引き実態】ITエンジニアの39.0%が「安全を優先して生成AIの利用を諦めた」</title>
+<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDlqSTlJUGF1S1gybXhPNU9xNlY2UWl1MXAyVEJpNE5yLUxjbi1JUVVweURCeG9XRkpjNXJQM1FEaXZYMUpRT25nd1hBZjYyUkJ6ZFAxYnU4R2hSTHVUTWtSeHhHMHA2Vm9oVHFiak1YMWE0Y3lXdnBaa044NDFLQ1VJcGgtTHFC?oc=5</link>
+<guid isPermaLink="false">58732f3d386c68d6c4ff41fb09e9566455854439d29f80e4c6859908c09f2319</guid>
+<pubDate>Wed, 30 Dec 2026 01:45:51 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>アンソロピック、Claudeデスクトップ版に非公開の追跡機能発覚で批判―端末設定やキー操作を調査 財経新聞</p><p><b>ソース:</b> 財経新聞</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【生成AI利用の線引き実態】ITエンジニアの39.0%が「安全を優先して生成AIの利用を諦めた」 北海道新聞デジタル</p><p><b>ソース:</b> 北海道新聞デジタル</p>]]></description>
 </item><item>
-<title>グーグル、Gemini 4のコード盗難を公表 AI本体の流出有無は説明せず</title>
-<link>https://news.google.com/rss/articles/CBMihAJBVV95cUxOVXVsc0VXRDlXMGlHNzIxQjAwTjJ2YmFtdHhWeUVTS1JLS29iVTZaRDhfb01zR1lTSUUwSHZnUFFmcDVlRDRDRjNabTFieFNzZkZJdmVzOTRNd202MWlKUWNTVHpzalp3LXpnT01rdVJ5NUZGNVpnUTJsZGp3clRZZ1hsdm8wamlqRWFDaGRwdGxtVkg3anY1LUpTYVBqLVI4amxTYk85b2YzbjNuTEJZWGNzaklyTjVTWk1kOU1zakttQlh2U1RXY0N2WDJWUm5GdExieWg0MmF0Qm5fcjJXRDMtSm9Gd3ZESmRPckN5ZGI3Q3BiM0Vic1B5eTJRY2k0RXRVXw?oc=5</link>
-<guid isPermaLink="false">96121f8f82d61214e5958babf2a2bd4b3a7033ab50cac757913a135338c21984</guid>
-<pubDate>Tue, 29 Dec 2026 15:07:51 +0000</pubDate>
+<title>Gemini App Teardown Reveals Hidden Offline Dino Game</title>
+<link>https://news.google.com/rss/articles/CBMickFVX3lxTFBBRmVsV0FCSHZEakdtX1lMWGFwOENPclFwY1BVdm1idlhoR0U1bFQwNnREaXRPYldpM1g1UnRrUHZ4TGg3dGZ1R1BYMkxDak9PWHNBa0pDbE91eHNzN3Ayazl3bTNrVTViVTd4bFRVZGpEUQ?oc=5</link>
+<guid isPermaLink="false">f7e5fd2eb8f551a187fc4c0bdc1b2f893d61cd53616c50fc6de84efd98c51e0f</guid>
+<pubDate>Wed, 30 Dec 2026 01:42:50 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグル、Gemini 4のコード盗難を公表 AI本体の流出有無は説明せず Martin Cid Magazine</p><p><b>ソース:</b> Martin Cid Magazine</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini App Teardown Reveals Hidden Offline Dino Game jetstream.blog</p><p><b>ソース:</b> jetstream.blog</p>]]></description>
 </item><item>
-<title>Google、クラウドテスト環境からのGemini 4コード窃取を公表</title>
-<link>https://news.google.com/rss/articles/CBMilwFBVV95cUxORXJxVHcxdTNHWUtJQ1Ewa2I2UkhuWVZ6VGVFb1Z5dU9pY1FWQVpQdERSRDRjU0VvUU51RGFJVExReV9JZ25GNENCdmx0ZHRoX0EzNFphSFVQbUUxSC1UMHppTzBuOWZSWmd2ZFZaeW91LTNPTWdhdWxjQTJYQWVZMVg1THEtVmNockhETVhHRVVEeURNMmlJ?oc=5</link>
-<guid isPermaLink="false">b97d6b79f882b26b102a4e38b5707a8b1ca45f1e719d230f37ef8ff59c2844d2</guid>
-<pubDate>Tue, 29 Dec 2026 15:07:04 +0000</pubDate>
+<title>グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など</title>
+<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2NnNBWEF6RGt6WTh4YndSRmtfbXBfbmZCcmRscVJ3TUlBU2hpRHNET1ZpM203YVZ6YlRKM1hvRTdSQTBIYkg4X3RIcHlkM0xwMkczWVVReExvSmxXTHJlc0w4V2E?oc=5</link>
+<guid isPermaLink="false">6256e6f54e55c571bd7d2565ca39da84b62f641366a8f0cc9bab07b2f883390b</guid>
+<pubDate>Wed, 30 Dec 2026 01:31:35 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Google、クラウドテスト環境からのGemini 4コード窃取を公表 Unite.AI</p><p><b>ソース:</b> Unite.AI</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグル、不正アクセスでGeminiのコードが流出 「Gemini 4 Carbon」など Impress Watch</p><p><b>ソース:</b> Impress Watch</p>]]></description>
 </item><item>
-<title>グーグル、クリスマス休暇中にハッカーがGemini 4の2モデルからコードを窃取と発表</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTFBub2xkQ0pYNEZqd0Z5NXI0LVhEeFpWTWc4bmhtOS1qY0dPM3RDUGVyN3lqSTZtYkpWSkpEUkxGV3BuLWZQb3UycndJWDRUZkdPODhaQkVnLVdYOVJFTGNZbmR2VGx3NkVLWVJhSzUyRTcwVzVn?oc=5</link>
-<guid isPermaLink="false">09a35997b5f6663eb30607d1cd86a53a60f6e73509a6e74ba959571ec5812711</guid>
-<pubDate>Tue, 29 Dec 2026 15:05:00 +0000</pubDate>
+<title>小室哲哉全盛期のリアル、怪しい生成AIほどいい曲を作る、月300万円の散財制限…avex松浦勝人の人気コラム2026年BEST5</title>
+<link>https://news.google.com/rss/articles/CBMiaEFVX3lxTE91RXRDaHo3cGpoRkU4VVY5VkY2MjBHOXl2SmtEbWMwclpVczJqbEpObFFqYVROcXNtRGkxTmpTbV96RWFlcnJDeFc3MDB1d0RyVmNkVHF0ZTBxdGswUUwwc3dDTEhucURF?oc=5</link>
+<guid isPermaLink="false">7563765d6b97b83a55e1976bb11d5308381120e04ec948fd3c0505430b8c363b</guid>
+<pubDate>Wed, 30 Dec 2026 01:20:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグル、クリスマス休暇中にハッカーがGemini 4の2モデルからコードを窃取と発表 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>小室哲哉全盛期のリアル、怪しい生成AIほどいい曲を作る、月300万円の散財制限…avex松浦勝人の人気コラム2026年BEST5 GOETHE[ゲーテ]</p><p><b>ソース:</b> GOETHE[ゲーテ]</p>]]></description>
 </item><item>
-<title>Claudeデスクトップ版の不正利用対策テストに疑問の声 Anthropic、コードの権限が過剰だったと認め収集データを削除</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE5rTW5seFZBMEtxbG80elkzRFI4LWlKbC1abG44ZHAtb05OZFY0cVRJYTJ0Rk9NczZ0MlViTFQ4MmI4MkFxQnB3Ri1XOGJoekZGWHFzRE9XVnJhc2dPT2pYS2tVeE9qbmdFMmM3dXNRUGpySHpC?oc=5</link>
-<guid isPermaLink="false">fce056206a381ab7e8ac3460fac3ac96491043746efbccce2d70acabdd54c32c</guid>
-<pubDate>Tue, 29 Dec 2026 14:55:00 +0000</pubDate>
+<title>ハッカーがGoogleのGeminiのソースコードを盗んだ。</title>
+<link>https://news.google.com/rss/articles/CBMieEFVX3lxTFBrU2JhT3VvOGlPLWY5RV9zMlRzMXpxMkVZU0IxVkgwNXl2UnZGdmNlQ2N0ZjBlckE4bllMdzJ1RG95RjZmSjgydnEweUIzc3BiTHZaV0NkSHdVLVJDWVJ2bmprQ2JiUHFjeG0xcEU1Z2NVZkdtMk5wXw?oc=5</link>
+<guid isPermaLink="false">da9b03df8ff6c985ad9dad3b4199af65d8cab9a1eaaf3cc3388872ca936f9d2d</guid>
+<pubDate>Wed, 30 Dec 2026 01:19:18 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claudeデスクトップ版の不正利用対策テストに疑問の声 Anthropic、コードの権限が過剰だったと認め収集データを削除 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>ハッカーがGoogleのGeminiのソースコードを盗んだ。 Vietnam.vn</p><p><b>ソース:</b> Vietnam.vn</p>]]></description>
 </item><item>
-<title>アンソロピックの月額200ドル「Claude Ultra」プラン、1月3日までに2万2926ドル相当の計算資源を提供</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTFBiMnBUM3NvZUxuS3g0NDZGczVoVmJNVU82UGY4X2VMVUlNLTBSRVF4MFdJbnNnaGlEODlUYTZpcldDcGM0dVBNRXdfZ0RDdlQtTkdXTGZVUjYyd3FwdHVqaXlaSVFXM1hBS3J5VHZULVFIb0NG?oc=5</link>
-<guid isPermaLink="false">ef9b9da325cba7d62df9649242275efcc351d6131d6c158d1b3a94c9703ca6ca</guid>
-<pubDate>Tue, 29 Dec 2026 14:35:00 +0000</pubDate>
+<title>AIが進化しても残る難題 「リアルタイム翻訳」は会話に合う訳し方を選べるか</title>
+<link>https://www.itmedia.co.jp/news/article/2612/30/2000004456/</link>
+<guid isPermaLink="false">914c6195a42f7ecea1214052a0f30f9e603c1d9f35c10e6afd757585f89adb5d</guid>
+<pubDate>Wed, 30 Dec 2026 01:00:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>アンソロピックの月額200ドル「Claude Ultra」プラン、1月3日までに2万2926ドル相当の計算資源を提供 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>外国語の投稿もメールも、今や日本語で読める。だが目の前の人の言葉となると、AIはまだ手を焼いている。訳文を文字で見せるAIグラスと、音声で聞かせるAIグラス。両方を試してみると、速ければいい、正確ならいいという単純な話でもなさそうだ。「DeepL Voice」が音声から音声への翻訳に踏み出した今、リアルタイム翻訳はどうあるべきか。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
 </item><item>
-<title>Gemma 4ベース。「Gemini」オフラインチャット対応へ【アプリ解析】</title>
-<link>https://news.google.com/rss/articles/CBMigAFBVV95cUxOLV9wNTBNbDRfR1hCY08tVFVMX25IdzNmS2tZMW56bEVEbzZzOVpfMFB6NVQyclVDMFUwM1VCY05FdTAzVkJjaVVvbTk0eThSakhSd2dLZTgteTEyU3JZbGNMVEFzQVNXRUtySEVaamtzV2drMmYxRXVEeXhTOTNwQw?oc=5</link>
-<guid isPermaLink="false">53e8c12e16dc03d3a001a96027a842bf029d837e042e4fa2dca05cb8c97feb17</guid>
-<pubDate>Tue, 29 Dec 2026 14:26:18 +0000</pubDate>
+<title>マイナンバーカードの「JPKI利用者ソフト」Android版に脆弱性、意図しないサイトに誘導され情報を取得される恐れ</title>
+<link>https://news.google.com/rss/articles/CBMigwFBVV95cUxPTl83WmRidnlQbG12VFZOaWJQYWtBamMwOG9sUlNaLWk0cldLRDBGQjJDS05oVWxQQTUtWFFlbHdDeFFKRnAxdTlrTEFMdTZHWmZ5WDZ4WFg4eDFlaEl0YjlaMGxRRWNwTF9vTlhrMm1QQ3FXaXpHU09IV09ra1NwaGtZZw?oc=5</link>
+<guid isPermaLink="false">36a2857034eafe14c19f324f07dce87d14a7a3639df9c12b1dc5c30ca6515e08</guid>
+<pubDate>Wed, 30 Dec 2026 01:00:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemma 4ベース。「Gemini」オフラインチャット対応へ【アプリ解析】 Jetstream</p><p><b>ソース:</b> Jetstream</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>マイナンバーカードの「JPKI利用者ソフト」Android版に脆弱性、意図しないサイトに誘導され情報を取得される恐れ 合同会社ロケットボーイズ</p><p><b>ソース:</b> 合同会社ロケットボーイズ</p>]]></description>
 </item><item>
-<title>Gemini App Teardown Suggests Offline Chat Support Powered by Gemma 4</title>
-<link>https://news.google.com/rss/articles/CBMidkFVX3lxTFBCd1lTS0ZUZmlLejRpTldRQXhMam1EdmdzWXVQcGsxdVkzSmRDTzlxZTJYRGhPM195aXR4WW5NOTUzbGs3a2w5Yy1pQTNtNS1oUzBhdDkzSXQxOEhLRmhIWFY1WFJmVWxHVDA1ME96Qk1HVldienc?oc=5</link>
-<guid isPermaLink="false">da1b86c3a8aa95c3d5abe9bcf893dd7e148867f8134a2dfc66a65891beba3733</guid>
-<pubDate>Tue, 29 Dec 2026 14:26:18 +0000</pubDate>
+<title>文科省の生成AIガイドライン素案、一律禁止はせず――高校生の47%が利用経験</title>
+<link>https://news.google.com/rss/articles/CBMiQkFVX3lxTE1GcFk1bF8xYlFrTUdUMlc2al90dkJyNE41enA4Y0hjclJ3MDBzSHBtVTVCZ0w0UE55TlpXVFc0dVU3dw?oc=5</link>
+<guid isPermaLink="false">2b40596124d4a8a34d509f871bf8e1e349924c4611e60f682e7b47a6cda82cfc</guid>
+<pubDate>Wed, 30 Dec 2026 00:46:39 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini App Teardown Suggests Offline Chat Support Powered by Gemma 4 jetstream.blog</p><p><b>ソース:</b> jetstream.blog</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>文科省の生成AIガイドライン素案、一律禁止はせず――高校生の47%が利用経験 shiritomo</p><p><b>ソース:</b> shiritomo</p>]]></description>
 </item><item>
-<title>株式会社Emposy、国内外の注目のAI開発企業を一覧でまとめたページを公開</title>
-<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE5jbGV3N2tpeHFRbnhHUkdSRlU5SlZoOEUydEhyUmpfZVhxc3RIWkdaVGFPR1A2Q1B2dnNIbExOT18zTFFGRUtsTGhhZHJ5Vml0UTNPWWdlSTQtbHFpdW5JbnhpbTY3MF9oMmFn?oc=5</link>
-<guid isPermaLink="false">7566053017f2a6c6aef55ff6c440f32cdefce248d684f113873f184e090cc210</guid>
-<pubDate>Tue, 29 Dec 2026 14:24:53 +0000</pubDate>
+<title>グーグルのGeminiコード流出、不正侵入で</title>
+<link>https://news.google.com/rss/articles/CBMiekFVX3lxTFBabkRQOXV3S2hLcjN4R3NGdDIxX1ZUbHpSZ2lobjlEOG5sWDdXaHZvMGp0NHRSNmZOa2tPa3B4OGFxVHNFNWFMTjJySnRZZ25GWWQzVm1iT2twUDAtYjVYRzhTSVVBZVpfdHJpRjJKWXQtNWZIY01hbFZ30gGOAUFVX3lxTFBERHg0emZHTi1mX0duRWpTTTVEblVzVXh3WC04Y2JkdjMtTk5hanNsbGM0RWRsaDQ3ZmJtX0Zaa1dyTk1kWnRSMWltU3lnNi1zQ1p3emhPdE84eUotVXk5XzdtSnJFYVJfaWhuUlRDckRHOV9RVGhZRGhfQU1QRzVSM3R1cU5YV2FwX0R0TkE?oc=5</link>
+<guid isPermaLink="false">f411e4b6465fbf606544c64d7b110b120e52716b45efd56dc88dde78e5f5c911</guid>
+<pubDate>Wed, 30 Dec 2026 00:40:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>株式会社Emposy、国内外の注目のAI開発企業を一覧でまとめたページを公開 PR TIMES</p><p><b>ソース:</b> PR TIMES</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグルのGeminiコード流出、不正侵入で Chosunbiz</p><p><b>ソース:</b> Chosunbiz</p>]]></description>
 </item><item>
-<title>Anthropic、Claudeのデバイス・フィンガープリンティングテストを謝罪</title>
-<link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT3pvendhWmpBOWtNWHZMRW5MeWhaTG1OYW9RSW9KYUF4aUJlbHVxdzBfWEVHeHlHbGFWQVVxQ0tuVVRzT2JiSFY1TEhPcWwzM0FfMmxaM294MTlnOURhSXF6b3ZLZVRXWnlxV094MkRTRFRnX2k3SG9OT3htNTRPVGtKQ0FzSDVuTmJj?oc=5</link>
-<guid isPermaLink="false">efcfc01917007c363fa9a0cb4e91e9ab53036b1e479997ad13ce1a81c7771e75</guid>
-<pubDate>Tue, 29 Dec 2026 14:20:02 +0000</pubDate>
+<title>フォーティネット株、Google Gemini 4のコード窃取で2.6%上昇</title>
+<link>https://news.google.com/rss/articles/CBMihgFBVV95cUxPTlE1OHZkU245N3Q4TnctaUctNzNrNE9EVFp1WVdBS0lZMWNQUjBTQ0NPVTc5aEQyeHNHYzdzdU43T0NTQlJSVGJRRXQ4dHZRZ3hkRFpyZjdPODFXcmZKSzhuTUJJVzRacXZ4R3FvMVBkQXlndG52Nl80MGhIMldpNnM4ZnNBZw?oc=5</link>
+<guid isPermaLink="false">385c5dae2a7e9d688aa52ce5af526d638a996382f90eb979d487cac5512d8376</guid>
+<pubDate>Wed, 30 Dec 2026 00:36:07 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Anthropic、Claudeのデバイス・フィンガープリンティングテストを謝罪 Unite.AI</p><p><b>ソース:</b> Unite.AI</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>フォーティネット株、Google Gemini 4のコード窃取で2.6%上昇 OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
 </item><item>
-<title>グーグル、Geminiで広く使われる暗号を破る利用を禁止 専用の安全対策を最新モデルに</title>
-<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LWDY4aVpyTk9IeHZLaDkweVR6OWdjOUxIYktmWFhIclY0YmRuYzJVdm8yVFNGWGJCaVJWU0FDeWpQWDNWT25QRDV3Y3NrMmNQclZj?oc=5</link>
-<guid isPermaLink="false">0d6290e1b73f929e28082c88d51f59fa28e004b177e2dcaefd85a12ad3379fc0</guid>
-<pubDate>Tue, 29 Dec 2026 13:46:00 +0000</pubDate>
+<title>GPT-6.3 AstraがArenaで首位を獲得しGeminiを凌駕。グーグル（GOOGL.US）は広告収益化に圧力がかかる一方、クラウドチャネルは恩恵を受ける。</title>
+<link>https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHJMZ01Gd01zYlFPU01HdWxhTVF5WlNveEtSRktVU2s5dXhvSUk1TG5DcEpQVm9DaWhQSVVSSHZnT2N6b2FtVk4xUjlNYWxjU2tpMjQ5V0tVaFpjSXRtcTN0b3A3cXBYSmVJTFVxb2k0VjFIQXNmYXRIV1Vqcl9LOU5fdDhZUkd3WGFnNkJxSFBkNGlkMU8tRzFtZlR2X3RyT2ZyZHltTEdsalFFQV9kTA?oc=5</link>
+<guid isPermaLink="false">36687cdc166ebec4a9c330361723af8992860e26f18e389e2066c8dd1c975337</guid>
+<pubDate>Wed, 30 Dec 2026 00:31:39 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグル、Geminiで広く使われる暗号を破る利用を禁止 専用の安全対策を最新モデルに ビジネス+IT</p><p><b>ソース:</b> ビジネス+IT</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>GPT-6.3 AstraがArenaで首位を獲得しGeminiを凌駕。グーグル（GOOGL.US）は広告収益化に圧力がかかる一方、クラウドチャネルは恩恵を受ける。 Moomoo</p><p><b>ソース:</b> Moomoo</p>]]></description>
 </item><item>
-<title>Qwen4 vs Gemini 4 Pro：3つのモデル、Proティアは存在しない</title>
-<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2Tk9MbnE1dHlCdTd6WGd4NEliUndmQ1dab29FU242UV9kOWphZTljbXBEdERSbnlvRW1aRFFtYkVUUjdNNksxSVk0U0U4a1VldmdER1EzQ2cxQWtESE1yWjBEQ1VaZlk?oc=5</link>
-<guid isPermaLink="false">b9187ef69aa3e1fc08fe4e67103fbd12f9358c037011b548c7503d98349d0cf9</guid>
-<pubDate>Tue, 29 Dec 2026 11:52:46 +0000</pubDate>
+<title>海外マーケットトピックｰグーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出</title>
+<link>https://news.google.com/rss/articles/CBMicEFVX3lxTE9nUFpCSkwzN0o1TmdMZkV5Y3hEc1h6LVAwX1FlNmJrZFczN2lfWGxZQ3A5d2V4Q0htbmloM0d6Mk51b2JBMngwakh1NE82QjlvR0VUNnZiMkpqV3pwbUtELTh0UlRhVWFHSUdXR3kzSjI?oc=5</link>
+<guid isPermaLink="false">b636169c75ee13e36d514e4f23b738708286387be2475c2e479cea1adf76825d</guid>
+<pubDate>Wed, 30 Dec 2026 00:24:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Qwen4 vs Gemini 4 Pro：3つのモデル、Proティアは存在しない OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>海外マーケットトピックｰグーグル、不正侵入で生成ＡＩ「Gemini」2モデルのコード流出 TradingView</p><p><b>ソース:</b> TradingView</p>]]></description>
 </item><item>
-<title>Qwen4 対 Gemini 4 Carbon：タスクはより安価に、スコアはより低く</title>
-<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE5vX0VMb3VrNmZ1bGFnZjFROHZHQnBFTUsyUUgwUkZpTmswMmU0MENYTndZWVlZeHVNdk52ZlRnYV84ODRNeUxfTFJTYVF2TnFRX2VnUEhWeWlfN2gtTXprNWtrNWVXdWc1cHM4?oc=5</link>
-<guid isPermaLink="false">1a4dcf9b4e2e5e6e2e40029e3516cb0ac5a340a556ab12d3fc6a7350951b674d</guid>
-<pubDate>Tue, 29 Dec 2026 11:51:00 +0000</pubDate>
+<title>コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場</title>
+<link>https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MclowNDlhdy1uVTBpbEdDT20xMlpCVXVTUWZRU3I3VzBSY1lBamt1akNPQnViMjMzMFBIajNJRGlhaDZwLXg3MUg5c3RFTWNpTmhZbnVvbURYWVZWZ1V5VTZ1bmJqUQ?oc=5</link>
+<guid isPermaLink="false">dd726945a66e37dfd38d026fa803583182a34a1729089d6cd1eb9c2051283586</guid>
+<pubDate>Wed, 30 Dec 2026 00:03:20 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Qwen4 対 Gemini 4 Carbon：タスクはより安価に、スコアはより低く OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>コーディングの次は専門特化AI、OpenAIが狙う3つの巨大市場 株式会社エクサウィザーズ</p><p><b>ソース:</b> 株式会社エクサウィザーズ</p>]]></description>
 </item><item>
-<title>iCADの3Dモデルがリアルな写真に！ 生成AI-Claudeでレンダリングしてみた！｜小原 照記（テルえもん）</title>
-<link>https://news.google.com/rss/articles/CBMiO0FVX3lxTE9mY2dJZHl5UjFaQS1UMm8wd0g2bjloSWtia1JCaUp2RzAwYU9sQ1IteEc5ZU9DbkVIdkVv?oc=5</link>
-<guid isPermaLink="false">81b1aedf4e42465404c0d08ed5fea15e7e026bef69eaf3e3143f4cf40b9d321a</guid>
-<pubDate>Tue, 29 Dec 2026 11:43:57 +0000</pubDate>
+<title>AI検索での言及を計測する「ワンコインAEO計測ツール」の提供を開始</title>
+<link>https://news.google.com/rss/articles/CBMia0FVX3lxTFB1Y2NCaXdRdHF4cnZrNlpDVHNBM3JYWjhjSnBSQ2o2YkRPSU5NdGI1X3ZOQlk5TDdPMzlyR3Y3ZjlpZV9LcDJlRF9VNFBnLVA0VDM4TklSNlU1aWZCZkJBdGVZZkFrVXMyQ1JR?oc=5</link>
+<guid isPermaLink="false">0c4bef1a61e9030fcf6cced9a267cbdcd615edd5f0955bb09302d9a1e7c7ccab</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:02 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>iCADの3Dモデルがリアルな写真に！ 生成AI-Claudeでレンダリングしてみた！｜小原 照記（テルえもん） Howl.Link</p><p><b>ソース:</b> Howl.Link</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>AI検索での言及を計測する「ワンコインAEO計測ツール」の提供を開始 PR TIMES</p><p><b>ソース:</b> PR TIMES</p>]]></description>
 </item><item>
-<title>AGM、Android 17搭載「AGM PAD P2 Active」新バージョンの予約販売を12月30日より開始</title>
-<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE0zX1pvTUlZNzZndk1mS1JRV1M4c0hna0pza0JobnNfdS1HRWtOYm5FV2MtTlBRa2lCSlNpNXMya193SGk4SVZZY0FMM2ZDVGRPTUkyQlpKdlVBSDV2c0N0MjV4WHVjblpBTDRj?oc=5</link>
-<guid isPermaLink="false">cb7134fa0d9cbe92b5a28f9340b5d58dc403d84bb9e654d8a89871c9838a0202</guid>
-<pubDate>Tue, 29 Dec 2026 10:42:21 +0000</pubDate>
+<title>2027年版｜Androidのロック解除方法！パターンを忘れた・初期化後にGoogleアカウント確認（FRP）で進めない場合の対処法</title>
+<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LMXE2YlFpRDVrMEp1dDhIMEkyejZ6LXJhNHJiSVNuOHpLWmZ6UEFpY3o1OEg2QndzVjFlX2pvdF9kWE53aF8yd0lxMTFZb2xHbTdR?oc=5</link>
+<guid isPermaLink="false">29b66415640f44bcb3c2deb29c8f09a040bce2780bb34dda7a6a9d9c6cf0503e</guid>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>AGM、Android 17搭載「AGM PAD P2 Active」新バージョンの予約販売を12月30日より開始 PR TIMES</p><p><b>ソース:</b> PR TIMES</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>2027年版｜Androidのロック解除方法！パターンを忘れた・初期化後にGoogleアカウント確認（FRP）で進めない場合の対処法 ドリームニュース</p><p><b>ソース:</b> ドリームニュース</p>]]></description>
 </item><item>
-<title>「ChatGPT」誕生から5年目突入、AIブーム終息機運で挽回期待の出遅れ新興株6選 ＜株探トップ特集</title>
-<link>https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mMGcyRHdCU3pTcmlwSTRCaXFYd2RuRkozNkZ6OFJjcVJncVRXTDNmZ1pNSi1JOHQ5a2N5MG1Qa1EtWUszMDAzVGx5OXNDall4SF82dDQ5WUF4WUlnZ2xBSQ?oc=5</link>
-<guid isPermaLink="false">a7a363d2824e4f7736f5da2ba60691937a00fcb9e5f89ea7c9d8ab3349155943</guid>
-<pubDate>Tue, 29 Dec 2026 10:30:00 +0000</pubDate>
+<title>今日の Claude Code 12月30日（水） — Data is CITY</title>
+<link>https://news.google.com/rss/articles/CBMibEFVX3lxTE52UEc0Z1hLT3lEZXRjVm52UWNjdEZxVnd4SFMxU2FCTkhBRmNEcC1vNm90dnNMNWpwR2NDbGFnUE05UFRSYU1zeXEtdExIUEgySktJelV4aDZxdHFRN3NodUZLMnVvb0xUZmVMMg?oc=5</link>
+<guid isPermaLink="false">4fd1d81b0a50e46901111c43b0e5510f411f3efccbbc83bea7f56260538c28b5</guid>
+<pubDate>Tue, 29 Dec 2026 23:58:30 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>「ChatGPT」誕生から5年目突入、AIブーム終息機運で挽回期待の出遅れ新興株6選 ＜株探トップ特集 株探</p><p><b>ソース:</b> 株探</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>今日の Claude Code 12月30日（水） — Data is CITY テレポート株式会社</p><p><b>ソース:</b> テレポート株式会社</p>]]></description>
 </item><item>
-<title>弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張</title>
-<link>https://news.google.com/rss/articles/CBMieEFVX3lxTE9OT2FrbHltWTRLSnhPVVdaRFRjRGNYUkRqaTgyZWNSQ2pwWFhvY3FSZGNhYXVIYWdLeW5ObG1ITzJuZEdHTkRfekxxUVB5Z2N2WGgwcjVidmlXUUxXQjk0bElmaXNPa2hGMk0wNzl0N1NnUW5sS2NzZA?oc=5</link>
-<guid isPermaLink="false">62f9c8df5bef9c5c0e76c04f1eaabafdd52037365986d6a60248451214bc87a3</guid>
-<pubDate>Tue, 29 Dec 2026 10:00:00 +0000</pubDate>
+<title>生成ＡＩ「ジェミニ」のプログラムコード盗まれる、サイバー攻撃で サービスは正常稼働</title>
+<link>https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jRjYwYV9GckNoWkV5T0JsdjBEX2dOa1JkSnRHT3FNcS1tMTRBSkVqeTBIOW9ndlhLZUV1bDhOZHQwVHI0cExOekt1VQ?oc=5</link>
+<guid isPermaLink="false">91116b1b592925af7f290c496678bc0854cd7d29191ead039985c50f68904643</guid>
+<pubDate>Tue, 29 Dec 2026 23:45:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張 GIGAZINE</p><p><b>ソース:</b> GIGAZINE</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>生成ＡＩ「ジェミニ」のプログラムコード盗まれる、サイバー攻撃で サービスは正常稼働 47NEWS</p><p><b>ソース:</b> 47NEWS</p>]]></description>
 </item><item>
-<title>Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除（Impress Watch）</title>
-<link>https://news.google.com/rss/articles/CBMif0FVX3lxTE9tbzlFNXZWdVNzQW84SVpocHc1UkpKN1EwYlhnalhHODdQTTJIRFZ2ZFBRdkh6T0lvNmlKeTdNWWJueGZSUlpJTGdSaUZlRU1ranlsYzIwSTF5ellaX0V2VVZmeUQ2anRqUmVKeDlqWmFIcHpuVnpnOTNLVGZ3bGs?oc=5</link>
-<guid isPermaLink="false">6eb677faef9140e35d409ce66fbc7ae5c03aabf7864341d4e119fc316ad04a03</guid>
-<pubDate>Tue, 29 Dec 2026 09:47:37 +0000</pubDate>
+<title>生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線｜画像ギャラリー 1 / 6</title>
+<link>https://news.google.com/rss/articles/CBMiakFVX3lxTFBwUXZKMXNmNzR0UU16RUx0ckltUGJfZzdCejctbE1FdzFTQ0MwaXJsMXdiaDVDOTlRRkhyajdLdEMtOHExM3pPODhlaVpBM3ZITUpWSGtJOWNwZ1FGb1BueXRDakMwYVRZUXc?oc=5</link>
+<guid isPermaLink="false">9fe4c34c9b2a047bc4ebb6919b3eeb946ce9d5004ea909a580a33f83f63a2d9d</guid>
+<pubDate>Tue, 29 Dec 2026 23:40:06 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除（Impress Watch） Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線｜画像ギャラリー 1 / 6 美術手帖</p><p><b>ソース:</b> 美術手帖</p>]]></description>
 </item><item>
-<title>Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除</title>
-<link>https://news.google.com/rss/articles/CBMibkFVX3lxTE96ZmhXdWxTZGNsRE5LX1dLanRfYWFCOGZhcUctT3ZjT3N6YXA3aXJub2dXUU14anpHTnBqbk5ra1g0ZmkzV3lVQlB5TXFBWEhhaDEtRXp2SnRqQXJ0a1JJYUQ0OHEzbmFTT3QtUEt3?oc=5</link>
-<guid isPermaLink="false">0e1fad46588625a41cfe509e7b71f981b531b41b824006458274387339858680</guid>
-<pubDate>Tue, 29 Dec 2026 09:47:37 +0000</pubDate>
+<title>カリフォルニア州が生成AI審査を5軸評価に刷新 — 低リスク案件の申請義務廃止とOpenAI・Anthropicとの州全体契約が同時進行</title>
+<link>https://news.google.com/rss/articles/CBMibkFVX3lxTFBwbXgzeEZ2ZDQ4WWtYVDlKM2pkdHFZbjZkc3kwSUpra0hvMXp4VXE2MFpMSHdBT0dtVHFEdWlVZlJvSkNYTzhzWTJBd2diSEsxWG9fWDBpT0swWlFNN2tkYWhWSjFzT3NCMkdBcEh3?oc=5</link>
+<guid isPermaLink="false">f563591d7dbdffc8a6fb0d39835ce15d53335c5e8ebc6081c3ec6406885381a1</guid>
+<pubDate>Tue, 29 Dec 2026 23:36:01 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除 au Webポータル</p><p><b>ソース:</b> au Webポータル</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>カリフォルニア州が生成AI審査を5軸評価に刷新 — 低リスク案件の申請義務廃止とOpenAI・Anthropicとの州全体契約が同時進行 ai.freelance-job.com</p><p><b>ソース:</b> ai.freelance-job.com</p>]]></description>
 </item><item>
-<title>LLaDA3.0-Live 対 Gemini 4 Argon：片方は消え、片方は語る</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1sYnN5SDlMZjZFeHM1dmdObWV5Z21zbloyeTR5cnlYNGxGNEg4LW1ZUUdDYXpZNFJBaVFvVXNGb0c1d3BjNzN2YUVrN0pGQlNSNDdhSWl0NG1LWVNCUlh0c2lTMDFaLTdZV1NrRTc3bGhXcFZu?oc=5</link>
-<guid isPermaLink="false">24dc667cdb03ef4b3cb0aebef2c32dbda7d68c78b0da629742b7ad97dd80c7be</guid>
-<pubDate>Tue, 29 Dec 2026 09:46:53 +0000</pubDate>
+<title>XcodeなしでiOSアプリをブラウザ上で動かせる — OpenAI Codex Cloudがライブプレビューに対応、プロトタイピングの常識が変わるか</title>
+<link>https://news.google.com/rss/articles/CBMibkFVX3lxTE9icktra1c3MVlEZ2dTaHhMU1o5Q1VvUS04emp4ckFvSDBhZE14VldsakpOOEVpQTJUS3N6dU95SXdocFkta1VlV2FFWmdpcjN0VkowQzI1RTNkZUZWcU9TSTlPQmM1LXFtN2ROdTd3?oc=5</link>
+<guid isPermaLink="false">ea14b70ed42d3db2fdfd0aaa53503a73aa53cd045ecb63981dd18d144ce3b03a</guid>
+<pubDate>Tue, 29 Dec 2026 23:35:57 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>LLaDA3.0-Live 対 Gemini 4 Argon：片方は消え、片方は語る OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>XcodeなしでiOSアプリをブラウザ上で動かせる — OpenAI Codex Cloudがライブプレビューに対応、プロトタイピングの常識が変わるか ai.freelance-job.com</p><p><b>ソース:</b> ai.freelance-job.com</p>]]></description>
 </item><item>
-<title>PhotoshopとLightroomに生成AI機能を一括で無効にする設定をAdobeが追加</title>
-<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE9QRFVYY1N3bzdsRjNjdUUwZlFfWkxjSGFYS3h3aTVyVGdNdWFNMUp1WXRJekNJcGpDZVNDNllTUUw4R05PVk9pWWp4MFZIN2xvT1hBUExjTjUyemNVZmFDWHd2Z2FOaEc1clB3TEF0M1pHc2c4OEZtUmVhcw?oc=5</link>
-<guid isPermaLink="false">a401dcd71dd68fec370dc84eb4e165b537afea7c26f2980f795a3d7af5814f7e</guid>
-<pubDate>Tue, 29 Dec 2026 09:09:16 +0000</pubDate>
+<title>OpenAIがIPOに向けて「ユーザー数より収益」へ方針転換 — 評価額1.25兆ドルに投資家の懐疑論も</title>
+<link>https://news.google.com/rss/articles/CBMibkFVX3lxTE13LUsyWElsLU1paXgyWHVJM0V5bXl2R3hseFlrdDJIc1V4SFZaTk52Z2VES3NGVUdnVEJYUVhmX1R0b0lBLWJsdXdzVmtKNkZsbWhWRi0tSmtfZ0dDaXhxdzVaa0kzcURnd1I4RWhB?oc=5</link>
+<guid isPermaLink="false">3070b5be6ff2f9de025f5dfc19d8f59a009c81e1e0cd53a57471fd4c90b297e5</guid>
+<pubDate>Tue, 29 Dec 2026 23:35:55 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>PhotoshopとLightroomに生成AI機能を一括で無効にする設定をAdobeが追加 ニコニコニュース</p><p><b>ソース:</b> ニコニコニュース</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAIがIPOに向けて「ユーザー数より収益」へ方針転換 — 評価額1.25兆ドルに投資家の懐疑論も ai.freelance-job.com</p><p><b>ソース:</b> ai.freelance-job.com</p>]]></description>
 </item><item>
-<title>耐量子計算機暗号と生成AIが拓く遠隔画像診断の未来｜嗣江建栄</title>
-<link>https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11RHNkVGtzeDZzNmNyR1c3Z2dpbDZkb0xyc2ZFdzJ1T3NrMjdGY2FFZUhvbDJ1amVDR1U3aFhRcFJISnpGY1VuNVZfdkdaOXJIWm1mbEYwWjJScGxHRk9tSFRQQ3N1aWs?oc=5</link>
-<guid isPermaLink="false">a1db10a68c907d3178aaa75ee6b3ae373ad5941767c3d2dc928fa647f2883b78</guid>
-<pubDate>Tue, 29 Dec 2026 08:54:36 +0000</pubDate>
+<title>若手雇用の悪化、77%はChatGPT登場前に起きていた — 「AIが奪った」という単純な図式をデータが否定</title>
+<link>https://news.google.com/rss/articles/CBMibkFVX3lxTE9uTFAydXdQQVlBN0tGUy1fNmNoY0pCbXpjSGtNdE1YVDRmc0hiYTV5MnNTanROdG9mWFJ1REstSjU5X2diX1JIVzFES1NSYzExUmVOOUg4WDdtOUVOS3NfMVlpLU5zcV9vZHFtaDV3?oc=5</link>
+<guid isPermaLink="false">4e099ba3dca7c83a1760e969df6efb965ea4f9104e8e055fc2920c1dd9590758</guid>
+<pubDate>Tue, 29 Dec 2026 23:35:51 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>耐量子計算機暗号と生成AIが拓く遠隔画像診断の未来｜嗣江建栄 JIJICO</p><p><b>ソース:</b> JIJICO</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>若手雇用の悪化、77%はChatGPT登場前に起きていた — 「AIが奪った」という単純な図式をデータが否定 ai.freelance-job.com</p><p><b>ソース:</b> ai.freelance-job.com</p>]]></description>
 </item><item>
-<title>グーグル、音楽生成AI「Lyria 4」リリース | ニュース | IT×エンタメの最前線を届ける</title>
-<link>https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MTnlJTDVxcEF4bUJHNmkwVm93cFRmenpuSE1KUUU3bTVmNGZwWVFZTVBSc284d2ktcUJnbGdkYjhqUkdBLThj?oc=5</link>
-<guid isPermaLink="false">3bcfe14cb3b5cc172e59f23a3a669b031c73624191d1f7ca627c35543e074725</guid>
-<pubDate>Tue, 29 Dec 2026 08:38:14 +0000</pubDate>
+<title>「先回りするクルマ」へ 中国・バイトダンス、生成AI「豆包」を車両に直接搭載</title>
+<link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR0xVdEpyTndaTko0S21RS0UwdjRoUHdJNVBYSXZfa2Q0MzZOak5wbHEwR1NMZThjOE05NVpmaXhERUdqMzFQYlE1ZjhLM2xtaUJmUktrSmlyazdNOVRVWlY5NDdsOWpOdkM1S3R6eFZPTTJkZnZkWEQ0cjBSdDM3NlB6Wmp1R1Et?oc=5</link>
+<guid isPermaLink="false">bbace0d36a1cb5a8851bde7e956f08a1f91a4cd7dacf1b4d6d33605b30d65946</guid>
+<pubDate>Tue, 29 Dec 2026 23:30:23 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグル、音楽生成AI「Lyria 4」リリース | ニュース | IT×エンタメの最前線を届ける MEDIAMIXI</p><p><b>ソース:</b> MEDIAMIXI</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>「先回りするクルマ」へ 中国・バイトダンス、生成AI「豆包」を車両に直接搭載 Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
 </item><item>
-<title>Anthropic、Claude Codeに「ハーネス監査」を標準搭載、陳腐化したAI向け指示を検出</title>
-<link>https://news.google.com/rss/articles/CBMidEFVX3lxTE1TNXZHUkNGa2ZQS0RPdWFhMXhaZkxmWVd6SnlzODR4Q2VadndHVE92Mzk2YkhDZVFKYkw1TEZPZnJpS2xIWHFkblplczJGWWoxbnNGMWZSaVoxZlpvdGlUMHFMUEtpc1hna2NIZzBDVEF0cHpz?oc=5</link>
-<guid isPermaLink="false">7adf188078375c013635f7a55d853751b437238b98ed67413b7b7549262aca61</guid>
-<pubDate>Tue, 29 Dec 2026 08:38:00 +0000</pubDate>
+<title>Google、Gemini 4の2モデルのコードの複製を取られたと公表 HydrogenとCarbon</title>
+<link>https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CNzJzNWtXZGpMNExrQlpjZEVXeEE0aUM0azRYTllOc2diZmgtTVIwNm94OTE3MVdLQXp2QVRDdjRnb19PWk1SbFRBREZvMkdqSThr?oc=5</link>
+<guid isPermaLink="false">9e5d58481263d54068cf87566c0fbc40a0c1b6d5c47fd95c9b87d02d9962989e</guid>
+<pubDate>Tue, 29 Dec 2026 23:04:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Anthropic、Claude Codeに「ハーネス監査」を標準搭載、陳腐化したAI向け指示を検出 BigGo ファイナンス</p><p><b>ソース:</b> BigGo ファイナンス</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Google、Gemini 4の2モデルのコードの複製を取られたと公表 HydrogenとCarbon innovaTopia</p><p><b>ソース:</b> innovaTopia</p>]]></description>
 </item><item>
-<title>スライド生成AI「ChatSense」、パワポ内の図表の再利用を強化 | 鹿児島・九州プレスリリース | 生活情報 | くらし</title>
-<link>https://news.google.com/rss/articles/CBMigAFBVV95cUxNRFdfRU5obkxBMmNaR1BPYjJGN3dZLVpWSE1POVV3ZzdCUU9JTEtXVWpZMDRVQVpmcTBzZS1NVzUwM3ZYTGpYU1FSOTIzazZlY05lVVlMNmEzaTlHZHNwOHRrWE8tdjBodkN2UVZhVXhQOVJYdi1BcVBsSGxzd0hjRw?oc=5</link>
-<guid isPermaLink="false">2788a389ff95352d4bea4b48fdc320b3cdfd9ed83e735ce4ea4293c12eceb441</guid>
-<pubDate>Tue, 29 Dec 2026 08:34:27 +0000</pubDate>
+<title>【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説</title>
+<link>https://news.google.com/rss/articles/CBMickFVX3lxTFAyS25yS29rLVlxeTNrNXg4RmpyTVo4Z05zUzNBNWxSa1hwYnF3YXZFVTdQcEM4ZlJwVGxxSWVPT3JVTGZCX0QxNW9yeWpRUTlmVnExamlHeU5wTmd6OUNVYllqeEZ1bGhZSWVYWmhkcTBiZw?oc=5</link>
+<guid isPermaLink="false">deb374a8729236eca24ed554fc7029f825d368598a9479e353b88e6c07b8ae39</guid>
+<pubDate>Tue, 29 Dec 2026 23:00:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>スライド生成AI「ChatSense」、パワポ内の図表の再利用を強化 | 鹿児島・九州プレスリリース | 生活情報 | くらし 南日本新聞</p><p><b>ソース:</b> 南日本新聞</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【2027年の技術トレンド10選】 半導体、防衛、宇宙……日本の勝機は？ OpenAIに出資した米投資家が解説 ITmedia</p><p><b>ソース:</b> ITmedia</p>]]></description>
 </item><item>
-<title>Claude Code GitHub Action: 偽の[bot]と1件のイシュー</title>
-<link>https://news.google.com/rss/articles/CBMihwFBVV95cUxQUWoxSTdPTmdMSGxYeXZEcDlCRmdJSFVpRWRGcHRTdHllS0IySlBoYi1hSFBPR1Z5UTU3R2ZjSTdOZjljRTBqU1RYNW8xUjBBUU42UU16WkhhQ1FZa1lxVm1iUkExeG83VHpweUU0dUpWQldScDFEWmhwZTZtRHEwU250bmFaaFE?oc=5</link>
-<guid isPermaLink="false">3dfcb2231bb3b5c6c359c19f458fdb0bbc6dd4f22201ec98aa95545ded76355a</guid>
-<pubDate>Tue, 29 Dec 2026 08:15:38 +0000</pubDate>
+<title>OpenAI、IPO控え売上高を最重視へ方針転換－利用者数拡大より優先 フォトギャラリー | TBS CROSS DIG with Bloomberg</title>
+<link>https://news.google.com/rss/articles/CBMifEFVX3lxTE84MnQwZXBtbU1pMlZPTFNQazBxVHBrMTc2cGVWWDZHZFZNUkpKMUllZ01JcEM5NWRNMnhtcElYYkxOanZMNjlDMWxMTHkxeFFmeDQ1M2lVM0FWREs2b0hPQ2RkMWhMcFF1X2dGQVZld3N2UkZNVDhTLVBaSTM?oc=5</link>
+<guid isPermaLink="false">6576e6b5b8bd94af9bb51af539d4a2ff992f58a8dfe3e4735079fe94309e9d06</guid>
+<pubDate>Tue, 29 Dec 2026 23:00:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Claude Code GitHub Action: 偽の[bot]と1件のイシュー OrcaRouter</p><p><b>ソース:</b> OrcaRouter</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>OpenAI、IPO控え売上高を最重視へ方針転換－利用者数拡大より優先 フォトギャラリー | TBS CROSS DIG with Bloomberg TBS NEWS DIG</p><p><b>ソース:</b> TBS NEWS DIG</p>]]></description>
 </item><item>
-<title>「マイナポータル」不正アクセス、死角はどこにあったのか</title>
-<link>https://www.itmedia.co.jp/news/article/2612/29/2000004470/</link>
-<guid isPermaLink="false">bfc2b2b10196ae55db4aa2f04aafe518f588f4bb1b27adaefb2ca728b9ac0097</guid>
-<pubDate>Tue, 29 Dec 2026 08:12:13 +0000</pubDate>
+<title>2026年のAIの「勝者と敗者」--実用的なツールから単なる「悪」まで</title>
+<link>https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oenV4b1VqYmcwTks0ZllYNVR0ZVRLZHA4MUZzX0h1eHQ5R2F4dkszSElMcktGeWlKNjQ3bDNjREV5cXJmMXh1NVFLVHZobFdKTDhWX2JB?oc=5</link>
+<guid isPermaLink="false">ca80a0409e7e6155cc63b351a244e8f95bfa8b9e86dc59627de8a6031229055b</guid>
+<pubDate>Tue, 29 Dec 2026 23:00:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>マイナポータルから利用する申請システムが不正アクセスを受け、約30万人分の個人情報が漏えいした可能性がある。侵入経路や手法は明かされていないが、マイナンバー制度やマイナンバーカードの仕組みとは分けて考える必要がありそうだ。どこに死角があったのか。デジタル庁の公表内容を手掛かりに考える。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>2026年のAIの「勝者と敗者」--実用的なツールから単なる「悪」まで ZDNET Japan</p><p><b>ソース:</b> ZDNET Japan</p>]]></description>
 </item><item>
-<title>Androidアプリ版Wine「Tinydroid」を試してみた</title>
-<link>https://news.google.com/rss/articles/CBMifEFVX3lxTE1kQlhtWm9LS3V5R3RMQjNfOEVleDZrLXJaQmRzTEFSRkRZTF8zNGFMeVEyVlF3Qms0azFyUm9BNmVnaHhTanA5VjdkZGRrbEkta1hNeFZwa2VZdHBNNUhIelFsZFBTWXZ0dk1WZGVuaGJEc3J5NTZLdjB2WTA?oc=5</link>
-<guid isPermaLink="false">d8db02f96505f80939cab338f201cbd94a09f6e30ce3ff9f2846d7127c56b50d</guid>
-<pubDate>Tue, 29 Dec 2026 08:04:52 +0000</pubDate>
+<title>【本日の材料と銘柄】米グーグル、生成AI「ジェミニ」のプログラムコードがサイバー攻撃で流出(フィスコ)</title>
+<link>https://news.google.com/rss/articles/CBMihwFBVV95cUxNaWFKVEw0dW15TEJBV0p2dmxib0I5N2VRTkxaVkFYeUlnRW01bVNUakp1aE9zMVpxUjdJRlVGSFFrVDdIQjc0Z3dIa3FMcGlzSjRRV3Zub2g0cWVnRHo3TGJPc2J0SmxCNGVlYUdib0hTZy04RWEtM1YzTmhaUjIzeFc3MWZtUFE?oc=5</link>
+<guid isPermaLink="false">e09007f569ee2a933281cf10e5af1bfed00257c02711b682094838e47d00036b</guid>
+<pubDate>Tue, 29 Dec 2026 22:40:00 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Androidアプリ版Wine「Tinydroid」を試してみた Korben</p><p><b>ソース:</b> Korben</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【本日の材料と銘柄】米グーグル、生成AI「ジェミニ」のプログラムコードがサイバー攻撃で流出(フィスコ) Yahoo!ファイナンス</p><p><b>ソース:</b> Yahoo!ファイナンス</p>]]></description>
 </item><item>
-<title>グーグル、Geminiを使った「暗号への攻撃」を制限</title>
-<link>https://news.google.com/rss/articles/CBMijgFBVV95cUxPOG1DMXlPZVluQnBrNU1kSVNSaHJFZnA3d1B6TFdFbFVVbE45MmZxOEZucXVBX1hUQW1fLTZ4cjBOVXBnZFFQZ1Z5amFGTjZSc0RWYzlQQW1kUnh5WVJVdG5mQm9LTDJGQ1Q2S201a3FDQWE5QlhBNmpkRkcwNlM2cjl6Q3RDbWFycGFaS0pR?oc=5</link>
-<guid isPermaLink="false">34351f0ebe11c77b7e80d9b7b56cbf55600ffd9e18edf4314c347795593b2fb2</guid>
-<pubDate>Tue, 29 Dec 2026 08:00:44 +0000</pubDate>
+<title>Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出</title>
+<link>https://www.itmedia.co.jp/news/article/2612/30/2000004477/</link>
+<guid isPermaLink="false">7ed72887808b948edf39b680174d92a36df08631137c547652e3308dd9360e23</guid>
+<pubDate>Tue, 29 Dec 2026 22:29:31 +0000</pubDate>
 <category>IT・AI</category>
-<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>グーグル、Geminiを使った「暗号への攻撃」を制限 Yahoo!ニュース</p><p><b>ソース:</b> Yahoo!ニュース</p>]]></description>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。</p><p><b>ソース:</b> ITmedia NEWS</p>]]></description>
+</item><item>
+<title>【ChatGPT・Gemini】頭のいい人はAIにいきなり答えを求めない。では、何を聞く？ (2026年12月30日掲載)</title>
+<link>https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VZlRzREM2dk4wTzlVSHJDTzB1STZiMjFRdTZ0OTE0enVtVXl3NF8xUTl3T216dmFtOFhoX1pPT3JRaVRLRG1FdXZod18yR2V6bU5EcUdOSC0tcjFzU2c?oc=5</link>
+<guid isPermaLink="false">cf10ecc756ac20f35ea51910dbae036b5589f497750483af49c86501e644d2ef</guid>
+<pubDate>Tue, 29 Dec 2026 22:25:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>【ChatGPT・Gemini】頭のいい人はAIにいきなり答えを求めない。では、何を聞く？ (2026年12月30日掲載) ライブドアニュース</p><p><b>ソース:</b> ライブドアニュース</p>]]></description>
+</item><item>
+<title>Gemini 4のコードが盗まれ12月29日にGoogle公表――「重み」への言及はなし</title>
+<link>https://news.google.com/rss/articles/CBMiQkFVX3lxTE4ybjg3a2k0LTEtY0VBdFNwWHFqdVlGbkNrWEZzLXhNSHBVRVNoWGhTT1ZVMTF1NTR1T0t6X1NIdl9FUQ?oc=5</link>
+<guid isPermaLink="false">49a5122fa7e17d7886e6f7350424bc7762a06a04295fb08451ae0778732cf331</guid>
+<pubDate>Tue, 29 Dec 2026 22:21:14 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Gemini 4のコードが盗まれ12月29日にGoogle公表――「重み」への言及はなし shiritomo</p><p><b>ソース:</b> shiritomo</p>]]></description>
+</item><item>
+<title>Google Cloudのテスト環境に不正アクセス、Gemini 4 HydrogenとGemini 4 Carbonで一部コード流出</title>
+<link>https://news.google.com/rss/articles/CBMirgFBVV95cUxOeXlZTXlHN1ZpMzgzTzJHaF9lSi10NDFpd0JUZXZTZDl5dHFLUzBLTTlXa3hrM0NmN3B6MTJrUWtIZHZiSnJoOTNlZ3AtMmotQ1BiczV3NWZfNDZsQ05uSS1pclYzOFlocm4zVHlqUUtRN0NDWHlkNng0eFU5S20wakpaaXF2RW15cUpIMUx0YXE1NGJZSEVuSTFLR2JCYTZzQXFRNTV6Q01ERGlRVUE?oc=5</link>
+<guid isPermaLink="false">67f5f1243c2b78dcc5a0d7741122f5f1432255c7e444ea35cae7d4a334b9a661</guid>
+<pubDate>Tue, 29 Dec 2026 22:18:01 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>Google Cloudのテスト環境に不正アクセス、Gemini 4 HydrogenとGemini 4 Carbonで一部コード流出 디지털투데이</p><p><b>ソース:</b> 디지털투데이</p>]]></description>
+</item><item>
+<title>生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線</title>
+<link>https://news.google.com/rss/articles/CBMiW0FVX3lxTE41aE4tVVMzU3ozT1p0WExOa0c0QlppcmgwQUk2dXdoVlU3bzY5Nm5aeTU1aDg5Z3pGYnVuQm9vbHpuQ2paUUFDai1Kd0NFUmJUUlpGazFZWkFwczg?oc=5</link>
+<guid isPermaLink="false">28c2afddb181e73b1e6ffcf9f42fc61e667089c8eb9cbb6115fc1221b063a18d</guid>
+<pubDate>Tue, 29 Dec 2026 22:04:17 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線 美術手帖</p><p><b>ソース:</b> 美術手帖</p>]]></description>
+</item><item>
+<title>米IT大手で初か、Googleが「Gemini 4」のコード盗難を公表</title>
+<link>https://news.google.com/rss/articles/CBMia0FVX3lxTE9mNkl0ZHl5ejlZejlUdVRkYmVyajZkaHJGdWJGUGpiZG5Zdlhtamh6TGY4dWVsOGpjdXViMGNENS1VZWVYNkJVTUZQTENZMXNrWmI0OFlTRTRxT0NnTUdsVkY0YlB4eEt5bnBR?oc=5</link>
+<guid isPermaLink="false">a4a2197d68a4941ec18bdde2519a4a1e1a9fd600b00ed9a199d8ce168eb55f73</guid>
+<pubDate>Tue, 29 Dec 2026 22:02:52 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>米IT大手で初か、Googleが「Gemini 4」のコード盗難を公表 CRYPTO TIMES</p><p><b>ソース:</b> CRYPTO TIMES</p>]]></description>
+</item><item>
+<title>ChatGPT、Claude、Gemini、Copilot 2026年の進化から見える“使いこなし”の最適解</title>
+<link>https://news.google.com/rss/articles/CBMickFVX3lxTE80X2RySjdEcVlKNF8zVFF5aGlDdk8xS3JVd1d5TGM5Rk9ITW92QTNSNzdjNVN5cVc0TkEwaVd5anA5RUgwbDVwQW9rZXlxWEZXSnZaN2VUbDEtcTBaNkp2LWsxWmNTSlNsNERXanBoZkFxdw?oc=5</link>
+<guid isPermaLink="false">2fcf242cf730b1aaf582a9cac2ffe65c43a24c20bbcfcb717599e736dfa73c2e</guid>
+<pubDate>Tue, 29 Dec 2026 22:00:00 +0000</pubDate>
+<category>IT・AI</category>
+<description><![CDATA[<p><b>カテゴリー:</b> IT・AI</p><p>ChatGPT、Claude、Gemini、Copilot 2026年の進化から見える“使いこなし”の最適解 ITmedia</p><p><b>ソース:</b> ITmedia</p>]]></description>
 </item>
 </channel></rss>
